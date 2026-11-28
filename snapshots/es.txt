@@ -8,11 +8,11 @@ Transparent Edge
 Working
 Origin
 www.exteriores.gob.es
-Timeout
+Unavailable
 What happened?
-The web server behind this site didn't finish answering our edge in time. The problem is on the origin, not on your device or your connection.
+The web server behind this site isn't available at the moment: it may be overloaded or under maintenance. The problem is on the origin, not on your device or your connection.
 What can I do?
 If you're visiting this site:
 wait a few minutes and reload the page.
 If you own this site:
-check your origin server's load and any slow requests. If you think this might be a mistake, copy these details for our support team.
+check that your origin server is up and has capacity to spare. If you think this might be a mistake, copy these details for our support team.
