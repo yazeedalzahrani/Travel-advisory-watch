@@ -1,6 +1,8 @@
 {
-  "checked_at": "2026-11-28T14:10:55Z",
-  "errors": [],
+  "checked_at": "2026-11-28T22:10:29Z",
+  "errors": [
+    "Russian Embassy: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/\", waiting until \"networkidle\"\n"
+  ],
   "countries": [
     {
       "id": "uk",
@@ -68,7 +70,7 @@
           "text": "Against all travel to parts of the country (Yemen border). Travellers told to sign up for alerts and know where to shelter."
         }
       ],
-      "last_ok": "2026-11-28T14:09:55Z"
+      "last_ok": "2026-11-28T22:08:46Z"
     },
     {
       "id": "us",
@@ -142,7 +144,7 @@
           "text": "Non-emergency US government staff authorised to leave Saudi Arabia."
         }
       ],
-      "last_ok": "2026-11-28T14:09:55Z"
+      "last_ok": "2026-11-28T22:08:46Z"
     },
     {
       "id": "fr",
@@ -198,7 +200,7 @@
           "text": "Only the Yemen border area stayed formally advised against, as it was before the conflict."
         }
       ],
-      "last_ok": "2026-11-28T14:09:56Z",
+      "last_ok": "2026-11-28T22:08:50Z",
       "page_date": "10 novembre 2026"
     },
     {
@@ -245,7 +247,7 @@
           "text": "The Jeddah consulate flagged an update citing the military escalation involving Iran. Check the official page for the exact wording."
         }
       ],
-      "last_ok": "2026-11-28T14:10:01Z",
+      "last_ok": "2026-11-28T22:08:56Z",
       "page_date": "20.11.2026"
     },
     {
@@ -347,7 +349,7 @@
         }
       ],
       "public_updated_at": "2026-11-20T16:19:17+00:00",
-      "last_ok": "2026-11-28T14:10:55Z"
+      "last_ok": "2026-11-28T22:10:29Z"
     },
     {
       "id": "es",
@@ -359,7 +361,7 @@
       "verified": "2026-11-16",
       "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi",
       "link_label": "exteriores.gob.es, Recomendaciones de viaje",
-      "headline": "Current recommendations as of 27 November 2026",
+      "headline": "Current recommendations as of 28 November 2026",
       "detail": "Automatic translation from Spanish. Official notice copied from the official page; read the original Spanish text there.",
       "public_updated_at": null,
       "history": [
@@ -370,6 +372,14 @@
           "tag": "Page changed",
           "title": "Official page wording changed",
           "text": "New wording (original language): The web server behind this site isn't available at the moment: it may be overloaded or under maintenance. The problem is on the origin, not on your device or your connection. / check that your origin server is up and has capacity to spare. If you think this might be a mistake, copy these details for our support team.. Open the official page for the full text."
+        },
+        {
+          "stamp": "48e1a38f36ce",
+          "date": "2026-11-28",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Recomendaciones vigentes a 28 de noviembre de 2026",
+          "text": "Official notice dated 28 de noviembre de 2026. Open the official page for the full text."
         },
         {
           "stamp": "ed6cdc7685ee",
@@ -562,9 +572,9 @@
           "text": "Spain's Saudi Arabia travel recommendations were last updated on 10 June 2026. Check the official page for the full wording."
         }
       ],
-      "last_ok": "2026-11-28T14:10:46Z",
-      "page_date": "27 de noviembre de 2026",
-      "headline_es": "Recomendaciones vigentes a 27 de noviembre de 2026"
+      "last_ok": "2026-11-28T22:08:59Z",
+      "page_date": "28 de noviembre de 2026",
+      "headline_es": "Recomendaciones vigentes a 28 de noviembre de 2026"
     },
     {
       "id": "ru",
