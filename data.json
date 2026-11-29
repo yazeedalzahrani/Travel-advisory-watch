@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T07:19:57Z",
+  "checked_at": "2026-11-29T18:41:41Z",
   "errors": [],
   "countries": [
     {
@@ -68,7 +68,7 @@
           "text": "Against all travel to parts of the country (Yemen border). Travellers told to sign up for alerts and know where to shelter."
         }
       ],
-      "last_ok": "2026-11-29T07:19:45Z"
+      "last_ok": "2026-11-29T18:41:13Z"
     },
     {
       "id": "us",
@@ -142,7 +142,7 @@
           "text": "Non-emergency US government staff authorised to leave Saudi Arabia."
         }
       ],
-      "last_ok": "2026-11-29T07:19:45Z"
+      "last_ok": "2026-11-29T18:41:13Z"
     },
     {
       "id": "fr",
@@ -198,7 +198,7 @@
           "text": "Only the Yemen border area stayed formally advised against, as it was before the conflict."
         }
       ],
-      "last_ok": "2026-11-29T07:19:45Z",
+      "last_ok": "2026-11-29T18:41:19Z",
       "page_date": "10 novembre 2026"
     },
     {
@@ -245,7 +245,7 @@
           "text": "The Jeddah consulate flagged an update citing the military escalation involving Iran. Check the official page for the exact wording."
         }
       ],
-      "last_ok": "2026-11-29T07:19:50Z",
+      "last_ok": "2026-11-29T18:41:23Z",
       "page_date": "20.11.2026"
     },
     {
@@ -347,7 +347,7 @@
         }
       ],
       "public_updated_at": "2026-11-20T16:19:17+00:00",
-      "last_ok": "2026-11-29T07:19:57Z"
+      "last_ok": "2026-11-29T18:41:41Z"
     },
     {
       "id": "es",
@@ -578,7 +578,7 @@
           "text": "Spain's Saudi Arabia travel recommendations were last updated on 10 June 2026. Check the official page for the full wording."
         }
       ],
-      "last_ok": "2026-11-29T07:19:53Z",
+      "last_ok": "2026-11-29T18:41:37Z",
       "page_date": "29 de noviembre de 2026",
       "headline_es": "Recomendaciones vigentes a 29 de noviembre de 2026"
     },
@@ -604,7 +604,7 @@
           "text": "Russians were urged to refrain from tourist trips to the UAE, Kuwait, Bahrain, Qatar, Oman and Saudi Arabia until active fighting ends and flights and airports return to normal."
         }
       ],
-      "last_ok": "2026-11-29T07:19:55Z"
+      "last_ok": "2026-11-29T18:41:38Z"
     },
     {
       "id": "cn",
