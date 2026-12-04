@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T12:36:10Z",
+  "checked_at": "2026-12-04T08:45:09Z",
   "errors": [],
   "countries": [
     {
@@ -68,7 +68,7 @@
           "text": "Against all travel to parts of the country (Yemen border). Travellers told to sign up for alerts and know where to shelter."
         }
       ],
-      "last_ok": "2026-12-03T12:35:54Z"
+      "last_ok": "2026-12-04T08:44:53Z"
     },
     {
       "id": "us",
@@ -142,7 +142,7 @@
           "text": "Non-emergency US government staff authorised to leave Saudi Arabia."
         }
       ],
-      "last_ok": "2026-12-03T12:35:54Z"
+      "last_ok": "2026-12-04T08:44:53Z"
     },
     {
       "id": "fr",
@@ -198,7 +198,7 @@
           "text": "Only the Yemen border area stayed formally advised against, as it was before the conflict."
         }
       ],
-      "last_ok": "2026-12-03T12:35:56Z",
+      "last_ok": "2026-12-04T08:44:54Z",
       "page_date": "10 novembre 2026"
     },
     {
@@ -245,7 +245,7 @@
           "text": "The Jeddah consulate flagged an update citing the military escalation involving Iran. Check the official page for the exact wording."
         }
       ],
-      "last_ok": "2026-12-03T12:36:03Z",
+      "last_ok": "2026-12-04T08:45:01Z",
       "page_date": "20.11.2026"
     },
     {
@@ -261,6 +261,22 @@
       "headline": "Travel warning (Reisewarnung) for the whole country",
       "detail": "In force since 11 Oct 2026, with Riyadh airport singled out. Travel press reports that package trips can usually be cancelled free of charge, while flight-only bookings usually cannot. Status on the official page: 30 Oct 2026.",
       "history": [
+        {
+          "stamp": "75e16c053596",
+          "date": "2026-12-04",
+          "kind": "info",
+          "tag": "Page changed",
+          "title": "Official page wording changed",
+          "text": "New wording (original language): Im Fokus der aktuellen Luftschläge in mehreren Teilen Saudi-Arabiens stehen Flughäfen, Ölanlagen und Häfen, vereinzelt aber auch Gebäude im King Abdullah Financial District (KAFD) in Riad. Auch der In / Aufgrund der Luftangriffe auf saudi-arabische Flughäfen ist der Flugverkehr derzeit auch an anderen Flughäfen teilweise unregelmäßig und mit Risiken verbunden; es kommt auch kurzfristig zur Stornierun / Die Sicherheitslage in der Region bleibt äußerst volatil. Die Unsicherheiten in der Region und die Risiken einer plötzlichen Eskalation im Zuge des Iran-Konflikts bestehen fort und wurden zuletzt durc (+3 more lines). Open the official page for the full text."
+        },
+        {
+          "stamp": "2026-12-03T13:52:13+00:00",
+          "date": "2026-12-03",
+          "kind": "info",
+          "tag": "New update",
+          "title": "Saudi-Arabien: Reise- und Sicherheitshinweise",
+          "text": "Detected automatically from the Auswaertiges Amt open-data feed. Open the official page for the full text."
+        },
         {
           "stamp": "5b50e2c1bcb3",
           "date": "2026-12-02",
@@ -354,8 +370,8 @@
           "text": "Issued on the evening of 28 Feb, with an urgent warning for the 30km strip along the Yemen border."
         }
       ],
-      "public_updated_at": "2026-11-20T16:19:17+00:00",
-      "last_ok": "2026-12-03T12:36:10Z"
+      "public_updated_at": "2026-12-03T13:52:13+00:00",
+      "last_ok": "2026-12-04T08:45:09Z"
     },
     {
       "id": "es",
@@ -367,10 +383,26 @@
       "verified": "2026-11-16",
       "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi",
       "link_label": "exteriores.gob.es, Recomendaciones de viaje",
-      "headline": "Current recommendations as of 3 December 2026",
+      "headline": "Current recommendations as of 4 December 2026",
       "detail": "Automatic translation from Spanish. Official notice copied from the official page; read the original Spanish text there.",
       "public_updated_at": null,
       "history": [
+        {
+          "stamp": "f67a827f9ebe",
+          "date": "2026-12-04",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Recomendaciones vigentes a 4 de diciembre de 2026",
+          "text": "Official notice dated 4 de diciembre de 2026. Open the official page for the full text."
+        },
+        {
+          "stamp": "3b6c01653fad",
+          "date": "2026-12-04",
+          "kind": "info",
+          "tag": "Page changed",
+          "title": "Official page wording changed",
+          "text": "New wording (original language): Recomendaciones vigentes a 4 de diciembre de 2026 / Comunicado de condena de los ataques rusos contra objetivos civiles en Ucrania. Open the official page for the full text."
+        },
         {
           "stamp": "bfe192331732",
           "date": "2026-12-03",
@@ -634,9 +666,9 @@
           "text": "Spain's Saudi Arabia travel recommendations were last updated on 10 June 2026. Check the official page for the full wording."
         }
       ],
-      "last_ok": "2026-12-03T12:36:05Z",
-      "page_date": "3 de diciembre de 2026",
-      "headline_es": "Recomendaciones vigentes a 3 de diciembre de 2026"
+      "last_ok": "2026-12-04T08:45:04Z",
+      "page_date": "4 de diciembre de 2026",
+      "headline_es": "Recomendaciones vigentes a 4 de diciembre de 2026"
     },
     {
       "id": "ru",
@@ -660,7 +692,7 @@
           "text": "Russians were urged to refrain from tourist trips to the UAE, Kuwait, Bahrain, Qatar, Oman and Saudi Arabia until active fighting ends and flights and airports return to normal."
         }
       ],
-      "last_ok": "2026-12-03T12:36:07Z"
+      "last_ok": "2026-12-04T08:45:06Z"
     },
     {
       "id": "cn",
