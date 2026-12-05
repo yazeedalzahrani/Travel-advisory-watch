@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T19:02:28Z",
+  "checked_at": "2026-12-05T02:25:44Z",
   "errors": [],
   "countries": [
     {
@@ -68,7 +68,7 @@
           "text": "Against all travel to parts of the country (Yemen border). Travellers told to sign up for alerts and know where to shelter."
         }
       ],
-      "last_ok": "2026-12-04T19:02:05Z"
+      "last_ok": "2026-12-05T02:25:29Z"
     },
     {
       "id": "us",
@@ -142,7 +142,7 @@
           "text": "Non-emergency US government staff authorised to leave Saudi Arabia."
         }
       ],
-      "last_ok": "2026-12-04T19:02:05Z"
+      "last_ok": "2026-12-05T02:25:30Z"
     },
     {
       "id": "fr",
@@ -198,7 +198,7 @@
           "text": "Only the Yemen border area stayed formally advised against, as it was before the conflict."
         }
       ],
-      "last_ok": "2026-12-04T19:02:06Z",
+      "last_ok": "2026-12-05T02:25:31Z",
       "page_date": "10 novembre 2026"
     },
     {
@@ -245,7 +245,7 @@
           "text": "The Jeddah consulate flagged an update citing the military escalation involving Iran. Check the official page for the exact wording."
         }
       ],
-      "last_ok": "2026-12-04T19:02:12Z",
+      "last_ok": "2026-12-05T02:25:36Z",
       "page_date": "20.11.2026"
     },
     {
@@ -371,7 +371,7 @@
         }
       ],
       "public_updated_at": "2026-12-03T13:52:13+00:00",
-      "last_ok": "2026-12-04T19:02:28Z"
+      "last_ok": "2026-12-05T02:25:44Z"
     },
     {
       "id": "es",
@@ -383,10 +383,18 @@
       "verified": "2026-11-16",
       "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi",
       "link_label": "exteriores.gob.es, Recomendaciones de viaje",
-      "headline": "Current recommendations as of 4 December 2026",
+      "headline": "Current recommendations as of 5 December 2026",
       "detail": "Automatic translation from Spanish. Official notice copied from the official page; read the original Spanish text there.",
       "public_updated_at": null,
       "history": [
+        {
+          "stamp": "bf925c3ceb09",
+          "date": "2026-12-05",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Recomendaciones vigentes a 5 de diciembre de 2026",
+          "text": "Official notice dated 5 de diciembre de 2026. Open the official page for the full text."
+        },
         {
           "stamp": "f67a827f9ebe",
           "date": "2026-12-04",
@@ -674,9 +682,9 @@
           "text": "Spain's Saudi Arabia travel recommendations were last updated on 10 June 2026. Check the official page for the full wording."
         }
       ],
-      "last_ok": "2026-12-04T19:02:23Z",
-      "page_date": "4 de diciembre de 2026",
-      "headline_es": "Recomendaciones vigentes a 4 de diciembre de 2026"
+      "last_ok": "2026-12-05T02:25:39Z",
+      "page_date": "5 de diciembre de 2026",
+      "headline_es": "Recomendaciones vigentes a 5 de diciembre de 2026"
     },
     {
       "id": "ru",
@@ -700,7 +708,7 @@
           "text": "Russians were urged to refrain from tourist trips to the UAE, Kuwait, Bahrain, Qatar, Oman and Saudi Arabia until active fighting ends and flights and airports return to normal."
         }
       ],
-      "last_ok": "2026-12-04T19:02:24Z"
+      "last_ok": "2026-12-05T02:25:41Z"
     },
     {
       "id": "cn",
