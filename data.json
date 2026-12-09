@@ -102,8 +102,8 @@
           "kind": "warn",
           "tag": "Embassy alert",
           "title": "US Embassy security alert (2 Dec 2026), countrywide",
-          "text": "Heightened vigilance across the Middle East due to an increased threat of armed attacks by Iranian-supported Houthis.",
-          "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-2-2026/"
+          "text": "Heightened vigilance across the Middle East due to an increased threat of armed attacks by Iranian-supported Houthis. Full statement as republished by DefconLevel; the embassy's feed has not listed it yet.",
+          "url": "https://www.defconlevel.com/alert/2026-12-02-security-alert-u-s-mission-to-saudi-arabia-december-2-2026"
         },
         {
           "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-november-24-2026/",
@@ -115,21 +115,12 @@
           "url": "https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-november-24-2026/"
         },
         {
-          "stamp": "2026-11-18T00:00:00+00:00",
-          "date": "2026-11-18",
-          "kind": "warn",
-          "tag": "Embassy alert",
-          "title": "US Embassy security alert (dated 17 Nov 2026), countrywide",
-          "text": "Extreme caution at Saudi airports after missile and drone attacks; US government staff need special approval to use any airport. The advisory stays Level 3.",
-          "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-17-2026/"
-        },
-        {
           "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-17-2026/",
           "date": "2026-11-18",
           "kind": "warn",
           "tag": "Embassy alert",
           "title": "Security Alert: U.S. Mission to Saudi Arabia – November 17, 2026",
-          "text": "The post Security Alert: U.S. Mission to Saudi Arabia – November 17, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
+          "text": "Extreme caution at Saudi airports after missile and drone attacks; US government staff need special approval to use any airport. The advisory stays Level 3.",
           "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-17-2026/"
         },
         {
@@ -979,21 +970,12 @@
           "url": "https://m.gmw.cn/2026-12/06/content_1304592544.htm"
         },
         {
-          "stamp": "cn-2026-11-21-reminder",
-          "date": "2026-11-21",
-          "kind": "warn",
-          "tag": "Embassy reminder",
-          "title": "Stay safe: avoid airports and sensitive sites, limit air travel",
-          "text": "Five-point safety reminder: stay in unless necessary, shelter on alerts, do not film attacks, avoid flying, carry documents if leaving. Republished by Beijing Daily from the embassy.",
-          "url": "https://news.bjd.com.cn/2026/11/21/12038756.shtml"
-        },
-        {
           "stamp": "cn-2026-11-21再次提醒在沙特中资机构和中国公民注意安全",
           "date": "2026-11-21",
           "kind": "warn",
           "tag": "Embassy reminder",
-          "title": "Embassy safety reminder for Chinese citizens",
-          "text": "再次提醒在沙特中资机构和中国公民注意安全",
+          "title": "Stay safe: avoid airports and sensitive sites, limit air travel",
+          "text": "Five-point safety reminder: stay in unless necessary, shelter on alerts, do not film attacks, avoid flying, carry documents if leaving.",
           "url": "http://sa.china-embassy.gov.cn/xwdt/202611/t20261121_12064553.htm"
         },
         {
