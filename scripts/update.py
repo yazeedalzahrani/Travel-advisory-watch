@@ -41,7 +41,21 @@ def country(d, cid):
     raise KeyError(cid)
 
 
+REF_RE = re.compile(r"\s*\((?:[Ss]ee\s+)?(?:the\s+)?[‘'\"“]?[^()]{0,60}?[’'\"”]?\s+page\)")
+BOILER_RE = re.compile(r"\s*(?:Detected automatically from .*?\.(?=\s|$)|Open the official page[^.]*\.|Read the full text there\.|Copied automatically from the official page\.)")
+
+
+def tidy(text):
+    """Drop 'see the ... page' references and boilerplate; the entry itself links to the source."""
+    text = REF_RE.sub("", text or "")
+    text = BOILER_RE.sub("", text)
+    return re.sub(r"\s{2,}", " ", text).strip(" .") + ("." if text.strip().endswith(".") else "")
+
+
 def add_entry(side, entry):
+    entry["title"] = tidy(entry.get("title", ""))
+    entry["text"] = tidy(entry.get("text", ""))
+    entry.setdefault("url", side.get("url"))
     stamps = {h.get("stamp") for h in side["history"] if h.get("stamp")}
     if entry["stamp"] in stamps:
         return False
@@ -64,8 +78,7 @@ def update_uk(d):
         change = (det.get("change_description") or "").strip() or "Travel advice updated"
         add_entry(uk, {
             "stamp": stamp, "date": stamp[:10], "kind": "info", "tag": "New update",
-            "title": change[:160],
-            "text": "Detected automatically from GOV.UK. Open the official page for the full wording.",
+            "title": change[:160], "text": "", "url": uk["url"],
         })
 
 
@@ -99,8 +112,8 @@ def update_us(d):
         add_entry(us, {
             "stamp": when.isoformat(), "date": when.date().isoformat(),
             "kind": "crit" if level and level >= 4 else "warn" if level == 3 else "info",
-            "tag": "New update", "title": title,
-            "text": "Detected automatically from travel.state.gov. Open the official page for the full advisory.",
+            "tag": "New update", "title": title, "text": "",
+            "url": (item.findtext("link") or "").strip() or us["url"],
         })
 
 
@@ -194,7 +207,7 @@ def watch(d, cid, url, date_re=None, notice_re=None):
             notice_text, notice_date = m.group("text").strip(), m.group("date").strip()
             title_text = notice_text.title() if notice_text.isupper() else notice_text
             c["headline"] = title_text
-            c["detail"] = f"Official notice dated {notice_date}, copied automatically from the official page. Read the full text there."
+            c["detail"] = f"Official notice dated {notice_date}, copied automatically from the official page."
             c["page_date"] = notice_date
             iso = None
             for fmt in ("%d.%m.%Y", "%d/%m/%Y"):
@@ -208,7 +221,7 @@ def watch(d, cid, url, date_re=None, notice_re=None):
                 "date": iso or datetime.now(timezone.utc).date().isoformat(),
                 "kind": "warn", "tag": "Official notice",
                 "title": title_text,
-                "text": f"Official notice dated {notice_date}. Open the official page for the full text.",
+                "text": f"Official notice dated {notice_date}.", "url": url,
             })
     SNAP.mkdir(exist_ok=True)
     snap = SNAP / f"{cid}.txt"
@@ -224,7 +237,7 @@ def watch(d, cid, url, date_re=None, notice_re=None):
                 "stamp": stamp, "date": datetime.now(timezone.utc).date().isoformat(),
                 "kind": "info", "tag": "Page changed",
                 "title": "Official page wording changed",
-                "text": text + ". Open the official page for the full text.",
+                "text": text + ".", "url": url,
             })
     snap.write_text(joined, encoding="utf-8")
 
@@ -296,8 +309,177 @@ def update_de(d):
     add_entry(de, {
         "stamp": stamp.isoformat(), "date": stamp.date().isoformat(), "kind": "info",
         "tag": "New update", "title": (item.get("title") or "Travel advice updated")[:160],
-        "text": "Detected automatically from the Auswaertiges Amt open-data feed. Open the official page for the full text.",
+        "text": "", "url": de["url"],
     })
+
+
+# --- Embassy watchers: US Embassy alerts, China and India embassy notices ----
+US_EMB_FEEDS = ["https://sa.usembassy.gov/category/alert/feed/", "https://sa.usembassy.gov/feed/"]
+CN_PAGES = ["http://sa.china-embassy.gov.cn/", "http://sa.china-embassy.gov.cn/lsfw/",
+            "http://sa.china-embassy.gov.cn/sgxw/", "http://sa.china-embassy.gov.cn/lsfw/lstx/"]
+IN_PAGES = ["https://www.eoiriyadh.gov.in/", "https://www.eoiriyadh.gov.in/news.php",
+            "https://www.eoiriyadh.gov.in/press-releases.php"]
+
+
+class _Links(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links, self._href, self._buf = [], None, []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self._href = dict(attrs).get("href")
+            self._buf = []
+
+    def handle_data(self, data):
+        if self._href is not None:
+            self._buf.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self._href is not None:
+            text = re.sub(r"\s+", " ", html.unescape("".join(self._buf))).strip()
+            self.links.append((self._href, text))
+            self._href = None
+
+
+def page_links(url):
+    raw = ""
+    try:
+        raw = get(url).decode("utf-8", "replace")
+    except Exception:
+        raw = ""
+    if len(raw) < 2000:
+        try:
+            raw = render(url)
+        except Exception:
+            pass
+    p = _Links()
+    p.feed(raw)
+    return [(urllib.parse.urljoin(url, h), t) for h, t in p.links if h and t]
+
+
+def translate(text, source_lang):
+    """DeepL when a key is set; otherwise None."""
+    key = os.environ.get("DEEPL_API_KEY")
+    if not key or not text:
+        return None
+    try:
+        host = "api-free.deepl.com" if key.endswith(":fx") else "api.deepl.com"
+        body = urllib.parse.urlencode({"text": text, "source_lang": source_lang, "target_lang": "EN-GB"}).encode()
+        req = urllib.request.Request(f"https://{host}/v2/translate", data=body, headers={
+            "Authorization": f"DeepL-Auth-Key {key}", "Content-Type": "application/x-www-form-urlencoded"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read())["translations"][0]["text"]
+    except Exception:
+        return None
+
+
+def bump(c, iso_date):
+    prev = c.get("public_updated_at") or ""
+    stamp = iso_date + "T00:00:00+00:00"
+    if stamp > prev:
+        c["public_updated_at"] = stamp
+
+
+def update_us_embassy(d):
+    us = country(d, "us")
+    last_err = None
+    for feed in US_EMB_FEEDS:
+        try:
+            root = ET.fromstring(get(feed))
+        except Exception as exc:
+            last_err = exc
+            continue
+        found = 0
+        for item in root.iter("item"):
+            title = (item.findtext("title") or "").strip()
+            link = (item.findtext("link") or "").strip()
+            if "alert" not in title.lower():
+                continue
+            try:
+                when = parsedate_to_datetime(item.findtext("pubDate"))
+            except Exception:
+                continue
+            day = when.astimezone(timezone.utc).date().isoformat()
+            desc = clean_text(item.findtext("description") or "")
+            summary = " ".join(desc)[:260]
+            if add_entry(us, {"stamp": "emb-" + (link or title), "date": day, "kind": "warn",
+                              "tag": "Embassy alert", "title": title, "text": summary, "url": link or feed}):
+                bump(us, day)
+            found += 1
+        if found:
+            newest = sorted([h for h in us["history"] if h.get("tag") == "Embassy alert"], key=lambda h: h["date"])[-1]
+            us["detail"] = f"Latest: {newest['title']} ({newest['date']}). The travel advisory level is shown above."
+            us["last_ok"] = now_iso()
+            return
+    raise ValueError(f"no US Embassy alert feed readable: {last_err}")
+
+
+CN_DATE = re.compile(r"/t(20\d{2})(\d{2})(\d{2})_")
+def update_cn(d):
+    cn = country(d, "cn")
+    items = {}
+    for page in CN_PAGES:
+        for href, text in page_links(page):
+            if "提醒" not in text and "注意" not in text:
+                continue
+            m = CN_DATE.search(href)
+            if not m:
+                continue
+            day = f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+            items.setdefault((day, text), href)  # the same notice can be linked from several pages
+    items = {href: key for key, href in items.items()}
+    if not items:
+        raise ValueError("no embassy notices found")
+    cn["last_ok"] = now_iso()
+    for href, (day, text) in sorted(items.items(), key=lambda kv: kv[1][0])[-8:]:
+        en = translate(text, "ZH")
+        if add_entry(cn, {"stamp": "cn-" + day + text, "date": day, "kind": "warn", "tag": "Embassy reminder",
+                          "title": en or "Embassy safety reminder for Chinese citizens", "text": text, "url": href}):
+            bump(cn, day)
+    newest = max(items.values(), key=lambda v: v[0])
+    cn["detail"] = f"Latest embassy reminder: {newest[0]}. Machine translation where available; the link opens the original Chinese notice."
+
+
+IN_DATE_TXT = re.compile(r"(\d{1,2})(?:st|nd|rd|th)?[\s.-]+([A-Za-z]{3,9})[\s.,-]+(20\d{2})")
+IN_DATE_NUM = re.compile(r"(\d{2})[-./](\d{2})[-./](20\d{2})")
+def in_date(s):
+    m = IN_DATE_NUM.search(s)
+    if m:
+        return f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
+    m = IN_DATE_TXT.search(s)
+    if m:
+        for fmt in ("%d %B %Y", "%d %b %Y"):
+            try:
+                return datetime.strptime(f"{m.group(1)} {m.group(2)} {m.group(3)}", fmt).date().isoformat()
+            except ValueError:
+                pass
+    return None
+
+
+def update_in(d):
+    ind = country(d, "in")
+    items = {}
+    for page in IN_PAGES:
+        try:
+            links = page_links(page)
+        except Exception:
+            continue
+        for href, text in links:
+            blob = f"{text} {urllib.parse.unquote(href)}"
+            if "advisory" not in blob.lower():
+                continue
+            day = in_date(blob)
+            if day:
+                items[href] = (day, text)
+    if not items:
+        raise ValueError("no embassy advisories found")
+    ind["last_ok"] = now_iso()
+    for href, (day, text) in sorted(items.items(), key=lambda kv: kv[1][0])[-8:]:
+        if add_entry(ind, {"stamp": "in-" + href, "date": day, "kind": "warn", "tag": "Embassy advisory",
+                           "title": text[:160] if len(text) > 12 else f"Embassy advisory for Indian nationals, {day}",
+                           "text": "", "url": href}):
+            bump(ind, day)
 
 
 def main():
@@ -315,6 +497,9 @@ def main():
         ("Spain translation", label_es_country),
         ("Russian Embassy", lambda x: watch(x, "ru", RU_URL)),
         ("Auswaertiges Amt", lambda x: (update_de(x), watch(x, "de", DE_URL, r"Stand\s*-\s*([0-9]{2}\.[0-9]{2}\.[0-9]{4})"))),
+        ("US Embassy alerts", update_us_embassy),
+        ("China Embassy", update_cn),
+        ("India Embassy", update_in),
     )
     for name, fn in sources:
         try:

@@ -262,6 +262,8 @@ li.latest { animation-name: slidein, glow; animation-duration: .55s, 2.6s; anima
   #bellpanel ul { list-style:none; margin:0; padding:0; }
   #bellpanel li { padding:8px 0; border-top:1px solid rgba(255,255,255,.12); }
   #bellpanel a { color:#7cc0ff; }
+  a.newslink { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(201,164,92,.55); }
+  a.newslink:hover { color: #C9A45C; border-bottom-color: #C9A45C; }
 </style>
 </head>
 <body>
@@ -429,8 +431,12 @@ li.latest { animation-name: slidein, glow; animation-duration: .55s, 2.6s; anima
       d.appendChild(el("span", "tag", h.tag || "Update"));
       if (idx === 0) d.appendChild(el("span", "tag new", "Latest"));
       li.appendChild(d);
-      li.appendChild(el("h3", "", h.title));
-      li.appendChild(el("p", "", h.text));
+      var h3 = el("h3", "");
+      var ha = el("a", "newslink", h.title + " ↗");
+      ha.href = h.url || c.url; ha.target = "_blank"; ha.rel = "noopener";
+      h3.appendChild(ha);
+      li.appendChild(h3);
+      if (h.text) li.appendChild(el("p", "", h.text));
       ol.appendChild(li);
     });
     s.appendChild(ol);
@@ -629,7 +635,8 @@ li.latest { animation-name: slidein, glow; animation-duration: .55s, 2.6s; anima
     var list = getUnseen();
     changed.forEach(function (c) {
       list = list.filter(function (x) { return x.code !== c.code; });
-      list.push({ code: c.code, name: c.name, headline: c.headline || "", url: c.url || "", when: new Date().toISOString() });
+      var top = (c.history || []).slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; })[0] || {};
+      list.push({ code: c.code, name: c.name, headline: top.title || c.headline || "", url: top.url || c.url || "", when: new Date().toISOString() });
     });
     setUnseen(list);
     showUnseenBadge();
@@ -653,7 +660,7 @@ li.latest { animation-name: slidein, glow; animation-duration: .55s, 2.6s; anima
     var body = list.length
       ? "<ul>" + list.map(function (x) {
           return "<li><strong>" + esc(x.name) + "</strong><br>" + esc(x.headline) +
-            (x.url ? '<br><a href="' + esc(x.url) + '" target="_blank" rel="noopener">Official page ↗</a>' : "") + "</li>";
+            (x.url ? '<br><a href="' + esc(x.url) + '" target="_blank" rel="noopener">Open the source ↗</a>' : "") + "</li>";
         }).join("") + "</ul>"
       : "<p>No missed updates.</p>";
     panel.innerHTML = "<h3>Updates you missed</h3>" + body;
