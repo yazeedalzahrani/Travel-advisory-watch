@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T11:13:52Z",
+  "checked_at": "2026-12-09T15:36:05Z",
   "errors": [],
   "countries": [
     {
@@ -75,7 +75,7 @@
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
         }
       ],
-      "last_ok": "2026-12-09T11:13:35Z"
+      "last_ok": "2026-12-09T15:35:27Z"
     },
     {
       "id": "us",
@@ -88,7 +88,7 @@
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html",
       "link_label": "travel.state.gov advisory",
       "headline": "Level 3: Reconsider Travel",
-      "detail": "Latest: US Embassy security alert of 2 Dec 2026, countrywide: heightened vigilance due to the threat of Houthi attacks. Advisory stays Level 3; the Yemen border region is Level 4: Do not travel.",
+      "detail": "Latest: US Embassy security alert (2 Dec 2026), countrywide (2026-12-02). The travel advisory level is shown above.",
       "scale": {
         "value": 3,
         "max": 4,
@@ -106,6 +106,15 @@
           "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-2-2026/"
         },
         {
+          "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-november-24-2026/",
+          "date": "2026-11-23",
+          "kind": "warn",
+          "tag": "Embassy alert",
+          "title": "Security Alert: U.S. Mission Saudi Arabia – November 24, 2026",
+          "text": "The post Security Alert: U.S. Mission Saudi Arabia – November 24, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
+          "url": "https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-november-24-2026/"
+        },
+        {
           "stamp": "2026-11-18T00:00:00+00:00",
           "date": "2026-11-18",
           "kind": "warn",
@@ -113,6 +122,78 @@
           "title": "US Embassy security alert (dated 17 Nov 2026), countrywide",
           "text": "Extreme caution at Saudi airports after missile and drone attacks; US government staff need special approval to use any airport. The advisory stays Level 3.",
           "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-17-2026/"
+        },
+        {
+          "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-17-2026/",
+          "date": "2026-11-18",
+          "kind": "warn",
+          "tag": "Embassy alert",
+          "title": "Security Alert: U.S. Mission to Saudi Arabia – November 17, 2026",
+          "text": "The post Security Alert: U.S. Mission to Saudi Arabia – November 17, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
+          "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-17-2026/"
+        },
+        {
+          "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-13-2026/",
+          "date": "2026-11-14",
+          "kind": "warn",
+          "tag": "Embassy alert",
+          "title": "Security Alert: U.S. Mission to Saudi Arabia – November 13, 2026",
+          "text": "The post Security Alert: U.S. Mission to Saudi Arabia – November 13, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
+          "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-13-2026/"
+        },
+        {
+          "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-10-2026/",
+          "date": "2026-11-10",
+          "kind": "warn",
+          "tag": "Embassy alert",
+          "title": "Security Alert: U.S. Mission to Saudi Arabia – November 10, 2026",
+          "text": "The post Security Alert: U.S. Mission to Saudi Arabia – November 10, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
+          "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-10-2026/"
+        },
+        {
+          "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-november-7-2026/",
+          "date": "2026-11-06",
+          "kind": "warn",
+          "tag": "Embassy alert",
+          "title": "Security Alert: U.S. Mission Saudi Arabia – November 7, 2026",
+          "text": "The post Security Alert: U.S. Mission Saudi Arabia – November 7, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
+          "url": "https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-november-7-2026/"
+        },
+        {
+          "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-3-2026/",
+          "date": "2026-11-03",
+          "kind": "warn",
+          "tag": "Embassy alert",
+          "title": "Security Alert: U.S. Mission to Saudi Arabia – November 3, 2026",
+          "text": "The post Security Alert: U.S. Mission to Saudi Arabia – November 3, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
+          "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-3-2026/"
+        },
+        {
+          "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-2-2026/",
+          "date": "2026-11-02",
+          "kind": "warn",
+          "tag": "Embassy alert",
+          "title": "Security Alert: U.S. Mission to Saudi Arabia – November 2, 2026",
+          "text": "The post Security Alert: U.S. Mission to Saudi Arabia – November 2, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
+          "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-2-2026/"
+        },
+        {
+          "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-october-30-2026/",
+          "date": "2026-10-30",
+          "kind": "warn",
+          "tag": "Embassy alert",
+          "title": "Security Alert: U.S. Mission to Saudi Arabia – October 30, 2026",
+          "text": "The post Security Alert: U.S. Mission to Saudi Arabia – October 30, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
+          "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-october-30-2026/"
+        },
+        {
+          "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-october-28-2026/",
+          "date": "2026-10-28",
+          "kind": "warn",
+          "tag": "Embassy alert",
+          "title": "Security Alert: U.S. Mission to Saudi Arabia – October 28, 2026",
+          "text": "The post Security Alert: U.S. Mission to Saudi Arabia – October 28, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
+          "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-october-28-2026/"
         },
         {
           "stamp": "2026-10-23T00:00:00+00:00",
@@ -165,7 +246,7 @@
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
         }
       ],
-      "last_ok": "2026-12-09T11:13:36Z"
+      "last_ok": "2026-12-09T15:35:49Z"
     },
     {
       "id": "fr",
@@ -225,7 +306,7 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
         }
       ],
-      "last_ok": "2026-12-09T11:13:38Z",
+      "last_ok": "2026-12-09T15:35:33Z",
       "page_date": "10 novembre 2026"
     },
     {
@@ -285,7 +366,7 @@
           "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
         }
       ],
-      "last_ok": "2026-12-09T11:13:44Z",
+      "last_ok": "2026-12-09T15:35:42Z",
       "page_date": "20.11.2026"
     },
     {
@@ -301,6 +382,15 @@
       "headline": "Travel warning (Reisewarnung) for the whole country",
       "detail": "In force since 11 Oct 2026, with Riyadh airport singled out. Travel press reports that package trips can usually be cancelled free of charge, while flight-only bookings usually cannot. Status on the official page: 30 Oct 2026.",
       "history": [
+        {
+          "stamp": "a65e0e2776b3",
+          "date": "2026-12-09",
+          "kind": "info",
+          "tag": "Page changed",
+          "title": "Official page wording changed",
+          "text": "New wording (original language): Gemeinsam für Stabilität und sichere Seewege: Deutschland und Ägypten stärken strategische Partnerschaft / Auftakt des Strategischen Dialogs in Kairo: Deutschland und Ägypten wollen die Zusammenarbeit in Politik, Wirtschaft, Wissenschaft und Bildung vertiefen. Im Fokus stehen auch die Krisen im Nahen und M.",
+          "url": "https://www.auswaertiges-amt.de/de/202298"
+        },
         {
           "stamp": "2026-12-07T16:10:06+00:00",
           "date": "2026-12-07",
@@ -452,7 +542,7 @@
         }
       ],
       "public_updated_at": "2026-12-07T16:10:06+00:00",
-      "last_ok": "2026-12-09T11:13:52Z"
+      "last_ok": "2026-12-09T15:35:49Z"
     },
     {
       "id": "es",
@@ -836,7 +926,7 @@
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         }
       ],
-      "last_ok": "2026-12-09T11:13:47Z",
+      "last_ok": "2026-12-09T15:35:44Z",
       "page_date": "9 de diciembre de 2026",
       "headline_es": "Recomendaciones vigentes a 9 de diciembre de 2026"
     },
@@ -863,7 +953,7 @@
           "url": "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/"
         }
       ],
-      "last_ok": "2026-12-09T11:13:49Z"
+      "last_ok": "2026-12-09T15:35:46Z"
     },
     {
       "id": "cn",
@@ -876,7 +966,7 @@
       "url": "http://sa.china-embassy.gov.cn",
       "link_label": "Chinese Embassy in Saudi Arabia (sa.china-embassy.gov.cn)",
       "headline": "Avoid domestic air travel in Saudi Arabia for now",
-      "detail": "Latest embassy reminder, 6 Dec 2026: do not go out unless necessary, stay away from tall landmark buildings, airports, energy sites and military bases, and avoid flying where possible.",
+      "detail": "Latest embassy reminder: 2026-11-21. Machine translation where available; the link opens the original Chinese notice.",
       "public_updated_at": "2026-12-06T00:00:00+00:00",
       "history": [
         {
@@ -898,6 +988,15 @@
           "url": "https://news.bjd.com.cn/2026/11/21/12038756.shtml"
         },
         {
+          "stamp": "cn-2026-11-21再次提醒在沙特中资机构和中国公民注意安全",
+          "date": "2026-11-21",
+          "kind": "warn",
+          "tag": "Embassy reminder",
+          "title": "Embassy safety reminder for Chinese citizens",
+          "text": "再次提醒在沙特中资机构和中国公民注意安全",
+          "url": "http://sa.china-embassy.gov.cn/xwdt/202611/t20261121_12064553.htm"
+        },
+        {
           "date": "2026-10-22",
           "kind": "crit",
           "tag": "Advised",
@@ -905,7 +1004,8 @@
           "text": "Citizens were urged to avoid domestic air travel in Saudi Arabia after repeated attacks on airports and key infrastructure.",
           "url": "http://sa.china-embassy.gov.cn"
         }
-      ]
+      ],
+      "last_ok": "2026-12-09T15:35:54Z"
     },
     {
       "id": "in",
@@ -937,8 +1037,27 @@
           "title": "Advisory on airport disruption",
           "text": "Indians planning travel to Saudi Arabia, including for Umrah, were told to take account of ongoing disruption at Saudi airports and possible cancellations.",
           "url": "https://newsonair.gov.in/india-issues-fresh-advisory-for-its-nationals-in-saudi-arabia-amid-flight-disruptions/"
+        },
+        {
+          "stamp": "in-https://www.eoiriyadh.gov.in/content/Advisory-2-UPDATED-3.pdf",
+          "date": "2026-10-13",
+          "kind": "warn",
+          "tag": "Embassy advisory",
+          "title": "CONTROL ROOMS NUMBERS 1700 hrs 13.10.2026",
+          "text": "",
+          "url": "https://www.eoiriyadh.gov.in/content/Advisory-2-UPDATED-3.pdf"
+        },
+        {
+          "stamp": "in-https://www.eoiriyadh.gov.in/page/travel-advisory-for-yemen-dated-11-july-2026/",
+          "date": "2026-07-11",
+          "kind": "warn",
+          "tag": "Embassy advisory",
+          "title": "Travel Advisory for Yemen dated 11 July 2026",
+          "text": "",
+          "url": "https://www.eoiriyadh.gov.in/page/travel-advisory-for-yemen-dated-11-july-2026/"
         }
-      ]
+      ],
+      "last_ok": "2026-12-09T15:36:05Z"
     }
   ],
   "map": {
