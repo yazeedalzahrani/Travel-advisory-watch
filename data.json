@@ -88,7 +88,7 @@
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html",
       "link_label": "travel.state.gov advisory",
       "headline": "Level 3: Reconsider Travel",
-      "detail": "Latest: US Embassy security alert (2 Dec 2026), countrywide (2026-12-02). The travel advisory level is shown above.",
+      "detail": "Latest embassy alert, 2 Dec 2026: heightened vigilance across the Middle East due to an increased threat of armed attacks by Iranian-supported Houthis.",
       "scale": {
         "value": 3,
         "max": 4,
@@ -249,8 +249,8 @@
       "verified": "2026-11-16",
       "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite",
       "link_label": "France Diplomatie, Conseils aux voyageurs",
-      "headline": "Date de mise à jour le : 10 novembre 2026",
-      "detail": "Official notice dated 10 novembre 2026, copied automatically from the official page.",
+      "headline": "Travel advised against except for compelling reasons (whole country, orange)",
+      "detail": "Notice dated 10 novembre 2026: formally advised against: Riyadh King Khalid and Dammam King Fahd airports, including transit; maximum vigilance against the terrorist risk. Automatic summary of the official text.",
       "scale": {
         "value": 3,
         "max": 4,
@@ -267,7 +267,7 @@
           "date": "2026-11-16",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Date de mise à jour le : 10 novembre 2026",
+          "title": "Travel advised against except for compelling reasons (whole country, orange): formally advised against: Riyadh King Khalid and Dammam King Fahd airports, including transit; maximum vigilance against the terrorist risk",
           "text": "Official notice dated 10 novembre 2026.",
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
         },
@@ -298,7 +298,8 @@
         }
       ],
       "last_ok": "2026-12-10T05:41:24Z",
-      "page_date": "10 novembre 2026"
+      "page_date": "10 novembre 2026",
+      "headline_original": "Date de mise à jour le : 10 novembre 2026"
     },
     {
       "id": "it",
@@ -311,7 +312,7 @@
       "url": "https://www.viaggiaresicuri.it/find-country/country/SAU",
       "link_label": "Viaggiare Sicuri, Arabia Saudita",
       "headline": "Postpone all travel to Saudi Arabia",
-      "detail": "Notice dated 09.12.2026: do not use Saudi airports; use those in neighbouring countries; use transport other than flights; in Riyadh, avoid the KAFD financial district and other sensitive areas; never travel to Jazan, Najran, Aseer or the Yemen border. Automatic summary of the Italian text.",
+      "detail": "Notice dated 09.12.2026: do not use Saudi airports; use those in neighbouring countries; use transport other than flights; in Riyadh, avoid the KAFD financial district and other sensitive areas; never travel to Jazan, Najran, Aseer or the Yemen border. Automatic summary of the official text.",
       "history": [
         {
           "stamp": "9f0ac30fe53a",
@@ -390,8 +391,8 @@
       "verified": "2026-11-16",
       "url": "https://www.auswaertiges-amt.de/de/202298",
       "link_label": "Auswärtiges Amt, Reisehinweise",
-      "headline": "Travel warning (Reisewarnung) for the whole country",
-      "detail": "In force since 11 Oct 2026, with Riyadh airport singled out. Travel press reports that package trips can usually be cancelled free of charge, while flight-only bookings usually cannot. Status on the official page: 30 Oct 2026.",
+      "headline": "Travel warning: do not travel to Saudi Arabia (whole country)",
+      "detail": "In force for the whole country since 11 Oct 2026, with Riyadh airport singled out. New travel and safety notices on 3, 7 and 9 Dec 2026.",
       "history": [
         {
           "stamp": "1ecff21b11cc",
@@ -571,7 +572,8 @@
         }
       ],
       "public_updated_at": "2026-12-09T15:49:09+00:00",
-      "last_ok": "2026-12-10T05:41:36Z"
+      "last_ok": "2026-12-10T05:41:36Z",
+      "headline_original": "Travel warning (Reisewarnung) for the whole country"
     },
     {
       "id": "es",
@@ -583,8 +585,8 @@
       "verified": "2026-11-16",
       "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi",
       "link_label": "exteriores.gob.es, Recomendaciones de viaje",
-      "headline": "Current recommendations as of 10 December 2026",
-      "detail": "Automatic translation from Spanish. Official notice copied from the official page; read the original Spanish text there.",
+      "headline": "Postpone travel to Saudi Arabia unless necessary",
+      "detail": "Notice dated 10 de diciembre de 2026: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open. Automatic summary of the official text.",
       "public_updated_at": null,
       "history": [
         {
@@ -592,7 +594,7 @@
           "date": "2026-12-10",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 10 de diciembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 10 de diciembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -601,7 +603,7 @@
           "date": "2026-12-09",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 9 de diciembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 9 de diciembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -610,7 +612,7 @@
           "date": "2026-12-08",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 8 de diciembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 8 de diciembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -619,7 +621,7 @@
           "date": "2026-12-07",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 7 de diciembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 7 de diciembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -628,7 +630,7 @@
           "date": "2026-12-06",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 6 de diciembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 6 de diciembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -637,7 +639,7 @@
           "date": "2026-12-05",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 5 de diciembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 5 de diciembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -646,7 +648,7 @@
           "date": "2026-12-04",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 4 de diciembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 4 de diciembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -673,7 +675,7 @@
           "date": "2026-12-03",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 3 de diciembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 3 de diciembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -691,7 +693,7 @@
           "date": "2026-12-02",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 2 de diciembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 2 de diciembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -709,7 +711,7 @@
           "date": "2026-12-01",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 1 de diciembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 1 de diciembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -718,7 +720,7 @@
           "date": "2026-11-30",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 30 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 30 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -727,7 +729,7 @@
           "date": "2026-11-29",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 29 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 29 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -745,7 +747,7 @@
           "date": "2026-11-28",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 28 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 28 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -754,7 +756,7 @@
           "date": "2026-11-26",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 26 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 26 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -772,7 +774,7 @@
           "date": "2026-11-26",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 27 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 27 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -781,7 +783,7 @@
           "date": "2026-11-25",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 25 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 25 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -808,7 +810,7 @@
           "date": "2026-11-24",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 24 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 24 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -835,7 +837,7 @@
           "date": "2026-11-23",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 23 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 23 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -844,7 +846,7 @@
           "date": "2026-11-22",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 22 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 22 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -853,7 +855,7 @@
           "date": "2026-11-21",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 21 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 21 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -871,7 +873,7 @@
           "date": "2026-11-20",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 20 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 20 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -880,7 +882,7 @@
           "date": "2026-11-19",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 19 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 19 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -907,7 +909,7 @@
           "date": "2026-11-18",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 18 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 18 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -916,7 +918,7 @@
           "date": "2026-11-17",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 17 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 17 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -943,7 +945,7 @@
           "date": "2026-11-16",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Recomendaciones vigentes a 16 de noviembre de 2026",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
           "text": "Official notice dated 16 de noviembre de 2026.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
@@ -966,7 +968,8 @@
       ],
       "last_ok": "2026-12-10T05:41:32Z",
       "page_date": "10 de diciembre de 2026",
-      "headline_es": "Recomendaciones vigentes a 10 de diciembre de 2026"
+      "headline_es": "Recomendaciones vigentes a 10 de diciembre de 2026",
+      "headline_original": "Current recommendations as of 10 December 2026"
     },
     {
       "id": "ru",
@@ -979,7 +982,7 @@
       "url": "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/",
       "link_label": "Russian Embassy in Saudi Arabia (kdmid.ru)",
       "headline": "Advised against tourist trips",
-      "detail": "The Foreign Ministry advised Russians not to travel to Saudi Arabia for tourism until active fighting ends and flights and airports return to normal. This is the latest statement I could confirm. The embassy's page is watched for changes, but check the official site before quoting it.",
+      "detail": "The Foreign Ministry advises Russians not to travel to Saudi Arabia for tourism until active fighting ends and flights return to normal. In force since March 2026.",
       "public_updated_at": null,
       "history": [
         {
@@ -1004,7 +1007,7 @@
       "url": "http://sa.china-embassy.gov.cn",
       "link_label": "Chinese Embassy in Saudi Arabia (sa.china-embassy.gov.cn)",
       "headline": "Avoid domestic air travel in Saudi Arabia for now",
-      "detail": "Latest embassy reminder: 2026-11-21. Machine translation where available; the link opens the original Chinese notice.",
+      "detail": "Latest embassy reminder, 6 Dec 2026: do not go out unless necessary, stay away from tall landmark buildings, airports, energy sites and military bases, and avoid flying where possible.",
       "public_updated_at": "2026-12-06T00:00:00+00:00",
       "history": [
         {
@@ -1047,7 +1050,7 @@
       "url": "https://www.eoiriyadh.gov.in/",
       "link_label": "Embassy of India, Riyadh (eoiriyadh.gov.in)",
       "headline": "Check flights before you travel",
-      "detail": "The embassy has issued advisories on disruption at Saudi airports and asks Indians to check flight availability before travel. This is the latest advisory I could confirm. Flight schedules change quickly, so check the embassy site before quoting it.",
+      "detail": "The embassy advises Indians to check flight availability before travel and to go to the nearest safe place during an aerial attack. Latest advisory: 19 Oct 2026.",
       "public_updated_at": "2026-10-19T00:00:00+00:00",
       "history": [
         {

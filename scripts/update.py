@@ -409,7 +409,8 @@ def update_us_embassy(d):
             found += 1
         if found:
             newest = sorted([h for h in us["history"] if h.get("tag") == "Embassy alert"], key=lambda h: h["date"])[-1]
-            us["detail"] = f"Latest: {newest['title']} ({newest['date']}). The travel advisory level is shown above."
+            day = datetime.strptime(newest["date"], "%Y-%m-%d").strftime("%-d %b %Y")
+            us["detail"] = f"Latest embassy alert, {day}: " + (newest.get("text") or newest["title"])
             us["last_ok"] = now_iso()
             return
     raise ValueError(f"no US Embassy alert feed readable: {last_err}")
@@ -437,8 +438,9 @@ def update_cn(d):
         if add_entry(cn, {"stamp": "cn-" + day + text, "date": day, "kind": "warn", "tag": "Embassy reminder",
                           "title": en or "Embassy safety reminder for Chinese citizens", "text": text, "url": href}):
             bump(cn, day)
-    newest = max(items.values(), key=lambda v: v[0])
-    cn["detail"] = f"Latest embassy reminder: {newest[0]}. Machine translation where available; the link opens the original Chinese notice."
+    latest = max(cn["history"], key=lambda h: h["date"])
+    day = datetime.strptime(latest["date"], "%Y-%m-%d").strftime("%-d %b %Y")
+    cn["detail"] = f"Latest embassy reminder, {day}: " + (latest.get("title") or "") + "."
 
 
 IN_DATE_TXT = re.compile(r"(\d{1,2})(?:st|nd|rd|th)?[\s.-]+([A-Za-z]{3,9})[\s.,-]+(20\d{2})")
@@ -482,39 +484,58 @@ def update_in(d):
             bump(ind, day)
 
 
-# --- Italy: show the advice itself in English, not the notice's generic title ------
-IT_PHRASES = [
-    ("rinviare tutti i viaggi", "Postpone all travel to Saudi Arabia"),
-    ("sconsigliati tutti i viaggi", "Advises against all travel to Saudi Arabia"),
-    ("sconsigliati i viaggi non essenziali", "Advises against non-essential travel to Saudi Arabia"),
-]
-IT_POINTS = [
-    ("non utilizzare gli aeroporti", "do not use Saudi airports; use those in neighbouring countries"),
-    ("altre modalità di trasporto", "use transport other than flights"),
-    ("KAFD", "in Riyadh, avoid the KAFD financial district and other sensitive areas"),
-    ("Jazan, Najran e Aseer", "never travel to Jazan, Najran, Aseer or the Yemen border"),
-]
+# --- Every country: show the advice itself in English, not a page title or date ---
+# Each entry: (phrase on the official page, English headline) and (phrase, English key point).
+# Matching is case-insensitive. The first headline phrase found wins.
+ADVICE = {
+    "it": ([("rinviare tutti i viaggi", "Postpone all travel to Saudi Arabia"),
+            ("sconsigliati tutti i viaggi", "Advises against all travel to Saudi Arabia"),
+            ("sconsigliati i viaggi non essenziali", "Advises against non-essential travel to Saudi Arabia")],
+           [("non utilizzare gli aeroporti", "do not use Saudi airports; use those in neighbouring countries"),
+            ("altre modalità di trasporto", "use transport other than flights"),
+            ("kafd", "in Riyadh, avoid the KAFD financial district and other sensitive areas"),
+            ("jazan, najran e aseer", "never travel to Jazan, Najran, Aseer or the Yemen border")]),
+    "fr": ([("reste du territoire est déconseillé sauf raison impérative", "Travel advised against except for compelling reasons (whole country, orange)"),
+            ("formellement déconseillé", "Travel formally advised against (red)")],
+           [("aéroport international king khalid", "formally advised against: Riyadh King Khalid and Dammam King Fahd airports, including transit"),
+            ("vigilance maximale", "maximum vigilance against the terrorist risk")]),
+    "es": ([("aplazar su viaje a arabia saudí", "Postpone travel to Saudi Arabia unless necessary"),
+            ("no viajar", "Advises against travel to Saudi Arabia")],
+           [("aeropuerto de riad mantiene una actividad muy limitada", "Riyadh airport is barely operating; most airports have delays and cancellations"),
+            ("principalmente desde el aeropuerto de jeddah", "commercial flights leave mainly from Jeddah"),
+            ("fronteras terrestres del país permanecen abiertas", "land borders remain open")]),
+    "de": ([("vor reisen nach saudi-arabien wird gewarnt", "Travel warning: do not travel to Saudi Arabia (whole country)")],
+           []),
+}
+GENERIC_RE = re.compile(r"(aggiornamento|vigentes a|current recommendations as of|mise à jour|actualisation|^\s*[0-9./ -]+\s*$)", re.I)
 
 
-def label_it_country(d):
-    c = country(d, "it")
-    snap = SNAP / "it.txt"
-    if not snap.exists():
-        return
-    text = snap.read_text(encoding="utf-8")
-    for it, en in IT_PHRASES:
-        if it in text:
-            if c.get("headline") != en:
-                c["headline_it"] = c.get("headline", "")
-            c["headline"] = en
-            break
-    points = [en for it, en in IT_POINTS if it in text]
-    when = c.get("page_date") or ""
-    if points:
-        c["detail"] = (f"Notice dated {when}: " if when else "") + "; ".join(points) + ". Automatic summary of the Italian text."
-    for h in c.get("history", []):
-        if h.get("tag") == "Official notice" and h.get("title", "").lower().startswith("arabia saudita"):
-            h["title"] = c["headline"] + (": " + "; ".join(points[:2]) if points else "")
+def label_advice(d):
+    """Run after the page watchers: replace titles and dates with the advice in plain English."""
+    for cid, (heads, pts) in ADVICE.items():
+        snap = SNAP / f"{cid}.txt"
+        if not snap.exists():
+            continue
+        c = country(d, cid)
+        text = snap.read_text(encoding="utf-8").lower()
+        head = next((en for k, en in heads if k in text), None)
+        if head:
+            if c.get("headline") != head and c.get("headline"):
+                c["headline_original"] = c["headline"]
+            c["headline"] = head
+        points = [en for k, en in pts if k in text]
+        when = c.get("page_date") or ""
+        if points:
+            c["detail"] = (f"Notice dated {when}: " if when else "") + "; ".join(points) + ". Automatic summary of the official text."
+        for h in c.get("history", []):
+            if h.get("tag") == "Official notice" and GENERIC_RE.search(h.get("title", "")) and head:
+                h["title"] = head + (": " + "; ".join(points[:2]) if points else "")
+
+
+def headline_check(d):
+    """A headline that is still a title or a date means the advice was not found: report it."""
+    return [f"{c['name']}: headline shows a page title or date, not the advice; check the official page"
+            for c in d["countries"] if GENERIC_RE.search(c.get("headline", ""))]
 
 
 def main():
@@ -530,18 +551,19 @@ def main():
         ("Exteriores Spain", lambda x: watch(x, "es", ES_URL, r"Vigentes a\s+([0-9]{1,2} de \S+ de [0-9]{4})",
                                              notice_re=r"(?P<text>Recomendaciones vigentes a (?P<date>[0-9]{1,2} de [^\n]+?))\n")),
         ("Spain translation", label_es_country),
-        ("Italy summary", label_it_country),
         ("Russian Embassy", lambda x: watch(x, "ru", RU_URL)),
         ("Auswaertiges Amt", lambda x: (update_de(x), watch(x, "de", DE_URL, r"Stand\s*-\s*([0-9]{2}\.[0-9]{2}\.[0-9]{4})"))),
         ("US Embassy alerts", update_us_embassy),
         ("China Embassy", update_cn),
         ("India Embassy", update_in),
+        ("Advice in English", label_advice),
     )
     for name, fn in sources:
         try:
             fn(d)
         except Exception as exc:  # keep previous data if a source fails
             errors.append(f"{name}: {type(exc).__name__}: {exc}")
+    errors += headline_check(d)
     d["errors"] = errors
     d["checked_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     DATA.write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
