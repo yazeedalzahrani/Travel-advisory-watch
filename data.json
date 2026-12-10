@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T05:41:52Z",
+  "checked_at": "2026-12-10T11:58:04Z",
   "errors": [],
   "countries": [
     {
@@ -75,7 +75,7 @@
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
         }
       ],
-      "last_ok": "2026-12-10T05:41:22Z"
+      "last_ok": "2026-12-10T11:57:31Z"
     },
     {
       "id": "us",
@@ -88,7 +88,7 @@
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html",
       "link_label": "travel.state.gov advisory",
       "headline": "Level 3: Reconsider Travel",
-      "detail": "Latest embassy alert, 2 Dec 2026: heightened vigilance across the Middle East due to an increased threat of armed attacks by Iranian-supported Houthis.",
+      "detail": "Latest embassy alert, 2 Dec 2026: Heightened vigilance across the Middle East due to an increased threat of armed attacks by Iranian-supported Houthis. Full statement as republished by DefconLevel; the embassy's feed has not listed it yet.",
       "scale": {
         "value": 3,
         "max": 4,
@@ -237,7 +237,7 @@
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
         }
       ],
-      "last_ok": "2026-12-10T05:41:37Z"
+      "last_ok": "2026-12-10T11:57:47Z"
     },
     {
       "id": "fr",
@@ -262,6 +262,15 @@
         ]
       },
       "history": [
+        {
+          "stamp": "e46dd6da51bf",
+          "date": "2026-12-10",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Travel advised against except for compelling reasons (whole country, orange): formally advised against: Riyadh King Khalid and Dammam King Fahd airports, including transit; maximum vigilance against the terrorist risk",
+          "text": "Official notice dated 10 novembre 2026.",
+          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
+        },
         {
           "stamp": "b50f44dea4aa",
           "date": "2026-11-16",
@@ -297,7 +306,7 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
         }
       ],
-      "last_ok": "2026-12-10T05:41:24Z",
+      "last_ok": "2026-12-10T11:57:32Z",
       "page_date": "10 novembre 2026",
       "headline_original": "Date de mise à jour le : 10 novembre 2026"
     },
@@ -330,6 +339,15 @@
           "tag": "Official notice",
           "title": "Postpone all travel to Saudi Arabia; do not use Saudi airports",
           "text": "Security worsened further. Use airports in neighbouring countries and travel by land; in Riyadh avoid the KAFD district; never travel to Jazan, Najran, Aseer or the Yemen border. Italians already there should weigh whether to stay.",
+          "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
+        },
+        {
+          "stamp": "1fdc457968ee",
+          "date": "2026-12-09",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Postpone all travel to Saudi Arabia: do not use Saudi airports; use those in neighbouring countries; use transport other than flights",
+          "text": "Official notice dated 09.12.2026.",
           "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
         },
         {
@@ -376,10 +394,11 @@
           "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
         }
       ],
-      "last_ok": "2026-12-10T05:41:28Z",
+      "last_ok": "2026-12-10T11:57:39Z",
       "page_date": "09.12.2026",
       "headline_it": "Arabia Saudita: Sicurezza - Aggiornamento.",
-      "public_updated_at": "2026-12-09T00:00:00+00:00"
+      "public_updated_at": "2026-12-09T00:00:00+00:00",
+      "headline_original": "Arabia Saudita: Sicurezza - Aggiornamento."
     },
     {
       "id": "de",
@@ -572,7 +591,7 @@
         }
       ],
       "public_updated_at": "2026-12-09T15:49:09+00:00",
-      "last_ok": "2026-12-10T05:41:36Z",
+      "last_ok": "2026-12-10T11:57:47Z",
       "headline_original": "Travel warning (Reisewarnung) for the whole country"
     },
     {
@@ -591,6 +610,15 @@
       "history": [
         {
           "stamp": "30e5b166f5ff",
+          "date": "2026-12-10",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
+          "text": "Official notice dated 10 de diciembre de 2026.",
+          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
+        },
+        {
+          "stamp": "1a2519cf1341",
           "date": "2026-12-10",
           "kind": "warn",
           "tag": "Official notice",
@@ -966,7 +994,7 @@
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         }
       ],
-      "last_ok": "2026-12-10T05:41:32Z",
+      "last_ok": "2026-12-10T11:57:42Z",
       "page_date": "10 de diciembre de 2026",
       "headline_es": "Recomendaciones vigentes a 10 de diciembre de 2026",
       "headline_original": "Current recommendations as of 10 December 2026"
@@ -994,7 +1022,7 @@
           "url": "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/"
         }
       ],
-      "last_ok": "2026-12-10T05:41:34Z"
+      "last_ok": "2026-12-10T11:57:44Z"
     },
     {
       "id": "cn",
@@ -1007,7 +1035,7 @@
       "url": "http://sa.china-embassy.gov.cn",
       "link_label": "Chinese Embassy in Saudi Arabia (sa.china-embassy.gov.cn)",
       "headline": "Avoid domestic air travel in Saudi Arabia for now",
-      "detail": "Latest embassy reminder, 6 Dec 2026: do not go out unless necessary, stay away from tall landmark buildings, airports, energy sites and military bases, and avoid flying where possible.",
+      "detail": "Latest embassy reminder, 6 Dec 2026: Do not go out unless necessary, and avoid flying where possible.",
       "public_updated_at": "2026-12-06T00:00:00+00:00",
       "history": [
         {
@@ -1037,7 +1065,7 @@
           "url": "http://sa.china-embassy.gov.cn"
         }
       ],
-      "last_ok": "2026-12-10T05:41:41Z"
+      "last_ok": "2026-12-10T11:57:52Z"
     },
     {
       "id": "in",
@@ -1089,7 +1117,7 @@
           "url": "https://www.eoiriyadh.gov.in/page/travel-advisory-for-yemen-dated-11-july-2026/"
         }
       ],
-      "last_ok": "2026-12-10T05:41:52Z"
+      "last_ok": "2026-12-10T11:58:04Z"
     }
   ],
   "map": {
