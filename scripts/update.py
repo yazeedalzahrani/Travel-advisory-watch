@@ -217,7 +217,7 @@ def watch(d, cid, url, date_re=None, notice_re=None):
                 except ValueError:
                     pass
             add_entry(c, {
-                "stamp": hashlib.sha1(notice_text.encode()).hexdigest()[:12],
+                "stamp": hashlib.sha1((notice_text + "|" + notice_date).encode()).hexdigest()[:12],
                 "date": iso or datetime.now(timezone.utc).date().isoformat(),
                 "kind": "warn", "tag": "Official notice",
                 "title": title_text,
@@ -482,6 +482,41 @@ def update_in(d):
             bump(ind, day)
 
 
+# --- Italy: show the advice itself in English, not the notice's generic title ------
+IT_PHRASES = [
+    ("rinviare tutti i viaggi", "Postpone all travel to Saudi Arabia"),
+    ("sconsigliati tutti i viaggi", "Advises against all travel to Saudi Arabia"),
+    ("sconsigliati i viaggi non essenziali", "Advises against non-essential travel to Saudi Arabia"),
+]
+IT_POINTS = [
+    ("non utilizzare gli aeroporti", "do not use Saudi airports; use those in neighbouring countries"),
+    ("altre modalità di trasporto", "use transport other than flights"),
+    ("KAFD", "in Riyadh, avoid the KAFD financial district and other sensitive areas"),
+    ("Jazan, Najran e Aseer", "never travel to Jazan, Najran, Aseer or the Yemen border"),
+]
+
+
+def label_it_country(d):
+    c = country(d, "it")
+    snap = SNAP / "it.txt"
+    if not snap.exists():
+        return
+    text = snap.read_text(encoding="utf-8")
+    for it, en in IT_PHRASES:
+        if it in text:
+            if c.get("headline") != en:
+                c["headline_it"] = c.get("headline", "")
+            c["headline"] = en
+            break
+    points = [en for it, en in IT_POINTS if it in text]
+    when = c.get("page_date") or ""
+    if points:
+        c["detail"] = (f"Notice dated {when}: " if when else "") + "; ".join(points) + ". Automatic summary of the Italian text."
+    for h in c.get("history", []):
+        if h.get("tag") == "Official notice" and h.get("title", "").lower().startswith("arabia saudita"):
+            h["title"] = c["headline"] + (": " + "; ".join(points[:2]) if points else "")
+
+
 def main():
     d = json.loads(DATA.read_text(encoding="utf-8"))
     errors = []
@@ -495,6 +530,7 @@ def main():
         ("Exteriores Spain", lambda x: watch(x, "es", ES_URL, r"Vigentes a\s+([0-9]{1,2} de \S+ de [0-9]{4})",
                                              notice_re=r"(?P<text>Recomendaciones vigentes a (?P<date>[0-9]{1,2} de [^\n]+?))\n")),
         ("Spain translation", label_es_country),
+        ("Italy summary", label_it_country),
         ("Russian Embassy", lambda x: watch(x, "ru", RU_URL)),
         ("Auswaertiges Amt", lambda x: (update_de(x), watch(x, "de", DE_URL, r"Stand\s*-\s*([0-9]{2}\.[0-9]{2}\.[0-9]{4})"))),
         ("US Embassy alerts", update_us_embassy),
