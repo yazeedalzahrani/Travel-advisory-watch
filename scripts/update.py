@@ -210,7 +210,7 @@ def watch(d, cid, url, date_re=None, notice_re=None):
             c["detail"] = f"Official notice dated {notice_date}, copied automatically from the official page."
             c["page_date"] = notice_date
             iso = None
-            for fmt in ("%d.%m.%Y", "%d/%m/%Y"):
+            for fmt in ("%d.%m.%Y", "%d/%m/%Y", "%d %B %Y"):
                 try:
                     iso = datetime.strptime(notice_date, fmt).date().isoformat()
                     break
@@ -504,6 +504,15 @@ ADVICE = {
            [("aeropuerto de riad mantiene una actividad muy limitada", "Riyadh airport is barely operating; most airports have delays and cancellations"),
             ("principalmente desde el aeropuerto de jeddah", "commercial flights leave mainly from Jeddah"),
             ("fronteras terrestres del país permanecen abiertas", "land borders remain open")]),
+    "ca": ([("saudi arabia - avoid all travel", "Avoid all travel (whole country)"),
+            ("saudi arabia - avoid non-essential travel", "Avoid non-essential travel, with no-go areas"),
+            ("saudi arabia - exercise a high degree of caution", "Exercise a high degree of caution, with no-go areas"),
+            ("avoid all travel to saudi arabia", "Avoid all travel (whole country)"),
+            ("avoid non-essential travel to saudi arabia", "Avoid non-essential travel (whole country)"),
+            ("exercise a high degree of caution", "Exercise a high degree of caution")],
+           [("king abdullah financial district", "avoid all travel to Riyadh's King Abdullah Financial District"),
+            ("asir, jazan and najran", "avoid all travel to Asir, Jazan and Najran provinces"),
+            ("border with yemen - avoid all travel", "avoid all travel to the Yemen border")]),
     "de": ([("vor reisen nach saudi-arabien wird gewarnt", "Travel warning: do not travel to Saudi Arabia (whole country)")],
            []),
 }
@@ -519,6 +528,10 @@ def label_advice(d):
         c = country(d, cid)
         text = snap.read_text(encoding="utf-8").lower()
         head = next((en for k, en in heads if k in text), None)
+        if cid == "ca" and head and c.get("scale"):
+            c["scale"]["value"] = 4 if head.startswith("Avoid all") else 3 if head.startswith("Avoid non") else 2
+        if cid == "ca" and not head and c.get("headline_seed"):
+            c["headline"] = c["headline_seed"]  # never show the "Latest updates" line as the advice
         if head:
             if c.get("headline") != head and c.get("headline"):
                 c["headline_original"] = c["headline"]
@@ -536,6 +549,80 @@ def headline_check(d):
     """A headline that is still a title or a date means the advice was not found: report it."""
     return [f"{c['name']}: headline shows a page title or date, not the advice; check the official page"
             for c in d["countries"] if GENERIC_RE.search(c.get("headline", ""))]
+
+
+# --- New markets: Canada (page watch) and six ministries/embassies (news-list watch) ----
+CA_URL = "https://travel.gc.ca/destinations/saudi-arabia"
+
+LIST_SOURCES = {
+    # cid: (pages to read, keyword that marks a Saudi-related notice, DeepL source language)
+    "my": (["https://www.kln.gov.my/web/guest/press-release"], r"saudi|middle east|travel advisory", "MS"),
+    "id": (["https://kemlu.go.id/riyadh/berita", "https://kemlu.go.id/berita"], r"arab saudi|saudi|umrah", "ID"),
+    "tr": (["https://riyad.be.mfa.gov.tr/Mission/Announcements"], r"suudi|güvenlik|seyahat uyar", "TR"),
+    "kz": (["https://www.gov.kz/memleket/entities/mfa/press/news?lang=ru",
+            "https://www.gov.kz/memleket/entities/mfa-riyadh/press/news?lang=ru"], r"саудов|эр-рияд|саудиялық", "RU"),
+    "bd": (["https://riyadh.mofa.gov.bd/en/site/notices", "https://riyadh.mofa.gov.bd/en/site/press_release"],
+           r"advis|urgent|alert|security|safety|caution|conflict|middle east", None),
+    "uz": (["https://gov.uz/en/mfa/news", "https://dunyo.info/en/sootechestvenniki"], r"saudi", None),
+}
+MONTHS = {m.lower(): i for i, m in enumerate(
+    ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], 1)}
+MONTHS.update({m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)})
+
+
+def any_date(s):
+    """Find a date in a link's text or address; None if there is none."""
+    for rx, order in ((r"(20\d{2})[-/](\d{1,2})[-/](\d{1,2})", "ymd"), (r"/t(20\d{2})(\d{2})(\d{2})", "ymd"),
+                      (r"(\d{1,2})[./](\d{1,2})[./](20\d{2})", "dmy")):
+        m = re.search(rx, s)
+        if m:
+            a, b, c = (int(x) for x in m.groups())
+            y, mo, dd = (a, b, c) if order == "ymd" else (c, b, a)
+            if 1 <= mo <= 12 and 1 <= dd <= 31:
+                return f"{y:04d}-{mo:02d}-{dd:02d}"
+    m = re.search(r"(\d{1,2})\s+([A-Za-z]{3,9})\.?,?\s+(20\d{2})", s) or re.search(r"([A-Za-z]{3,9})\s+(\d{1,2}),?\s+(20\d{2})", s)
+    if m:
+        g = m.groups()
+        day, mon = (g[0], g[1]) if g[0].isdigit() else (g[1], g[0])
+        mo = MONTHS.get(mon.lower()) or MONTHS.get(mon.lower()[:3])
+        if mo:
+            return f"{int(g[2]):04d}-{mo:02d}-{int(day):02d}"
+    return None
+
+
+def watch_list(d, cid):
+    """Read a ministry's or embassy's news list and log each new Saudi-related notice with its own link."""
+    pages, kw, lang = LIST_SOURCES[cid]
+    c = country(d, cid)
+    found, ok_pages = {}, 0
+    for page in pages:
+        try:
+            links = page_links(page)
+        except Exception:
+            continue
+        if links:
+            ok_pages += 1
+        for href, text in links:
+            if len(text) < 12 or not re.search(kw, f"{text} {urllib.parse.unquote(href)}", re.I):
+                continue
+            found.setdefault(href, (any_date(f"{text} {href}"), text))
+    if not ok_pages:
+        raise ValueError("no page could be read")
+    c["last_ok"] = now_iso()
+    today = datetime.now(timezone.utc).date().isoformat()
+    SNAP.mkdir(exist_ok=True)
+    snap = SNAP / f"{cid}.txt"
+    first = not snap.exists()
+    seen = set() if first else set(snap.read_text(encoding="utf-8").split("\n"))
+    snap.write_text("\n".join(sorted(seen | set(found))), encoding="utf-8")
+    if first:
+        return  # first run: remember what is already published, report only what appears after this
+    for href, (day, text) in [(h, v) for h, v in found.items() if h not in seen][:10]:
+        en = translate(text, lang) if lang else None
+        if add_entry(c, {"stamp": f"{cid}-" + href, "date": day or today, "kind": "warn", "tag": "Official notice",
+                         "title": (en or text)[:160], "text": text[:200] if en else "", "url": href}):
+            bump(c, day or today)
+            c["detail"] = f"Latest notice, {datetime.fromisoformat(day or today):%d %b %Y}: {(en or text)[:160]}"
 
 
 def main():
@@ -556,6 +643,14 @@ def main():
         ("US Embassy alerts", update_us_embassy),
         ("China Embassy", update_cn),
         ("India Embassy", update_in),
+        ("Canada travel.gc.ca", lambda x: watch(x, "ca", CA_URL, r"Last updated:\s*([0-9]{1,2} \w+ 20\d\d)",
+                                                notice_re=r"Latest updates:\s*(?P<text>[^\n]+)\n(?:[^\n]*\n){0,4}?Last updated:\s*(?P<date>[0-9]{1,2} \w+ 20\d\d)")),
+        ("Malaysia Wisma Putra", lambda x: watch_list(x, "my")),
+        ("Indonesia Kemlu", lambda x: watch_list(x, "id")),
+        ("Turkey Embassy Riyadh", lambda x: watch_list(x, "tr")),
+        ("Kazakhstan MFA", lambda x: watch_list(x, "kz")),
+        ("Bangladesh Embassy Riyadh", lambda x: watch_list(x, "bd")),
+        ("Uzbekistan MFA", lambda x: watch_list(x, "uz")),
         ("Advice in English", label_advice),
     )
     for name, fn in sources:

@@ -1118,6 +1118,217 @@
         }
       ],
       "last_ok": "2026-12-10T11:58:04Z"
+    },
+    {
+      "id": "ca",
+      "code": "CA",
+      "name": "Canada",
+      "authority": "Global Affairs Canada (travel.gc.ca)",
+      "lang": "English",
+      "mode": "auto",
+      "url": "https://travel.gc.ca/destinations/saudi-arabia",
+      "link_label": "travel.gc.ca: Saudi Arabia",
+      "headline": "Avoid non-essential travel, with no-go areas",
+      "detail": "Avoid all travel to Riyadh's King Abdullah Financial District, to Asir, Jazan and Najran provinces, and to the Yemen border. Last updated 23 Nov 2026.",
+      "public_updated_at": "2026-11-23T00:00:00+00:00",
+      "scale": {
+        "value": 3,
+        "max": 4,
+        "names": [
+          "Normal precautions",
+          "High degree of caution",
+          "Avoid non-essential travel",
+          "Avoid all travel"
+        ]
+      },
+      "history": [
+        {
+          "stamp": "seed-2026-11-23-Avoid all travel to ",
+          "date": "2026-11-23",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Avoid all travel to the King Abdullah Financial District, Riyadh",
+          "text": "",
+          "url": "https://travel.gc.ca/destinations/saudi-arabia"
+        }
+      ],
+      "verified": "2026-12-11",
+      "last_ok": null,
+      "headline_seed": "Avoid non-essential travel, with no-go areas"
+    },
+    {
+      "id": "my",
+      "code": "MY",
+      "name": "Malaysia",
+      "authority": "Ministry of Foreign Affairs (Wisma Putra)",
+      "lang": "English / Malay",
+      "mode": "auto",
+      "url": "https://www.kln.gov.my/web/guest/press-release",
+      "link_label": "Wisma Putra press releases (kln.gov.my)",
+      "headline": "Avoid high-risk areas and follow Saudi safety directives",
+      "detail": "The Malaysian Embassy in Riyadh asks Malaysians in Saudi Arabia to stay calm, avoid high-risk areas and register their whereabouts. Latest statement: 9 Oct 2026.",
+      "public_updated_at": "2026-10-09T00:00:00+00:00",
+      "history": [
+        {
+          "stamp": "seed-2026-10-09-Malaysians in Saudi ",
+          "date": "2026-10-09",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Malaysians in Saudi Arabia advised to avoid high-risk areas",
+          "text": "",
+          "url": "https://www.nst.com.my/amp/news/nation/2026/10/1552018/malaysians-saudi-arabia-advised-avoid-high-risk-areas-amid-security"
+        },
+        {
+          "stamp": "seed-2026-03-05-Updated travel advis",
+          "date": "2026-03-05",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Updated travel advisory for conflict areas in the Middle East",
+          "text": "",
+          "url": "https://www.kln.gov.my/web/guest/post/-latest-5-march-2026-updated-travel-advisory-for-conflict-areas-in-the-middle-east-and-notice-of-evacuation"
+        }
+      ],
+      "verified": "2026-12-11",
+      "last_ok": null
+    },
+    {
+      "id": "id",
+      "code": "ID",
+      "name": "Indonesia",
+      "authority": "Ministry of Foreign Affairs (Kemlu) / Embassy in Riyadh",
+      "lang": "Indonesian",
+      "mode": "auto",
+      "url": "https://kemlu.go.id/riyadh/berita",
+      "link_label": "KBRI Riyadh news (kemlu.go.id)",
+      "headline": "Limit non-urgent travel and stay alert",
+      "detail": "Kemlu asks Indonesians to stay alert, avoid risky locations and limit non-urgent travel, including for Umrah plans. Latest statement: 13 Oct 2026.",
+      "public_updated_at": "2026-10-13T00:00:00+00:00",
+      "history": [
+        {
+          "stamp": "seed-2026-10-13-Limit non-urgent tra",
+          "date": "2026-10-13",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Limit non-urgent travel to Saudi Arabia, including Umrah",
+          "text": "",
+          "url": "https://afu.id/internasional/travel-warning-saudi-kemenlu-imbau-tunda-umrah-hindari-serangan-hothi"
+        },
+        {
+          "stamp": "seed-2026-10-11-Embassy asks Indones",
+          "date": "2026-10-11",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Embassy asks Indonesians in Riyadh to avoid risky locations",
+          "text": "",
+          "url": "https://news.republika.co.id/berita/tmroq4393/peringatan-wni-di-saudi-agar-hindari-tempat-rawan"
+        }
+      ],
+      "verified": "2026-12-11",
+      "last_ok": null
+    },
+    {
+      "id": "tr",
+      "code": "TR",
+      "name": "Türkiye",
+      "authority": "Embassy of Türkiye, Riyadh",
+      "lang": "Turkish",
+      "mode": "auto",
+      "url": "https://riyad.be.mfa.gov.tr/Mission/Announcements",
+      "link_label": "Embassy of Türkiye, Riyadh: announcements",
+      "headline": "No travel warning; stay alert to embassy updates",
+      "detail": "Türkiye has not issued a travel warning for Saudi Arabia. Its embassies in the region have asked citizens to stay alert and follow official updates.",
+      "public_updated_at": "2026-11-03T00:00:00+00:00",
+      "history": [
+        {
+          "stamp": "seed-2026-11-03-Visa exemption for d",
+          "date": "2026-11-03",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Visa exemption for diplomatic and special passports from 6 Nov",
+          "text": "",
+          "url": "https://www.foreks.com/haber/detay/6ae9cc9f422c786f3f7afc03/AA/tr/suudi-arabistan-ile-turkiye-arasindaki-vize-muafiyeti-anlasmasi-6-kasim-dan-itibaren-yururluge-girecek-03-11-26/"
+        }
+      ],
+      "verified": "2026-12-11",
+      "last_ok": null
+    },
+    {
+      "id": "kz",
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "authority": "Ministry of Foreign Affairs of Kazakhstan",
+      "lang": "Russian / Kazakh",
+      "mode": "auto",
+      "url": "https://www.gov.kz/memleket/entities/mfa/press/news?lang=ru",
+      "link_label": "MFA Kazakhstan news (gov.kz)",
+      "headline": "Postpone non-urgent trips",
+      "detail": "The MFA advises Kazakh citizens to postpone non-urgent trips, avoid crowds and visit airports only when necessary. Latest statement: 12 Oct 2026.",
+      "public_updated_at": "2026-10-12T00:00:00+00:00",
+      "history": [
+        {
+          "stamp": "seed-2026-10-12-Postpone non-urgent ",
+          "date": "2026-10-12",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Postpone non-urgent trips; avoid airports unless necessary",
+          "text": "",
+          "url": "https://kazpravda.kz/n/mid-obratilsya-k-kazahstantsam-nahodyashchimsya-v-saudovskoy-aravii/"
+        }
+      ],
+      "verified": "2026-12-11",
+      "last_ok": null
+    },
+    {
+      "id": "bd",
+      "code": "BD",
+      "name": "Bangladesh",
+      "authority": "Embassy of Bangladesh, Riyadh",
+      "lang": "English / Bengali",
+      "mode": "auto",
+      "url": "https://riyadh.mofa.gov.bd/en/site/notices",
+      "link_label": "Embassy of Bangladesh, Riyadh: notices",
+      "headline": "Stay alert; avoid risky and crowded places",
+      "detail": "The embassy asks Bangladeshis to avoid high-risk and crowded places, follow Saudi instructions and not share conflict footage. Latest notice: 12 Oct 2026.",
+      "public_updated_at": "2026-10-12T00:00:00+00:00",
+      "history": [
+        {
+          "stamp": "seed-2026-10-12-Urgent notice: avoid",
+          "date": "2026-10-12",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Urgent notice: avoid risky places and conflict footage",
+          "text": "",
+          "url": "https://bdnews24.com/bangladesh/3aoazz7ix6"
+        }
+      ],
+      "verified": "2026-12-11",
+      "last_ok": null
+    },
+    {
+      "id": "uz",
+      "code": "UZ",
+      "name": "Uzbekistan",
+      "authority": "Embassy of Uzbekistan, Riyadh / MFA",
+      "lang": "Uzbek / Russian / English",
+      "mode": "auto",
+      "url": "https://gov.uz/en/mfa/news",
+      "link_label": "MFA Uzbekistan news (gov.uz)",
+      "headline": "Check flights; avoid the Yemen border",
+      "detail": "The embassy says the situation inside Saudi Arabia is stable, but asks citizens to expect flight changes and stay away from the Yemen border. Latest statement: 9 Oct 2026.",
+      "public_updated_at": "2026-10-09T00:00:00+00:00",
+      "history": [
+        {
+          "stamp": "seed-2026-10-09-Check flight changes",
+          "date": "2026-10-09",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Check flight changes and avoid the Yemen border",
+          "text": "",
+          "url": "https://dunyo.info/en/sootechestvenniki/vnimaniyu-grazhdan-uzbekistana-nahodyashchihsya-ili-planiruyushchih"
+        }
+      ],
+      "verified": "2026-12-11",
+      "last_ok": null
     }
   ],
   "map": {
