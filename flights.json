@@ -757,78 +757,90 @@
   ],
   "returns": [
     {
-      "airlines": "Royal Jordanian, Gulf Air, Qatar Airways, Oman Air, MEA, Jazeera, Nile Air, Badr, PIA, Air Cairo, SyrianAir, Fly Jinnah, AirSial, Air Arabia",
+      "airlines": "Gulf Air, Oman Air, SalamAir, Royal Jordanian, Kuwait Airways, Jazeera Airways, MEA, Qatar Airways, Turkish Airlines, Pegasus, AJet, Air Arabia, Air Arabia Egypt, Air Cairo, Nile Air, flyplus, Ethiopian, Badr, Sudan Airways, PIA, airblue, AirSial, Fly Jinnah, Biman, SolitAir",
       "date": "Back now",
       "level": "ok",
-      "note": "Already flying to Riyadh"
+      "note": "Landed at RUH 10–11 Dec. Some single flights cancelled (one Qatar Airways, one Turkish)"
     },
     {
-      "airlines": "airblue",
-      "date": "16 Nov 2026",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "airlines": "Kuwait Airways, EgyptAir",
-      "date": "20 Nov 2026",
-      "level": "warn",
-      "note": ""
-    },
-    {
-      "airlines": "Turkish Airlines",
-      "date": "21 Nov 2026",
-      "level": "warn",
-      "note": ""
-    },
-    {
-      "airlines": "flydubai, Emirates",
-      "date": "28 Nov 2026",
-      "level": "warn",
-      "note": ""
-    },
-    {
-      "airlines": "Etihad, Air India, Air India Express, IndiGo, Akasa, US-Bangla, SriLankan (1 Dec), SalamAir (3 Dec)",
-      "date": "Dec 2026",
-      "level": "warn",
-      "note": ""
-    },
-    {
-      "airlines": "KLM",
-      "date": "5 Jan 2027",
-      "level": "warn",
-      "note": ""
-    },
-    {
-      "airlines": "Lufthansa, ITA Airways",
-      "date": "8 Jan 2027",
-      "level": "warn",
-      "note": "Earlier 27 Oct list said 19 Nov; the 17 Nov report gives 8 Jan"
-    },
-    {
-      "airlines": "British Airways, Air France",
-      "date": "11 Jan 2027",
-      "level": "warn",
-      "note": ""
-    },
-    {
-      "airlines": "Cathay Pacific",
-      "date": "1 Feb 2027",
-      "level": "warn",
-      "note": ""
-    },
-    {
-      "airlines": "Philippine Airlines, Biman",
-      "date": "Date TBA",
+      "airlines": "Turkish Airlines TK144 (Istanbul)",
+      "date": "Cancelled to 19 Dec 2026",
       "level": "crit",
-      "note": "Biman was listed for 1 Nov in the 27 Oct report"
+      "note": "Other Turkish flights (TK140) are operating"
+    },
+    {
+      "airlines": "flydubai",
+      "date": "Not operating",
+      "level": "crit",
+      "note": "Both Dubai flights on 11 Dec cancelled; was due back 28 Nov"
+    },
+    {
+      "airlines": "Emirates",
+      "date": "Not operating",
+      "level": "crit",
+      "note": "Not at RUH and not on sale for 15 Dec; was due back 28 Nov"
+    },
+    {
+      "airlines": "Etihad",
+      "date": "Not on sale",
+      "level": "crit",
+      "note": "No Abu Dhabi to Riyadh nonstop listed for 15 Dec"
+    },
+    {
+      "airlines": "EgyptAir, Air India, Air India Express, IndiGo, US-Bangla, SriLankan, SyrianAir",
+      "date": "Not seen",
+      "level": "warn",
+      "note": "Not at RUH 10–11 Dec; were due back Nov–Dec"
     },
     {
       "airlines": "Akasa Air",
-      "date": "No Riyadh flights on sale",
+      "date": "Not operating",
+      "level": "crit",
+      "note": "Kochi flight cancelled 10 Dec"
+    },
+    {
+      "airlines": "KLM",
+      "date": "5 Jan 2027 (planned)",
+      "level": "crit",
+      "note": "No Amsterdam nonstop on sale for 6 or 8 Jan; KLM has routed via Dammam before"
+    },
+    {
+      "airlines": "Lufthansa",
+      "date": "8 Jan 2027",
+      "level": "ok",
+      "note": "On sale: Frankfurt to Riyadh, 9 Jan"
+    },
+    {
+      "airlines": "ITA Airways",
+      "date": "8 Jan 2027 (planned)",
+      "level": "warn",
+      "note": "Codeshare only: ITA code on Saudia's Rome flights, no ITA aircraft"
+    },
+    {
+      "airlines": "British Airways",
+      "date": "11 Jan 2027",
+      "level": "ok",
+      "note": "On sale: London Heathrow to Riyadh, 12 Jan"
+    },
+    {
+      "airlines": "Air France",
+      "date": "11 Jan 2027 (planned)",
+      "level": "crit",
+      "note": "Not on sale: only Saudia from Paris on 12 and 14 Jan"
+    },
+    {
+      "airlines": "Cathay Pacific",
+      "date": "1 Feb 2027 (planned)",
+      "level": "crit",
+      "note": "No Hong Kong nonstop on sale for 2 Feb"
+    },
+    {
+      "airlines": "Philippine Airlines",
+      "date": "Date TBA",
       "level": "crit",
       "note": ""
     }
   ],
-  "returns_source": "Flightradar24 / Google Flights, 17 Nov 2026 report (v30)",
+  "returns_source": "Flightradar24 RUH arrivals (10–11 Dec) and Google Flights checks, 11 Dec 2026",
   "notes": []
 }
