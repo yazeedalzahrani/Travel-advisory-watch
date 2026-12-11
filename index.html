@@ -271,6 +271,31 @@ li.latest { animation-name: slidein, glow; animation-duration: .55s, 2.6s; anima
   .traffic .tnum .c b { color: #E5484D; }
   .traffic p { margin: 0 0 6px; font-size: 13px; line-height: 1.45; }
   .traffic a { font-size: 12.5px; }
+  .tbub { fill: var(--accent); fill-opacity: .14; stroke: var(--accent); stroke-opacity: .45; stroke-width: 1.2; pointer-events: none; transform-box: fill-box; transform-origin: center; animation: bubin .9s ease-out both; }
+  .tbub.zero { fill: none; stroke: var(--crit); stroke-opacity: .8; stroke-dasharray: 4 4; }
+  @keyframes bubin { from { transform: scale(.2); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+  .tcount { font-size: 10.5px; font-weight: 700; fill: var(--muted); paint-order: stroke; stroke: var(--sea); stroke-width: 3px; pointer-events: none; }
+  .tcount .x { fill: var(--crit); }
+  .fboard { grid-column: 1 / -1; margin-top: 14px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface); }
+  .fboard .fh { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 12px 16px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  .fboard .fh h3 { margin: 0; font-size: 15px; }
+  .fboard .fh span { font-size: 12px; color: var(--muted); }
+  .fboard table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .fboard th { text-align: left; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 600; padding: 8px 16px; }
+  .fboard td { padding: 9px 16px; border-top: 1px solid var(--line); vertical-align: middle; }
+  .fboard tr.row { cursor: pointer; transition: background .2s; }
+  .fboard tr.row:hover, .fboard tr.row.on { background: rgba(201,164,92,.12); }
+  .fboard .ap b { display: block; } .fboard .ap small { color: var(--muted); font-size: 12px; }
+  .fboard .bar { display: flex; align-items: center; gap: 10px; min-width: 160px; }
+  .fboard .bar i { display: block; height: 10px; border-radius: 5px; background: var(--accent); opacity: .8; transform-origin: left; animation: barin .8s ease-out both; }
+  @keyframes barin { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  .fboard .bar b { min-width: 34px; }
+  .fboard .cx { display: inline-block; min-width: 30px; text-align: center; padding: 3px 9px; border-radius: 999px; font-weight: 700; font-size: 13px; background: rgba(0,0,0,.05); color: var(--muted); }
+  .fboard .cx.on { background: rgba(229,72,77,.14); color: var(--crit); }
+  .fboard .none { color: var(--crit); font-weight: 700; font-size: 13px; }
+  .fboard .fsrc { padding: 10px 16px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--line); }
+  @media (max-width: 600px) { .fboard .ap small { display: none; } .fboard .bar { min-width: 110px; } .fboard td, .fboard th { padding: 8px 10px; } }
+  @media (prefers-reduced-motion: reduce) { .tbub, .fboard .bar i { animation: none; } }
 </style>
 </head>
 <body>
@@ -304,6 +329,7 @@ li.latest { animation-name: slidein, glow; animation-duration: .55s, 2.6s; anima
       <p class="hint">Tap an airport on the map to see what each government says.</p>
       <ul id="d-list"></ul>
     </div>
+    <div class="fboard" id="fboard" aria-label="Flights by airport"></div>
     <p class="mapnote">Schematic map: outlines and distances are approximate. The 10km and 80km bands are the UK advice, 100km is France. Germany uses a 30km strip.</p>
   </section>
 
@@ -515,7 +541,27 @@ li.latest { animation-name: slidein, glow; animation-duration: .55s, 2.6s; anima
       });
       svg.querySelectorAll(".pin").forEach(function (p) { p.setAttribute("aria-pressed", p === pin ? "true" : "false"); });
     }
-    var first = null;
+    var first = null, pinsById = {};
+    var maxArr = Math.max.apply(null, list.map(function (a) { return a.traffic ? a.traffic.arrivals : 0; })) || 1;
+    // Traffic bubbles: area grows with arrivals; a dashed red ring marks an airport with no flights
+    list.forEach(function (a, i) {
+      if (!a.traffic) return;
+      var q = px(a.lon, a.lat), n = a.traffic.arrivals;
+      var r = n ? 10 + 30 * Math.sqrt(n / maxArr) : 14;
+      var b = sv("circle", { cx: q[0], cy: q[1], r: r, "class": "tbub" + (n ? "" : " zero") });
+      b.style.animationDelay = (i * 0.08) + "s";
+      svg.appendChild(b);
+      // Count sits as a second line by the airport's name: [dx, dy, anchor]
+      var OFF = { ruh: [12, 18, "start"], jed: [12, 18, "start"], med: [12, -12, "start"], dmm: [-12, -12, "end"],
+                  abh: [-12, -6, "end"], njr: [12, 18, "start"], jaz: [-12, 4, "end"] };
+      var o = OFF[a.id] || [12, 18, "start"];
+      var t = sv("text", { x: q[0] + o[0], y: q[1] + o[1], "text-anchor": o[2], "class": "tcount" });
+      if (n) {
+        t.appendChild(document.createTextNode(n + " arrivals"));
+        if (a.traffic.cancelled) { var x = sv("tspan", { "class": "x" }); x.textContent = " · " + a.traffic.cancelled + " cancelled"; t.appendChild(x); }
+      } else { var z = sv("tspan", { "class": "x" }); z.textContent = "no flights"; t.appendChild(z); }
+      svg.appendChild(t);
+    });
     list.forEach(function (a) {
       var q = px(a.lon, a.lat);
       var pin = sv("g", { "class": "pin " + a.state, tabindex: "0", role: "button", "aria-pressed": "false", "aria-label": a.name });
@@ -527,9 +573,37 @@ li.latest { animation-name: slidein, glow; animation-duration: .55s, 2.6s; anima
       pin.addEventListener("click", function () { show(a, pin); });
       pin.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(a, pin); } });
       svg.appendChild(pin);
+      pinsById[a.id] = pin;
       if (a.id === "ruh") first = [a, pin];
     });
     if (first) show(first[0], first[1]);
+    // Board: Airport | Arrivals | Cancelled, busiest first; a row selects its airport on the map
+    var fb = document.getElementById("fboard"), withT = list.filter(function (a) { return a.traffic; });
+    if (fb && withT.length) {
+      var t0 = withT[0].traffic;
+      var rows = withT.slice().sort(function (x, y) { return y.traffic.arrivals - x.traffic.arrivals; });
+      var h = '<div class="fh"><h3>Flights by airport, ' + t0.as_of + '</h3><span>Arrivals listed over 24 hours</span></div>' +
+        '<table><thead><tr><th>Airport</th><th>Arrivals</th><th>Cancelled</th></tr></thead><tbody>';
+      rows.forEach(function (a, i) {
+        var tr = a.traffic, w = Math.round(100 * tr.arrivals / maxArr);
+        var nm = a.name.replace(/\s*\(([A-Z]{3})\)/, ""), code = (a.name.match(/\(([A-Z]{3})\)/) || [, ""])[1];
+        h += '<tr class="row" data-id="' + a.id + '" tabindex="0"><td class="ap"><b>' + nm + '</b><small>' + code + '</small></td>' +
+          '<td>' + (tr.arrivals ? '<div class="bar"><i style="width:' + w + '%;animation-delay:' + (i * 0.07) + 's"></i><b>' + tr.arrivals + '</b></div>' : '<span class="none">No flights</span>') + '</td>' +
+          '<td><span class="cx' + (tr.cancelled ? " on" : "") + '">' + tr.cancelled + '</span></td></tr>';
+      });
+      h += '</tbody></table><div class="fsrc">Source: <a class="newslink" href="https://www.flightradar24.com/data/airports/saudi-arabia" target="_blank" rel="noopener">' + t0.source + ' ↗</a>. Tap a row to see the airport on the map.</div>';
+      fb.innerHTML = h;
+      fb.querySelectorAll("tr.row").forEach(function (r) {
+        function pick() {
+          var a = list.filter(function (x) { return x.id === r.dataset.id; })[0];
+          show(a, pinsById[a.id]);
+          fb.querySelectorAll("tr.row").forEach(function (o) { o.classList.toggle("on", o === r); });
+        }
+        r.addEventListener("click", pick);
+        r.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+      });
+      var r0 = fb.querySelector('tr.row[data-id="ruh"]'); if (r0) r0.classList.add("on");
+    }
   }
 
   function render(d) {
