@@ -144,7 +144,7 @@
       "airline": "Riyadh Air",
       "code": null,
       "logo": "logos/riyadh-air.svg",
-      "from": "Milan",
+      "from": "Milan MXP",
       "to": "Riyadh (RUH)",
       "level": "warn",
       "status": "Restarts 1 Jan 2027, 4x weekly",
@@ -449,7 +449,7 @@
       "from": "London Heathrow",
       "to": "Riyadh (RUH)",
       "level": "ok",
-      "status": "Daily; 10x weekly from 21 Dec 2026",
+      "status": "10x weekly from 21 Dec 2026",
       "date": "11 Dec 2026",
       "source": "",
       "source_note": "Aviation update for Europe & Americas, 11 Dec 2026"
