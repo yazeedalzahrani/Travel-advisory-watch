@@ -42,15 +42,41 @@ footer{padding:16px 32px;border-top:1px solid var(--line);color:var(--muted);fon
 [hidden]{display:none !important}
 .srcnote{font-size:12px;opacity:.75}
 .freq{white-space:nowrap;font-weight:600}
+.sumbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 18px}
+.sum{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-align:left;font:inherit;color:var(--ink);cursor:pointer;transition:border-color .2s}
+.sum:hover{border-color:#3a4a5a} .sum.on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.sum span{display:block;font-size:13px;color:var(--muted)} .sum b{display:block;font-size:34px;font-weight:600;line-height:1.15;margin-top:4px;font-variant-numeric:tabular-nums}
+.sum.ok b{color:var(--ok)} .sum.warn b{color:var(--warn)} .sum.crit b{color:var(--crit)}
+.grp{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;overflow:hidden}
+.grp>summary{display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;list-style:none}
+.grp>summary::-webkit-details-marker{display:none}
+.grp>summary:hover{background:var(--raised)}
+.gname{font-size:17px;font-weight:600} .gname small{font-weight:400;color:var(--muted);font-size:13px;margin-left:6px}
+.gcounts{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.chev{color:var(--muted);transition:transform .2s;font-size:14px} .grp[open] .chev{transform:rotate(90deg)}
+.frow{display:grid;grid-template-columns:150px minmax(0,1.6fr) 110px minmax(0,1.6fr) 140px;gap:12px;align-items:center;padding:11px 16px;border-top:1px solid var(--line);font-size:14px}
+.frow .route b{font-weight:600} .frow .route .arr{color:var(--muted);margin:0 6px}
+.frow .meta .srcnote{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.frow .meta{font-size:12px;color:var(--muted);text-align:right;line-height:1.5} .frow .meta a{color:var(--accent)}
+.frow .pill{white-space:normal;line-height:1.35}
+@media (max-width:820px){.sumbar{gap:8px}.sum{padding:10px 12px}.sum b{font-size:26px}
+ .frow{grid-template-columns:1fr auto;gap:6px 10px}.frow .route{grid-column:1/-1;order:-1}.frow .st{grid-column:1/-1}.frow .meta{text-align:left;grid-column:1/-1}
+ .gcounts{display:none}}
 </style></head><body>
 <div class="note" role="note"><strong>UNOFFICIAL SUMMARY.</strong> Not made by the Saudi Tourism Authority (STA). Check the official source before you travel.</div>
-<header><p style="margin:0 0 8px"><a href="index.html" style="color:var(--accent)">← Saudi Advisory Watch</a></p><h1>Flights to Saudi Arabia</h1><p>Choose a country to see its flights to Saudi Arabia, with status, date and source.</p></header>
+<header><p style="margin:0 0 8px"><a href="index.html" style="color:var(--accent)">← Saudi Advisory Watch</a></p><h1>Flights to Saudi Arabia</h1><p>Flights to Saudi Arabia by country. Open a country to see each route, how often it flies, its status and the source. Tap a number to filter.</p></header>
 <div id="fnotes" class="fnotes"></div>
 <nav class="tabs" aria-label="Filter by country"><button class="tab on" data-c="all" type="button">All<span class="n"></span></button><button class="tab" data-c="UK" type="button">🇬🇧 UK<span class="n"></span></button><button class="tab" data-c="US" type="button">🇺🇸 US<span class="n"></span></button><button class="tab" data-c="FR" type="button">🇫🇷 FR<span class="n"></span></button><button class="tab" data-c="IT" type="button">🇮🇹 IT<span class="n"></span></button><button class="tab" data-c="DE" type="button">🇩🇪 DE<span class="n"></span></button><button class="tab" data-c="ES" type="button">🇪🇸 ES<span class="n"></span></button><button class="tab" data-c="RU" type="button">🇷🇺 RU<span class="n"></span></button><button class="tab" data-c="CN" type="button">🇨🇳 CN<span class="n"></span></button><button class="tab" data-c="IN" type="button">🇮🇳 IN<span class="n"></span></button></nav>
 <nav class="tabs airlines" id="airlines" aria-label="Filter by airline"></nav>
 <main>
-<div class="tablewrap" id="flwrap"><table><thead><tr><th>Country</th><th>Airline</th><th>From</th><th>To</th><th>Frequency</th><th>Status</th><th>Date found</th><th>Source</th></tr></thead>
-<tbody id="rows"></tbody></table></div>
+<div id="flwrap">
+<div class="sumbar" id="sumbar">
+<button class="sum ok" type="button" data-l="ok"><span>Flying</span><b id="n-ok">0</b></button>
+<button class="sum warn" type="button" data-l="warn"><span>Returning soon or changing</span><b id="n-warn">0</b></button>
+<button class="sum crit" type="button" data-l="crit"><span>Suspended or ended</span><b id="n-crit">0</b></button>
+</div>
+<div id="groups"></div>
+</div>
 <div class="tablewrap" id="retwrap" hidden><table>
 <thead><tr><th>Date</th><th>Airlines</th><th>Note</th></tr></thead>
 <tbody id="returns"></tbody>
@@ -60,79 +86,89 @@ footer{padding:16px 32px;border-top:1px solid var(--line);color:var(--muted);fon
 
 <p class="empty" id="empty">No flights found for this country in this check.</p>
 </main>
-<footer>Example layout with data checked by hand. Statuses change often; check each airline before you travel.</footer>
+<footer>Flight data checked by hand from airline announcements, Flightradar24 and Google Flights. Statuses change often; check each airline before you travel.</footer>
 <script>
 (function(){
   var esc=function(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
-  var tbody=document.getElementById('rows'), empty=document.getElementById('empty');
-  var tabs=document.querySelectorAll('.tab'), airBar=document.getElementById('airlines');
-  var rows=[], country='all', airline='all';
+  var NAMES={UK:'United Kingdom',US:'United States',FR:'France',IT:'Italy',DE:'Germany',ES:'Spain',RU:'Russia',CN:'China',IN:'India',CA:'Canada',MY:'Malaysia',ID:'Indonesia',TR:'Türkiye',KZ:'Kazakhstan',BD:'Bangladesh',UZ:'Uzbekistan',OTHER:'Other countries'};
+  var ORDER=['UK','US','FR','IT','DE','ES','RU','CN','IN','CA','MY','ID','TR','KZ','BD','UZ','OTHER'];
+  var LV={ok:'flying',warn:'soon',crit:'off'};
+  var groupsEl=document.getElementById('groups'), empty=document.getElementById('empty');
+  var tabs=document.querySelectorAll('nav.tabs[aria-label="Filter by country"] .tab'), airBar=document.getElementById('airlines');
+  var all=[], country='all', airline='all', level='all', opened={};
   function logo(f){
-    if(f.logo) return '<img src="'+esc(f.logo)+'" alt="'+esc(f.airline)+'" title="'+esc(f.airline)+'" style="height:24px;max-width:80px;object-fit:contain;vertical-align:middle">';
-    return '<span class="badge" title="'+esc(f.airline)+'">'+esc(f.code||f.airline.slice(0,2).toUpperCase())+'</span>';
+    if(f.logo) return '<img class="alogo" style="height:26px;max-width:120px" src="'+esc(f.logo)+'" alt="'+esc(f.airline)+'" title="'+esc(f.airline)+'">';
+    return '<span class="badge" title="'+esc(f.airline)+'">'+esc(f.code||f.airline.slice(0,2).toUpperCase())+'</span><b>'+esc(f.airline)+'</b>';
   }
-  function apply(){
-    var shown=0;
-    rows.forEach(function(r){
-      var on=(country==='all'||r.dataset.c===country)&&(airline==='all'||r.dataset.a===airline);
-      r.style.display=on?'':'none'; if(on) shown++;
-    });
-    empty.style.display=shown?'none':'block';
-    tabs.forEach(function(t){t.classList.toggle('on',t.dataset.c===country);});
-    airBar.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',b.dataset.a===airline);});
-  }
-  // Frequency: the row's own "freq" field, or read from the status (e.g. "4x weekly", "Daily")
   function freqOf(f){
     if (f.freq) return f.freq;
-    var m = (f.status||'').match(/(\d+)\s*x\s*weekly|(\d+)\s+weekly|\b(daily)\b|(\d+)\s*x\s*daily/i);
-    if (!m) return '–';
-    if (m[1]||m[2]) return (m[1]||m[2])+'x weekly';
-    if (m[3]) return 'Daily';
+    var m=(f.status||'').match(/(\d+)\s*x\s*weekly|(\d+)\s+weekly|\b(daily)\b|(\d+)\s*x\s*daily/i);
+    if(!m) return '–';
+    if(m[1]||m[2]) return (m[1]||m[2])+'x weekly';
+    if(m[3]) return 'Daily';
     return m[4]+'x daily';
   }
-  function render(list){
-    tbody.innerHTML=list.map(function(f){
-      return '<tr data-c="'+esc(f.country)+'" data-a="'+esc(f.airline)+'"><td><span class="flag">'+esc(f.flag)+'</span></td>'+
-        '<td>'+logo(f)+'</td>'+
-        '<td><b>'+esc(f.from)+'</b></td><td><b>'+esc(f.to)+'</b></td>'+
-        '<td class="freq">'+esc(freqOf(f))+'</td>'+
-        '<td><span class="pill '+esc(f.level)+'">'+esc(f.status)+'</span></td>'+
-        '<td>'+esc(f.date)+'</td>'+
-        '<td>'+(f.source?'<a href="'+esc(f.source)+'" target="_blank" rel="noopener">Source ↗</a>':(f.source_note?'<span class="srcnote">'+esc(f.source_note)+'</span>':''))+'</td></tr>';
+  function pass(f,ignoreLevel){
+    return (country==='all'||f.country===country)&&(airline==='all'||f.airline===airline)&&(ignoreLevel||level==='all'||f.level===level);
+  }
+  function row(f){
+    return '<div class="frow"><div>'+logo(f)+'</div>'+
+      '<div class="route"><b>'+esc(f.from)+'</b><span class="arr">→</span><b>'+esc(f.to)+'</b></div>'+
+      '<div class="freq">'+esc(freqOf(f))+'</div>'+
+      '<div class="st"><span class="pill '+esc(f.level)+'">'+esc(f.status)+'</span></div>'+
+      '<div class="meta">'+esc(f.date)+'<br>'+(f.source?'<a href="'+esc(f.source)+'" target="_blank" rel="noopener">Source ↗</a>':(f.source_note?'<span class="srcnote">'+esc(f.source_note)+'</span>':''))+'</div></div>';
+  }
+  function draw(){
+    var base=all.filter(function(f){return pass(f,true);});
+    ['ok','warn','crit'].forEach(function(l){document.getElementById('n-'+l).textContent=base.filter(function(f){return f.level===l;}).length;});
+    document.querySelectorAll('.sum').forEach(function(b){b.classList.toggle('on',b.dataset.l===level);});
+    var list=all.filter(function(f){return pass(f,false);});
+    var by={}; list.forEach(function(f){(by[f.country]=by[f.country]||[]).push(f);});
+    var keys=ORDER.filter(function(k){return by[k];}).concat(Object.keys(by).filter(function(k){return ORDER.indexOf(k)<0;}));
+    var rank={ok:0,warn:1,crit:2};
+    groupsEl.innerHTML=keys.map(function(k,i){
+      var fs=by[k].slice().sort(function(a,b){return rank[a.level]-rank[b.level];});
+      var c={ok:0,warn:0,crit:0}; fs.forEach(function(f){c[f.level]++;});
+      var open=(k in opened)?opened[k]:(country!=='all'||airline!=='all'||level!=='all'||i===0);
+      return '<details class="grp" data-k="'+esc(k)+'"'+(open?' open':'')+'><summary>'+
+        '<span class="flag">'+esc(fs[0].flag||'')+'</span><span class="gname">'+esc(NAMES[k]||k)+'<small>'+fs.length+' route'+(fs.length>1?'s':'')+'</small></span>'+
+        '<span class="gcounts">'+['ok','warn','crit'].filter(function(l){return c[l];}).map(function(l){return '<span class="pill '+l+'">'+c[l]+' '+LV[l]+'</span>';}).join('')+'</span>'+
+        '<span class="chev" aria-hidden="true">▶</span></summary>'+fs.map(row).join('')+'</details>';
     }).join('');
-    rows=Array.prototype.slice.call(document.querySelectorAll('#rows tr'));
-    var counts={}; rows.forEach(function(r){counts[r.dataset.c]=(counts[r.dataset.c]||0)+1;});
-    tabs.forEach(function(t){var n=t.dataset.c==='all'?rows.length:(counts[t.dataset.c]||0); t.querySelector('.n').textContent=n;});
-    var names=[]; list.forEach(function(f){ if(names.indexOf(f.airline)<0) names.push(f.airline); });
+    groupsEl.querySelectorAll('details').forEach(function(d){d.addEventListener('toggle',function(){opened[d.dataset.k]=d.open;});});
+    empty.style.display=list.length?'none':'block';
+    tabs.forEach(function(t){t.classList.toggle('on',t.dataset.c===country);});
+    airBar.querySelectorAll('button[data-a]').forEach(function(b){b.classList.toggle('on',b.dataset.a===airline);});
+  }
+  function setup(list){
+    var counts={}; list.forEach(function(f){counts[f.country]=(counts[f.country]||0)+1;});
+    tabs.forEach(function(t){t.querySelector('.n').textContent=t.dataset.c==='all'?list.length:(counts[t.dataset.c]||0);});
+    var names=[]; list.forEach(function(f){if(names.indexOf(f.airline)<0) names.push(f.airline);});
     airBar.innerHTML=['all'].concat(names).map(function(n){
       return '<button class="tab" type="button" data-a="'+esc(n)+'">'+(n==='all'?'All airlines':esc(n))+'</button>';
     }).join('')+'<button class="tab" id="retbtn" type="button" aria-expanded="false">✈ Foreign airlines returning to Riyadh</button>';
-    document.getElementById('retbtn').addEventListener('click',function(){ returnsMode(document.getElementById('retwrap').hidden); });
+    document.getElementById('retbtn').addEventListener('click',function(){returnsMode(document.getElementById('retwrap').hidden);});
   }
-  tabs.forEach(function(t){t.addEventListener('click',function(){country=t.dataset.c; apply();});});
-  airBar.addEventListener('click',function(e){var b=e.target.closest('button'); if(b&&b.dataset.a){airline=b.dataset.a; returnsMode(false); apply();}});
+  tabs.forEach(function(t){t.addEventListener('click',function(){country=t.dataset.c; opened={}; returnsMode(false); draw();});});
+  airBar.addEventListener('click',function(e){var b=e.target.closest('button'); if(b&&b.dataset.a){airline=b.dataset.a; opened={}; returnsMode(false); draw();}});
+  document.getElementById('sumbar').addEventListener('click',function(e){var b=e.target.closest('.sum'); if(!b) return; level=(level===b.dataset.l)?'all':b.dataset.l; opened={}; draw();});
   function returnsMode(on){
     var rw=document.getElementById('retwrap'), rs=document.getElementById('retsrc'), fw=document.getElementById('flwrap');
     var rb=document.getElementById('retbtn'), fn=document.getElementById('fnotes');
     document.querySelector('nav.tabs[aria-label="Filter by country"]').hidden=on;
-    fn.hidden=on; fw.hidden=on; empty.hidden=true;
+    fn.hidden=on; fw.hidden=on; if(on) empty.style.display='none';
     rw.hidden=!on; rs.hidden=!on;
-    rb.textContent=on?'← Back to all flights':'✈ Foreign airlines returning to Riyadh';
+    if(rb){rb.textContent=on?'← Back to all flights':'✈ Foreign airlines returning to Riyadh'; rb.setAttribute('aria-expanded',on?'true':'false');}
     airBar.querySelectorAll('button[data-a]').forEach(function(x){x.hidden=on;});
-    rb.setAttribute('aria-expanded',on?'true':'false');
   }
   window.returnsMode=returnsMode;
   fetch('flights.json').then(function(r){return r.json();}).then(function(d){
-    render(d.flights); apply();
-    document.getElementById('fnotes').innerHTML = (d.notes || []).map(function(n){
-      return '<div class="fnote">'+esc(n.text)+'<span>'+esc(n.label||'')+'</span></div>';
-    }).join('');
-    var rr = d.returns || [];
-    document.getElementById('returns').innerHTML = rr.map(function(r){
-      return '<tr><td><span class="pill '+esc(r.level)+'">'+esc(r.date)+'</span></td><td>'+esc(r.airlines)+'</td><td class="muted">'+esc(r.note||'')+'</td></tr>';
-    }).join('');
-    document.getElementById('retsrc').textContent = 'Source: ' + (d.returns_source || '');
-  }).catch(function(){ empty.textContent='Could not load flights.json.'; empty.style.display='block'; });
+    all=d.flights||[]; setup(all); draw();
+    document.getElementById('fnotes').innerHTML=(d.notes||[]).map(function(n){return '<div class="fnote">'+esc(n.text)+'<span>'+esc(n.label||'')+'</span></div>';}).join('');
+    var rr=d.returns||[];
+    document.getElementById('returns').innerHTML=rr.map(function(r){return '<tr><td><span class="pill '+esc(r.level)+'">'+esc(r.date)+'</span></td><td>'+esc(r.airlines)+'</td><td class="muted">'+esc(r.note||'')+'</td></tr>';}).join('');
+    document.getElementById('retsrc').textContent='Source: '+(d.returns_source||'');
+  }).catch(function(){empty.textContent='Could not load flights.json.'; empty.style.display='block';});
 })();
 </script>
 </body></html>
