@@ -606,7 +606,8 @@ def watch_list(d, cid):
         if links:
             ok_pages += 1
         for href, text in links:
-            if len(text) < 12 or not re.search(kw, f"{text} {urllib.parse.unquote(href)}", re.I):
+            path = urllib.parse.unquote(urllib.parse.urlparse(href).path)  # not the host: "mfa-riyadh.gov" is not news
+            if len(text) < 12 or "#" in href or not re.search(kw, f"{text} {path}", re.I):
                 continue
             found.setdefault(href, (any_date(f"{text} {href}"), text))
     if not ok_pages:
