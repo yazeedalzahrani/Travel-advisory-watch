@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T03:25:52Z",
+  "checked_at": "2026-12-11T21:58:15Z",
   "errors": [],
   "countries": [
     {
@@ -75,7 +75,7 @@
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
         }
       ],
-      "last_ok": "2026-12-11T03:23:14Z"
+      "last_ok": "2026-12-11T21:55:34Z"
     },
     {
       "id": "us",
@@ -88,14 +88,23 @@
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html",
       "link_label": "travel.state.gov advisory",
       "headline": "Level 3: Reconsider Travel",
-      "detail": "Latest embassy alert, 2 Dec 2026: Heightened vigilance across the Middle East due to an increased threat of armed attacks by Iranian-supported Houthis. Full statement as republished by DefconLevel; the embassy's feed has not listed it yet.",
+      "detail": "Latest embassy alert, 11 Dec 2026: The post Security Alert: U.S. Mission Saudi Arabia – December 11, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
       "scale": {
         "value": 3,
         "max": 4,
         "label": "Level"
       },
-      "public_updated_at": "2026-12-02T00:00:00+00:00",
+      "public_updated_at": "2026-12-11T00:00:00+00:00",
       "history": [
+        {
+          "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-december-11-2026/",
+          "date": "2026-12-11",
+          "kind": "warn",
+          "tag": "Embassy alert",
+          "title": "Security Alert: U.S. Mission Saudi Arabia – December 11, 2026",
+          "text": "The post Security Alert: U.S. Mission Saudi Arabia – December 11, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
+          "url": "https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-december-11-2026/"
+        },
         {
           "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-2-2026/",
           "date": "2026-12-02",
@@ -237,7 +246,7 @@
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
         }
       ],
-      "last_ok": "2026-12-11T03:23:39Z"
+      "last_ok": "2026-12-11T21:55:48Z"
     },
     {
       "id": "fr",
@@ -306,7 +315,7 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
         }
       ],
-      "last_ok": "2026-12-11T03:23:15Z",
+      "last_ok": "2026-12-11T21:55:36Z",
       "page_date": "10 novembre 2026",
       "headline_original": "Date de mise à jour le : 10 novembre 2026"
     },
@@ -394,7 +403,7 @@
           "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
         }
       ],
-      "last_ok": "2026-12-11T03:23:20Z",
+      "last_ok": "2026-12-11T21:55:41Z",
       "page_date": "09.12.2026",
       "headline_it": "Arabia Saudita: Sicurezza - Aggiornamento.",
       "public_updated_at": "2026-12-09T00:00:00+00:00",
@@ -591,7 +600,7 @@
         }
       ],
       "public_updated_at": "2026-12-09T15:49:09+00:00",
-      "last_ok": "2026-12-11T03:23:38Z",
+      "last_ok": "2026-12-11T21:55:48Z",
       "headline_original": "Travel warning (Reisewarnung) for the whole country"
     },
     {
@@ -1012,7 +1021,7 @@
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         }
       ],
-      "last_ok": "2026-12-11T03:23:34Z",
+      "last_ok": "2026-12-11T21:55:43Z",
       "page_date": "11 de diciembre de 2026",
       "headline_es": "Recomendaciones vigentes a 11 de diciembre de 2026",
       "headline_original": "Current recommendations as of 11 December 2026"
@@ -1040,7 +1049,7 @@
           "url": "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/"
         }
       ],
-      "last_ok": "2026-12-11T03:23:35Z"
+      "last_ok": "2026-12-11T21:55:45Z"
     },
     {
       "id": "cn",
@@ -1083,7 +1092,7 @@
           "url": "http://sa.china-embassy.gov.cn"
         }
       ],
-      "last_ok": "2026-12-11T03:23:43Z"
+      "last_ok": "2026-12-11T21:55:52Z"
     },
     {
       "id": "in",
@@ -1144,7 +1153,7 @@
           "url": "https://www.eoiriyadh.gov.in/page/travel-advisory-for-yemen-dated-11-july-2026/"
         }
       ],
-      "last_ok": "2026-12-11T03:23:54Z"
+      "last_ok": "2026-12-11T21:56:04Z"
     },
     {
       "id": "ca",
@@ -1189,7 +1198,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-11T03:23:55Z",
+      "last_ok": "2026-12-11T21:56:06Z",
       "headline_seed": "Avoid non-essential travel, with no-go areas",
       "page_date": "06 December 2026",
       "headline_original": "Safety and security section – updated information on the security situation"
@@ -1227,7 +1236,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-11T03:23:59Z"
+      "last_ok": "2026-12-11T21:56:09Z"
     },
     {
       "id": "id",
@@ -1262,7 +1271,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-11T03:24:22Z"
+      "last_ok": "2026-12-11T21:56:31Z"
     },
     {
       "id": "tr",
@@ -1297,7 +1306,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-11T03:24:23Z"
+      "last_ok": "2026-12-11T21:56:32Z"
     },
     {
       "id": "kz",
@@ -1323,7 +1332,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-11T03:24:30Z"
+      "last_ok": "2026-12-11T21:56:54Z"
     },
     {
       "id": "bd",
@@ -1349,7 +1358,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-11T03:25:40Z"
+      "last_ok": "2026-12-11T21:58:03Z"
     },
     {
       "id": "uz",
@@ -1375,7 +1384,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-11T03:25:52Z"
+      "last_ok": "2026-12-11T21:58:15Z"
     }
   ],
   "map": {
