@@ -264,6 +264,13 @@ li.latest { animation-name: slidein, glow; animation-duration: .55s, 2.6s; anima
   #bellpanel a { color:#7cc0ff; }
   a.newslink { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(201,164,92,.55); }
   a.newslink:hover { color: #C9A45C; border-bottom-color: #C9A45C; }
+  .traffic { margin: 12px 0; padding: 12px 14px; border: 1px solid rgba(201,164,92,.35); border-radius: 10px; }
+  .traffic h3 { margin: 0 0 8px; font-size: 14px; }
+  .traffic .tnum { display: flex; gap: 18px; font-size: 13px; margin-bottom: 6px; }
+  .traffic .tnum b { font-size: 22px; margin-right: 4px; }
+  .traffic .tnum .c b { color: #E5484D; }
+  .traffic p { margin: 0 0 6px; font-size: 13px; line-height: 1.45; }
+  .traffic a { font-size: 12.5px; }
 </style>
 </head>
 <body>
@@ -483,6 +490,20 @@ li.latest { animation-name: slidein, glow; animation-duration: .55s, 2.6s; anima
         tb.appendChild(tg);
         var tn = document.createElement("p"); tn.textContent = a.terminals.note; tb.appendChild(tn);
         title.insertAdjacentElement("afterend", tb);
+      }
+      var oldF = document.getElementById("d-traffic"); if (oldF) oldF.remove();
+      if (a.traffic) {
+        var fb = document.createElement("div"); fb.id = "d-traffic"; fb.className = "traffic";
+        var fh = document.createElement("h3"); fh.textContent = "Flights, " + a.traffic.as_of; fb.appendChild(fh);
+        var fn = document.createElement("div"); fn.className = "tnum";
+        fn.innerHTML = '<span><b></b> arrivals</span><span class="' + (a.traffic.cancelled ? "c" : "") + '"><b></b> cancelled</span>';
+        fn.querySelectorAll("b")[0].textContent = a.traffic.arrivals;
+        fn.querySelectorAll("b")[1].textContent = a.traffic.cancelled;
+        fb.appendChild(fn);
+        var fp = document.createElement("p"); fp.textContent = a.traffic.summary; fb.appendChild(fp);
+        var fl = document.createElement("a"); fl.href = a.traffic.url; fl.target = "_blank"; fl.rel = "noopener"; fl.className = "newslink";
+        fl.textContent = "Live arrivals on " + a.traffic.source + " ↗"; fb.appendChild(fl);
+        (document.getElementById("d-terms") || title).insertAdjacentElement("afterend", fb);
       }
       ul.textContent = "";
       Object.keys(names).forEach(function (k) {

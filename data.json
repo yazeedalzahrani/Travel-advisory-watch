@@ -1160,6 +1160,14 @@
             }
           ],
           "note": "GACA still clears every flight individually. The airport's published schedule covers national carriers only."
+        },
+        "traffic": {
+          "as_of": "10–11 Dec 2026",
+          "source": "Flightradar24",
+          "arrivals": 288,
+          "cancelled": 5,
+          "summary": "High disruption (3.8 of 5, rising), average delay 46 min. Cancelled: 2 flydubai, 1 Akasa, 1 Turkish, 1 Qatar Airways. 27 foreign airlines, including Qatar, Turkish, Gulf Air and Royal Jordanian. No Emirates or Etihad.",
+          "url": "https://www.flightradar24.com/data/airports/ruh/arrivals"
         }
       },
       {
@@ -1173,6 +1181,14 @@
           "us": "State Dept urged extreme caution at all major Saudi airports on 12 Oct.",
           "fr": "Formally advised against visiting or connecting through the airport.",
           "de": "Flights at airports other than Riyadh are described as partly irregular and risky."
+        },
+        "traffic": {
+          "as_of": "10–11 Dec 2026",
+          "source": "Flightradar24",
+          "arrivals": 393,
+          "cancelled": 4,
+          "summary": "Busiest airport. 37 foreign airlines, including Emirates, Etihad, flydubai, EgyptAir, Turkish, Qatar and Aegean (the only European airline seen).",
+          "url": "https://www.flightradar24.com/data/airports/jed/arrivals"
         }
       },
       {
@@ -1186,6 +1202,14 @@
           "us": "State Dept urged extreme caution at all major Saudi airports on 12 Oct.",
           "fr": "Formally advised against visiting or connecting through the airport.",
           "de": "Reported as affected by recent attacks. Flights are partly irregular and risky."
+        },
+        "traffic": {
+          "as_of": "10–11 Dec 2026",
+          "source": "Flightradar24",
+          "arrivals": 219,
+          "cancelled": 4,
+          "summary": "Cancelled: 3 EgyptAir flights from Cairo and 1 PIA flight. 23 foreign airlines, including Qatar, Gulf Air, Turkish and flydubai.",
+          "url": "https://www.flightradar24.com/data/airports/dmm/arrivals"
         }
       },
       {
@@ -1196,6 +1220,14 @@
         "state": "ok",
         "notes": {
           "uk": "The one Saudi airport the FCDO leaves out of its all-but-essential advice."
+        },
+        "traffic": {
+          "as_of": "10–11 Dec 2026",
+          "source": "Flightradar24",
+          "arrivals": 256,
+          "cancelled": 7,
+          "summary": "Cancelled: 5 Iraqi Airways, 1 Royal Jordanian, 1 Saudia. 36 foreign airlines, including Emirates, Etihad, Turkish, Qatar and IndiGo.",
+          "url": "https://www.flightradar24.com/data/airports/med/arrivals"
         }
       },
       {
@@ -1207,6 +1239,14 @@
         "notes": {
           "uk": "Named by the FCDO among locations under heightened threat.",
           "fr": "The region (Abha, Khamis Mushait) is formally advised against."
+        },
+        "traffic": {
+          "as_of": "10–11 Dec 2026",
+          "source": "Flightradar24",
+          "arrivals": 65,
+          "cancelled": 0,
+          "summary": "Operating normally: Saudi airlines plus Air Cairo, Nile Air and Tarco Air.",
+          "url": "https://www.flightradar24.com/data/airports/ahb/arrivals"
         }
       },
       {
@@ -1218,6 +1258,14 @@
         "notes": {
           "uk": "Named by the FCDO among locations under heightened threat, close to the Yemen border.",
           "fr": "The Jizan region is formally advised against."
+        },
+        "traffic": {
+          "as_of": "10–11 Dec 2026",
+          "source": "Flightradar24",
+          "arrivals": 0,
+          "cancelled": 0,
+          "summary": "No flights listed in or out of the airport for 24 hours.",
+          "url": "https://www.flightradar24.com/data/airports/giz/arrivals"
         }
       },
       {
@@ -1229,6 +1277,14 @@
         "notes": {
           "uk": "Named by the FCDO among locations under heightened threat, close to the Yemen border.",
           "fr": "The Najran region is formally advised against."
+        },
+        "traffic": {
+          "as_of": "10–11 Dec 2026",
+          "source": "Flightradar24",
+          "arrivals": 0,
+          "cancelled": 0,
+          "summary": "No flights listed in or out of the airport for 24 hours.",
+          "url": "https://www.flightradar24.com/data/airports/eam/arrivals"
         }
       }
     ]
