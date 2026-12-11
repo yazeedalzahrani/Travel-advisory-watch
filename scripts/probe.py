@@ -1,20 +1,14 @@
 import importlib.util, sys, re
 spec = importlib.util.spec_from_file_location("u", "scripts/update.py"); u = importlib.util.module_from_spec(spec); spec.loader.exec_module(u)
-urls = sys.argv[1:]
-for url in urls:
+for url in sys.argv[1:]:
     print("=" * 30, url)
-    for how in ("plain", "render"):
-        try:
-            if how == "plain":
-                raw = u.get(url).decode("utf-8", "replace")
-            else:
-                raw = u.render(url)
-            p = u._Links(); p.feed(raw)
-            links = getattr(p, "links", None) or getattr(p, "out", [])
-            print(how, "bytes", len(raw), "links", len(links))
-            for l in links[:400]:
-                t = str(l)
-                if re.search(r"20\d\d|saudi|suudi|саудов|arab|advis|notice|press|imbau|duyuru|news|berita", t, re.I):
-                    print("   ", t[:170])
-        except Exception as e:
-            print(how, "ERR", type(e).__name__, str(e)[:150])
+    try:
+        raw = u.render(url)
+    except Exception as e:
+        print("ERR", e); continue
+    for m in re.finditer(r'<a [^>]*href="([^"]+)"[^>]*>(.*?)</a>', raw, re.S):
+        h, t = m.group(1), re.sub(r"<[^>]+>|\s+", " ", m.group(2)).strip()
+        if re.search(r"notice|files|\.pdf|advis|view", h, re.I): print("  A", h[:120], "|", t[:90])
+    lines = [re.sub(r"\s+", " ", l).strip() for l in u.clean_text(raw)]
+    for l in lines:
+        if re.search(r"20(25|26)", l): print("  T", l[:160])

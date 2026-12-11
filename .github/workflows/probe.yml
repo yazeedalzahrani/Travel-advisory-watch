@@ -10,14 +10,8 @@ jobs:
       - run: pip install playwright && python -m playwright install --with-deps chromium
       - run: >
           python scripts/probe.py
-          https://www.kln.gov.my/web/guest/press-release
-          https://www.kln.gov.my/web/mys_riyadh/news-from-mission
-          https://kemlu.go.id/riyadh/berita
-          https://kemlu.go.id/berita
-          https://riyad.be.mfa.gov.tr/Mission/Announcements
-          https://www.mfa.gov.tr/default.en.mfa
           https://riyadh.mofa.gov.bd/en/site/notices
-          https://riyadh.mofa.gov.bd/en/site/press_release
-          https://gov.uz/en/mfa/news
-          https://dunyo.info/en/sootechestvenniki
-          https://uzembassy.sa/en/news
+          https://riyadh.mofa.gov.bd/en/site/page/Travel-Advisories
+          https://mofa.gov.bd/site/notices
+          https://www.mfa.gov.tr/sub.en.mfa?ad9093da-8e71-4678-a1b6-05f297baadc4
+          https://gov.uz/en/mfa/news/news
