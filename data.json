@@ -1174,8 +1174,8 @@
           "date": "2026-12-06",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Safety and security section – updated information on the security situation",
-          "text": "Official notice dated 06 December 2026.",
+          "title": "Security section updated; advice unchanged: avoid non-essential travel, with no-go areas",
+          "text": "Advice now: avoid non-essential travel to Saudi Arabia; avoid all travel to Riyadh's King Abdullah Financial District, to Asir, Jazan and Najran provinces, and to the Yemen border.",
           "url": "https://travel.gc.ca/destinations/saudi-arabia"
         },
         {
@@ -1183,8 +1183,8 @@
           "date": "2026-11-23",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Avoid all travel to the King Abdullah Financial District, Riyadh",
-          "text": "",
+          "title": "Avoid non-essential travel; avoid all travel to the King Abdullah Financial District, Asir, Jazan, Najran and the Yemen border",
+          "text": "Canada advises against non-essential travel to Saudi Arabia because of the volatile security situation in the region. Avoid all travel to Riyadh's King Abdullah Financial District and to the provinces of Asir, Jazan and Najran, because of the risk of armed strikes, drone attacks and debris from interceptions. Avoid all travel to the border with Yemen. Canadians needing emergency help can call +966 11 202-3288.",
           "url": "https://travel.gc.ca/destinations/saudi-arabia"
         }
       ],
@@ -1212,8 +1212,8 @@
           "date": "2026-10-09",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Malaysians in Saudi Arabia advised to avoid high-risk areas",
-          "text": "",
+          "title": "Avoid high-risk areas; stay calm and follow Saudi safety directives",
+          "text": "The Malaysian Embassy in Riyadh asks Malaysians living in or visiting Saudi Arabia to stay calm, follow official Saudi safety directives and avoid high-risk areas. They should register or update their whereabouts with the embassy so it can contact them.",
           "url": "https://www.nst.com.my/amp/news/nation/2026/10/1552018/malaysians-saudi-arabia-advised-avoid-high-risk-areas-amid-security"
         },
         {
@@ -1221,8 +1221,8 @@
           "date": "2026-03-05",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Updated travel advisory for conflict areas in the Middle East",
-          "text": "",
+          "title": "Defer non-essential travel to 10 Middle East countries, including Saudi Arabia",
+          "text": "The 5 March advisory asked Malaysians to defer all non-essential travel to ten countries affected by the conflict, including Saudi Arabia, and to register on e-Konsular. Later statements, from July, list seven countries and no longer name Saudi Arabia.",
           "url": "https://www.kln.gov.my/web/guest/post/-latest-5-march-2026-updated-travel-advisory-for-conflict-areas-in-the-middle-east-and-notice-of-evacuation"
         }
       ],
@@ -1247,8 +1247,8 @@
           "date": "2026-10-13",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Limit non-urgent travel to Saudi Arabia, including Umrah",
-          "text": "",
+          "title": "Limit non-urgent travel to Saudi Arabia, including Umrah plans",
+          "text": "After the Houthi attacks on Abha and King Khalid (Riyadh) airports, Indonesia's foreign ministry asked Indonesians to stay alert, avoid places that could be targets, limit non-urgent travel and follow instructions from the Saudi authorities and the embassy in Riyadh. This applies to anyone planning Umrah.",
           "url": "https://afu.id/internasional/travel-warning-saudi-kemenlu-imbau-tunda-umrah-hindari-serangan-hothi"
         },
         {
@@ -1256,8 +1256,8 @@
           "date": "2026-10-11",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Embassy asks Indonesians in Riyadh to avoid risky locations",
-          "text": "",
+          "title": "Stay alert and avoid risky locations in Riyadh",
+          "text": "After the attack on King Khalid International Airport, the embassy in Riyadh asked Indonesians, especially in Riyadh, to be more vigilant and avoid places that could be targets. It had no reports of Indonesians affected.",
           "url": "https://news.republika.co.id/berita/tmroq4393/peringatan-wni-di-saudi-agar-hindari-tempat-rawan"
         }
       ],
@@ -1275,15 +1275,24 @@
       "link_label": "MFA Türkiye press releases (mfa.gov.tr)",
       "headline": "No travel warning; stay alert to embassy updates",
       "detail": "Türkiye has not issued a travel warning for Saudi Arabia. Its embassies in the region have asked citizens to stay alert and follow official updates.",
-      "public_updated_at": "2026-11-03T00:00:00+00:00",
+      "public_updated_at": "2026-12-08T00:00:00+00:00",
       "history": [
+        {
+          "stamp": "tr-https://www.mfa.gov.tr/no_-241_-husilerin-suudi-arabistan-a-yonelik-saldirilari-hk.en.mfa",
+          "date": "2026-12-08",
+          "kind": "warn",
+          "tag": "Official statement",
+          "title": "No travel warning; ministry statement on the Houthi attacks against Saudi Arabia",
+          "text": "Türkiye's foreign ministry issued a statement on 8 Dec about the Houthi attacks against Saudi Arabia. Türkiye has not issued a travel warning for Saudi Arabia; citizens are asked to stay alert and follow embassy updates.",
+          "url": "https://www.mfa.gov.tr/no_-241_-husilerin-suudi-arabistan-a-yonelik-saldirilari-hk.en.mfa"
+        },
         {
           "stamp": "seed-2026-11-03-Visa exemption for d",
           "date": "2026-11-03",
           "kind": "warn",
           "tag": "Official notice",
           "title": "Visa exemption for diplomatic and special passports from 6 Nov",
-          "text": "",
+          "text": "Türkiye's embassy in Riyadh announced that diplomatic and special (green) passport holders no longer need visas for Saudi Arabia from 6 Nov 2026. Hajj and Umrah visits are not covered.",
           "url": "https://www.foreks.com/haber/detay/6ae9cc9f422c786f3f7afc03/AA/tr/suudi-arabistan-ile-turkiye-arasindaki-vize-muafiyeti-anlasmasi-6-kasim-dan-itibaren-yururluge-girecek-03-11-26/"
         }
       ],
@@ -1308,8 +1317,8 @@
           "date": "2026-10-12",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Postpone non-urgent trips; avoid airports unless necessary",
-          "text": "",
+          "title": "Postpone non-urgent trips; go to airports only if necessary",
+          "text": "Kazakhstan's foreign ministry asks citizens in Saudi Arabia to take extra precautions and follow local authorities. They should avoid airports unless absolutely necessary (checking flight status with the airline first), avoid crowds and high-risk sites, and postpone non-urgent trips where possible.",
           "url": "https://kazpravda.kz/n/mid-obratilsya-k-kazahstantsam-nahodyashchimsya-v-saudovskoy-aravii/"
         }
       ],
@@ -1334,8 +1343,8 @@
           "date": "2026-10-12",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Urgent notice: avoid risky places and conflict footage",
-          "text": "",
+          "title": "Stay alert; avoid high-risk and crowded places",
+          "text": "In an urgent notice, the embassy in Riyadh asks Bangladeshis in Saudi Arabia to stay alert, avoid risky and crowded places and follow Saudi instructions. It warns that recording, storing or sharing images, videos or sensitive information about the conflict can be punished under Saudi law.",
           "url": "https://bdnews24.com/bangladesh/3aoazz7ix6"
         }
       ],
@@ -1360,8 +1369,8 @@
           "date": "2026-10-09",
           "kind": "warn",
           "tag": "Official notice",
-          "title": "Check flight changes and avoid the Yemen border",
-          "text": "",
+          "title": "Expect flight changes; stay away from the Yemen border",
+          "text": "The embassy says the situation inside Saudi Arabia is stable, with no threats to public safety and no special restrictions, but the wider region may disrupt flights. Uzbek citizens should check flight schedules, stay away from the Saudi-Yemen border, follow local safety instructions and carry ID at all times.",
           "url": "https://dunyo.info/en/sootechestvenniki/vnimaniyu-grazhdan-uzbekistana-nahodyashchihsya-ili-planiruyushchih"
         }
       ],

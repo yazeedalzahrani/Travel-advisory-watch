@@ -541,6 +541,12 @@ def label_advice(d):
         when = c.get("page_date") or ""
         if points:
             c["detail"] = (f"Notice dated {when}: " if when else "") + "; ".join(points) + ". Automatic summary of the official text."
+        if head:
+            # Give official notices with no wording of their own the advice in full, e.g. "Postpone all travel ...".
+            full = head + (": " + "; ".join(points) if points else "") + "."
+            for h in c.get("history", []):
+                if h.get("tag") == "Official notice" and re.fullmatch(r"(Official notice dated [^.]*\.)?", h.get("text", "") or ""):
+                    h["text"] = "Advice now: " + full
         for h in c.get("history", []):
             if h.get("tag") == "Official notice" and GENERIC_RE.search(h.get("title", "")) and head:
                 h["title"] = head + (": " + "; ".join(points[:2]) if points else "")
@@ -593,6 +599,31 @@ def any_date(s):
     return None
 
 
+ADVICE_WORDS = re.compile(
+    r"advis|urge|recommend|avoid|postpone|defer|refrain|caution|vigilan|alert|stay away|do not|should|"
+    r"imbau|hindari|tunda|waspada|batasi|воздерж|рекоменд|избега|отлож|tavsiye|kaçın|uyar|dikkat|"
+    r"nasihat|elak|tangguh|berwaspada", re.I)
+
+
+def notice_wording(url, lang):
+    """Open a notice and return its advice sentences in English (up to ~600 characters)."""
+    try:
+        lines = fetch_lines(url)
+    except Exception:
+        return ""
+    picked, size = [], 0
+    for ln in lines:
+        if 40 <= len(ln) <= 600 and ADVICE_WORDS.search(ln) and ln not in picked:
+            picked.append(ln)
+            size += len(ln)
+            if size > 600:
+                break
+    text = " ".join(picked)[:700]
+    if text and lang:
+        text = translate(text, lang) or text
+    return text
+
+
 def watch_list(d, cid):
     """Read a ministry's or embassy's news list and log each new Saudi-related notice with its own link."""
     pages, kw, lang = LIST_SOURCES[cid]
@@ -623,9 +654,10 @@ def watch_list(d, cid):
         return  # first run: remember what is already published, report only what appears after this
     for href, (day, text) in [(h, v) for h, v in found.items() if h not in seen][:10]:
         en = translate(text, lang) if lang else None
+        wording = notice_wording(href, lang)  # the advice itself, so the card says what to do, not just a title
         if add_entry(c, {"stamp": f"{cid}-" + href, "date": day or today, "kind": "warn",
                          "tag": "Official statement" if cid == "tr" else "Official notice",
-                         "title": (en or text)[:160], "text": text[:200] if en else "", "url": href}):
+                         "title": (en or text)[:160], "text": wording or (text[:200] if en else ""), "url": href}):
             bump(c, day or today)
             c["detail"] = f"Latest notice, {datetime.fromisoformat(day or today):%d %b %Y}: {(en or text)[:160]}"
 
