@@ -348,13 +348,14 @@ def page_links(url):
         raw = get(url).decode("utf-8", "replace")
     except Exception:
         raw = ""
-    if len(raw) < 2000:
-        try:
-            raw = render(url)
-        except Exception:
-            pass
     p = _Links()
     p.feed(raw)
+    if len(raw) < 2000 or len(p.links) < 5:
+        try:
+            p = _Links()
+            p.feed(render(url))  # page builds its list with JavaScript
+        except Exception:
+            pass
     return [(urllib.parse.urljoin(url, h), t) for h, t in p.links if h and t]
 
 
@@ -555,15 +556,17 @@ def headline_check(d):
 CA_URL = "https://travel.gc.ca/destinations/saudi-arabia"
 
 LIST_SOURCES = {
-    # cid: (pages to read, keyword that marks a Saudi-related notice, DeepL source language)
-    "my": (["https://www.kln.gov.my/web/guest/press-release"], r"saudi|middle east|travel advisory", "MS"),
-    "id": (["https://kemlu.go.id/riyadh/berita", "https://kemlu.go.id/berita"], r"arab saudi|saudi|umrah", "ID"),
-    "tr": (["https://riyad.be.mfa.gov.tr/Mission/Announcements"], r"suudi|güvenlik|seyahat uyar", "TR"),
+    # cid: (pages to read, keyword that marks a relevant notice, DeepL source language)
+    "my": (["https://www.kln.gov.my/web/guest/press-releases", "https://www.kln.gov.my/web/guest/mfa-news"],
+           r"saudi|middle east|travel advisory|umrah", "MS"),
+    "id": (["https://kemlu.go.id/riyadh/berita", "https://kemlu.go.id/berita"],
+           r"imbau|waspada|keamanan|peringatan|perjalanan|umrah|evakuasi", "ID"),
+    "tr": (["https://www.mfa.gov.tr/sub.en.mfa?ad9093da-8e71-4678-a1b6-05f297baadc4"], r"saudi", None),
     "kz": (["https://www.gov.kz/memleket/entities/mfa/press/news?lang=ru",
             "https://www.gov.kz/memleket/entities/mfa-riyadh/press/news?lang=ru"], r"саудов|эр-рияд|саудиялық", "RU"),
-    "bd": (["https://riyadh.mofa.gov.bd/en/site/notices", "https://riyadh.mofa.gov.bd/en/site/press_release"],
-           r"advis|urgent|alert|security|safety|caution|conflict|middle east", None),
-    "uz": (["https://gov.uz/en/mfa/news", "https://dunyo.info/en/sootechestvenniki"], r"saudi", None),
+    "bd": (["https://riyadh.mofa.gov.bd/en/site/notices", "https://www.bssnews.net/national"],
+           r"saudi|riyadh", None),
+    "uz": (["https://gov.uz/en/mfa/news/news", "https://dunyo.info/en/sootechestvenniki"], r"saudi", None),
 }
 MONTHS = {m.lower(): i for i, m in enumerate(
     ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], 1)}
@@ -619,7 +622,8 @@ def watch_list(d, cid):
         return  # first run: remember what is already published, report only what appears after this
     for href, (day, text) in [(h, v) for h, v in found.items() if h not in seen][:10]:
         en = translate(text, lang) if lang else None
-        if add_entry(c, {"stamp": f"{cid}-" + href, "date": day or today, "kind": "warn", "tag": "Official notice",
+        if add_entry(c, {"stamp": f"{cid}-" + href, "date": day or today, "kind": "warn",
+                         "tag": "Official statement" if cid == "tr" else "Official notice",
                          "title": (en or text)[:160], "text": text[:200] if en else "", "url": href}):
             bump(c, day or today)
             c["detail"] = f"Latest notice, {datetime.fromisoformat(day or today):%d %b %Y}: {(en or text)[:160]}"
