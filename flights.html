@@ -41,6 +41,7 @@ footer{padding:16px 32px;border-top:1px solid var(--line);color:var(--muted);fon
 @media (prefers-reduced-motion:reduce){#airlines .tab#retbtn{animation:none}}
 [hidden]{display:none !important}
 .srcnote{font-size:12px;opacity:.75}
+.freq{white-space:nowrap;font-weight:600}
 </style></head><body>
 <div class="note" role="note"><strong>UNOFFICIAL SUMMARY.</strong> Not made by the Saudi Tourism Authority (STA). Check the official source before you travel.</div>
 <header><p style="margin:0 0 8px"><a href="index.html" style="color:var(--accent)">← Saudi Advisory Watch</a></p><h1>Flights to Saudi Arabia</h1><p>Choose a country to see its flights to Saudi Arabia, with status, date and source.</p></header>
@@ -58,7 +59,7 @@ footer{padding:16px 32px;border-top:1px solid var(--line);color:var(--muted);fon
 <li>Foreign airlines at Riyadh: 26 of 28 flown; Air Arabia returned to Riyadh.</li>
 <li>Return dates 2027: KLM 5 Jan, Lufthansa and ITA 8 Jan, BA and Air France 11 Jan, Cathay 1 Feb.</li>
 </ul></div>
-<div class="tablewrap" id="flwrap"><table><thead><tr><th>Country</th><th>Airline</th><th>From</th><th>To</th><th>Status</th><th>Date found</th><th>Source</th></tr></thead>
+<div class="tablewrap" id="flwrap"><table><thead><tr><th>Country</th><th>Airline</th><th>From</th><th>To</th><th>Frequency</th><th>Status</th><th>Date found</th><th>Source</th></tr></thead>
 <tbody id="rows"></tbody></table></div>
 <div class="tablewrap" id="retwrap" hidden><table>
 <thead><tr><th>Date</th><th>Airlines</th><th>Note</th></tr></thead>
@@ -90,11 +91,21 @@ footer{padding:16px 32px;border-top:1px solid var(--line);color:var(--muted);fon
     tabs.forEach(function(t){t.classList.toggle('on',t.dataset.c===country);});
     airBar.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',b.dataset.a===airline);});
   }
+  // Frequency: the row's own "freq" field, or read from the status (e.g. "4x weekly", "Daily")
+  function freqOf(f){
+    if (f.freq) return f.freq;
+    var m = (f.status||'').match(/(\d+)\s*x\s*weekly|(\d+)\s+weekly|\b(daily)\b|(\d+)\s*x\s*daily/i);
+    if (!m) return '–';
+    if (m[1]||m[2]) return (m[1]||m[2])+'x weekly';
+    if (m[3]) return 'Daily';
+    return m[4]+'x daily';
+  }
   function render(list){
     tbody.innerHTML=list.map(function(f){
       return '<tr data-c="'+esc(f.country)+'" data-a="'+esc(f.airline)+'"><td><span class="flag">'+esc(f.flag)+'</span></td>'+
         '<td>'+logo(f)+'</td>'+
         '<td><b>'+esc(f.from)+'</b></td><td><b>'+esc(f.to)+'</b></td>'+
+        '<td class="freq">'+esc(freqOf(f))+'</td>'+
         '<td><span class="pill '+esc(f.level)+'">'+esc(f.status)+'</span></td>'+
         '<td>'+esc(f.date)+'</td>'+
         '<td>'+(f.source?'<a href="'+esc(f.source)+'" target="_blank" rel="noopener">Source ↗</a>':(f.source_note?'<span class="srcnote">'+esc(f.source_note)+'</span>':''))+'</td></tr>';
