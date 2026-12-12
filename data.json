@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T21:58:15Z",
+  "checked_at": "2026-12-12T14:48:24Z",
   "errors": [],
   "countries": [
     {
@@ -75,7 +75,7 @@
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
         }
       ],
-      "last_ok": "2026-12-11T21:55:34Z"
+      "last_ok": "2026-12-12T14:44:34Z"
     },
     {
       "id": "us",
@@ -246,7 +246,7 @@
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
         }
       ],
-      "last_ok": "2026-12-11T21:55:48Z"
+      "last_ok": "2026-12-12T14:45:28Z"
     },
     {
       "id": "fr",
@@ -315,7 +315,7 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
         }
       ],
-      "last_ok": "2026-12-11T21:55:36Z",
+      "last_ok": "2026-12-12T14:44:35Z",
       "page_date": "10 novembre 2026",
       "headline_original": "Date de mise à jour le : 10 novembre 2026"
     },
@@ -403,7 +403,7 @@
           "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
         }
       ],
-      "last_ok": "2026-12-11T21:55:41Z",
+      "last_ok": "2026-12-12T14:44:39Z",
       "page_date": "09.12.2026",
       "headline_it": "Arabia Saudita: Sicurezza - Aggiornamento.",
       "public_updated_at": "2026-12-09T00:00:00+00:00",
@@ -600,7 +600,7 @@
         }
       ],
       "public_updated_at": "2026-12-09T15:49:09+00:00",
-      "last_ok": "2026-12-11T21:55:48Z",
+      "last_ok": "2026-12-12T14:45:28Z",
       "headline_original": "Travel warning (Reisewarnung) for the whole country"
     },
     {
@@ -614,7 +614,7 @@
       "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi",
       "link_label": "exteriores.gob.es, Recomendaciones de viaje",
       "headline": "Postpone travel to Saudi Arabia unless necessary",
-      "detail": "Notice dated 11 de diciembre de 2026: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open. Automatic summary of the official text.",
+      "detail": "Automatic translation from Spanish. Official notice copied from the official page; read the original Spanish text there.",
       "public_updated_at": null,
       "history": [
         {
@@ -1021,9 +1021,9 @@
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         }
       ],
-      "last_ok": "2026-12-11T21:55:43Z",
+      "last_ok": "2026-12-12T14:45:24Z",
       "page_date": "11 de diciembre de 2026",
-      "headline_es": "Recomendaciones vigentes a 11 de diciembre de 2026",
+      "headline_es": "Postpone travel to Saudi Arabia unless necessary",
       "headline_original": "Current recommendations as of 11 December 2026"
     },
     {
@@ -1049,7 +1049,7 @@
           "url": "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/"
         }
       ],
-      "last_ok": "2026-12-11T21:55:45Z"
+      "last_ok": "2026-12-12T14:45:25Z"
     },
     {
       "id": "cn",
@@ -1092,7 +1092,7 @@
           "url": "http://sa.china-embassy.gov.cn"
         }
       ],
-      "last_ok": "2026-12-11T21:55:52Z"
+      "last_ok": "2026-12-12T14:45:41Z"
     },
     {
       "id": "in",
@@ -1153,7 +1153,7 @@
           "url": "https://www.eoiriyadh.gov.in/page/travel-advisory-for-yemen-dated-11-july-2026/"
         }
       ],
-      "last_ok": "2026-12-11T21:56:04Z"
+      "last_ok": "2026-12-12T14:45:53Z"
     },
     {
       "id": "ca",
@@ -1198,7 +1198,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-11T21:56:06Z",
+      "last_ok": "2026-12-12T14:45:54Z",
       "headline_seed": "Avoid non-essential travel, with no-go areas",
       "page_date": "06 December 2026",
       "headline_original": "Safety and security section – updated information on the security situation"
@@ -1236,7 +1236,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-11T21:56:09Z"
+      "last_ok": "2026-12-12T14:45:58Z"
     },
     {
       "id": "id",
@@ -1271,7 +1271,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-11T21:56:31Z"
+      "last_ok": "2026-12-12T14:46:26Z"
     },
     {
       "id": "tr",
@@ -1306,7 +1306,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-11T21:56:32Z"
+      "last_ok": "2026-12-12T14:46:27Z"
     },
     {
       "id": "kz",
@@ -1332,7 +1332,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-11T21:56:54Z"
+      "last_ok": "2026-12-12T14:46:33Z"
     },
     {
       "id": "bd",
@@ -1358,7 +1358,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-11T21:58:03Z"
+      "last_ok": "2026-12-12T14:47:43Z"
     },
     {
       "id": "uz",
@@ -1384,7 +1384,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-11T21:58:15Z"
+      "last_ok": "2026-12-12T14:48:24Z"
     }
   ],
   "map": {
