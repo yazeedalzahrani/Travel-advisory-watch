@@ -1,6 +1,8 @@
 {
-  "checked_at": "2026-12-14T01:55:32Z",
-  "errors": [],
+  "checked_at": "2026-12-14T22:31:46Z",
+  "errors": [
+    "Exteriores Spain: Error: Page.content: Unable to retrieve content because the page is navigating and changing the content."
+  ],
   "countries": [
     {
       "id": "uk",
@@ -75,7 +77,7 @@
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
         }
       ],
-      "last_ok": "2026-12-14T01:52:59Z"
+      "last_ok": "2026-12-14T22:29:16Z"
     },
     {
       "id": "us",
@@ -246,7 +248,7 @@
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
         }
       ],
-      "last_ok": "2026-12-14T01:53:17Z"
+      "last_ok": "2026-12-14T22:29:33Z"
     },
     {
       "id": "fr",
@@ -315,7 +317,7 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
         }
       ],
-      "last_ok": "2026-12-14T01:53:00Z",
+      "last_ok": "2026-12-14T22:29:18Z",
       "page_date": "10 novembre 2026",
       "headline_original": "Date de mise à jour le : 10 novembre 2026"
     },
@@ -403,7 +405,7 @@
           "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
         }
       ],
-      "last_ok": "2026-12-14T01:53:04Z",
+      "last_ok": "2026-12-14T22:29:23Z",
       "page_date": "09.12.2026",
       "headline_it": "Arabia Saudita: Sicurezza - Aggiornamento.",
       "public_updated_at": "2026-12-09T00:00:00+00:00",
@@ -422,6 +424,15 @@
       "headline": "Travel warning: do not travel to Saudi Arabia (whole country)",
       "detail": "In force for the whole country since 11 Oct 2026, with Riyadh airport singled out. New travel and safety notices on 3, 7 and 9 Dec 2026.",
       "history": [
+        {
+          "stamp": "abe0c2b31df0",
+          "date": "2026-12-14",
+          "kind": "info",
+          "tag": "Page changed",
+          "title": "Official page wording changed",
+          "text": "New wording (original language): EU-Außenrat in Brüssel: Ukraine-Unterstützung, Nahost und Europas Partnerschaften im Fokus / Außenminister Wadephul reist heute zum EU-Außenrat nach Brüssel. Im Mittelpunkt der Gespräche stehen die Unterstützung der Ukraine, die Lage im Nahen Osten und die Zusammenarbeit mit afrikanischen Par / Auftakt des Strategischen Dialogs in Kairo: Deutschland und Ägypten wollen die Zusammenarbeit in Politik, Wirtschaft, Wissenschaft und Bildung vertiefen. Im Fokus stehen auch die Krisen im Nahen und M.",
+          "url": "https://www.auswaertiges-amt.de/de/202298"
+        },
         {
           "stamp": "9ab674c7f117",
           "date": "2026-12-13",
@@ -609,7 +620,7 @@
         }
       ],
       "public_updated_at": "2026-12-09T15:49:09+00:00",
-      "last_ok": "2026-12-14T01:53:17Z",
+      "last_ok": "2026-12-14T22:29:33Z",
       "headline_original": "Travel warning (Reisewarnung) for the whole country"
     },
     {
@@ -1059,7 +1070,7 @@
       ],
       "last_ok": "2026-12-14T01:53:07Z",
       "page_date": "14 de diciembre de 2026",
-      "headline_es": "Recomendaciones vigentes a 14 de diciembre de 2026",
+      "headline_es": "Postpone travel to Saudi Arabia unless necessary",
       "headline_original": "Current recommendations as of 14 December 2026"
     },
     {
@@ -1085,7 +1096,7 @@
           "url": "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/"
         }
       ],
-      "last_ok": "2026-12-14T01:53:09Z"
+      "last_ok": "2026-12-14T22:29:29Z"
     },
     {
       "id": "cn",
@@ -1128,7 +1139,7 @@
           "url": "http://sa.china-embassy.gov.cn"
         }
       ],
-      "last_ok": "2026-12-14T01:53:22Z"
+      "last_ok": "2026-12-14T22:29:36Z"
     },
     {
       "id": "in",
@@ -1189,7 +1200,7 @@
           "url": "https://www.eoiriyadh.gov.in/page/travel-advisory-for-yemen-dated-11-july-2026/"
         }
       ],
-      "last_ok": "2026-12-14T01:53:33Z"
+      "last_ok": "2026-12-14T22:29:48Z"
     },
     {
       "id": "ca",
@@ -1234,7 +1245,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-14T01:53:34Z",
+      "last_ok": "2026-12-14T22:29:49Z",
       "headline_seed": "Avoid non-essential travel, with no-go areas",
       "page_date": "06 December 2026",
       "headline_original": "Safety and security section – updated information on the security situation"
@@ -1272,7 +1283,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-14T01:53:38Z"
+      "last_ok": "2026-12-14T22:29:53Z"
     },
     {
       "id": "id",
@@ -1307,7 +1318,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-14T01:54:02Z"
+      "last_ok": "2026-12-14T22:30:15Z"
     },
     {
       "id": "tr",
@@ -1351,7 +1362,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-14T01:54:03Z"
+      "last_ok": "2026-12-14T22:30:16Z"
     },
     {
       "id": "kz",
@@ -1377,7 +1388,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-14T01:54:11Z"
+      "last_ok": "2026-12-14T22:30:25Z"
     },
     {
       "id": "bd",
@@ -1403,7 +1414,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-14T01:55:19Z"
+      "last_ok": "2026-12-14T22:31:33Z"
     },
     {
       "id": "uz",
@@ -1429,7 +1440,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-14T01:55:32Z"
+      "last_ok": "2026-12-14T22:31:46Z"
     }
   ],
   "map": {
