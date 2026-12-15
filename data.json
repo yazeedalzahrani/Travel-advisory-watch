@@ -1,8 +1,6 @@
 {
-  "checked_at": "2026-12-14T22:31:46Z",
-  "errors": [
-    "Exteriores Spain: Error: Page.content: Unable to retrieve content because the page is navigating and changing the content."
-  ],
+  "checked_at": "2026-12-15T19:32:53Z",
+  "errors": [],
   "countries": [
     {
       "id": "uk",
@@ -16,8 +14,17 @@
       "link_label": "GOV.UK travel advice",
       "headline": "Against all travel to parts of the country; Against all but essential travel to parts of the country",
       "detail": "Against all travel within 10km of the Yemen border. Insurance may be invalid if you travel against advice. Some versions list only certain provinces, so confirm the current wording on GOV.UK.",
-      "public_updated_at": "2026-11-18T16:32:22+00:00",
+      "public_updated_at": "2026-12-15T12:36:19+00:00",
       "history": [
+        {
+          "stamp": "2026-12-15T12:36:19+00:00",
+          "date": "2026-12-15",
+          "kind": "info",
+          "tag": "New update",
+          "title": "Updated information about regional tensions",
+          "text": "",
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
+        },
         {
           "stamp": "2026-11-18T16:32:22+00:00",
           "date": "2026-11-18",
@@ -77,7 +84,7 @@
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
         }
       ],
-      "last_ok": "2026-12-14T22:29:16Z"
+      "last_ok": "2026-12-15T19:30:12Z"
     },
     {
       "id": "us",
@@ -248,7 +255,7 @@
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
         }
       ],
-      "last_ok": "2026-12-14T22:29:33Z"
+      "last_ok": "2026-12-15T19:30:27Z"
     },
     {
       "id": "fr",
@@ -317,7 +324,7 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
         }
       ],
-      "last_ok": "2026-12-14T22:29:18Z",
+      "last_ok": "2026-12-15T19:30:13Z",
       "page_date": "10 novembre 2026",
       "headline_original": "Date de mise à jour le : 10 novembre 2026"
     },
@@ -405,7 +412,7 @@
           "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
         }
       ],
-      "last_ok": "2026-12-14T22:29:23Z",
+      "last_ok": "2026-12-15T19:30:18Z",
       "page_date": "09.12.2026",
       "headline_it": "Arabia Saudita: Sicurezza - Aggiornamento.",
       "public_updated_at": "2026-12-09T00:00:00+00:00",
@@ -620,7 +627,7 @@
         }
       ],
       "public_updated_at": "2026-12-09T15:49:09+00:00",
-      "last_ok": "2026-12-14T22:29:33Z",
+      "last_ok": "2026-12-15T19:30:26Z",
       "headline_original": "Travel warning (Reisewarnung) for the whole country"
     },
     {
@@ -634,9 +641,27 @@
       "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi",
       "link_label": "exteriores.gob.es, Recomendaciones de viaje",
       "headline": "Postpone travel to Saudi Arabia unless necessary",
-      "detail": "Notice dated 14 de diciembre de 2026: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open. Automatic summary of the official text.",
+      "detail": "Notice dated 15 de diciembre de 2026: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open. Automatic summary of the official text.",
       "public_updated_at": null,
       "history": [
+        {
+          "stamp": "dbbae46b6e21",
+          "date": "2026-12-15",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
+          "text": "Advice now: Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open.",
+          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
+        },
+        {
+          "stamp": "bd830a99e358",
+          "date": "2026-12-15",
+          "kind": "info",
+          "tag": "Page changed",
+          "title": "Official page wording changed",
+          "text": "New wording (original language): Recomendaciones vigentes a 15 de diciembre de 2026.",
+          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
+        },
         {
           "stamp": "a9e7203c5cff",
           "date": "2026-12-14",
@@ -1068,10 +1093,10 @@
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         }
       ],
-      "last_ok": "2026-12-14T01:53:07Z",
-      "page_date": "14 de diciembre de 2026",
-      "headline_es": "Postpone travel to Saudi Arabia unless necessary",
-      "headline_original": "Current recommendations as of 14 December 2026"
+      "last_ok": "2026-12-15T19:30:21Z",
+      "page_date": "15 de diciembre de 2026",
+      "headline_es": "Recomendaciones vigentes a 15 de diciembre de 2026",
+      "headline_original": "Current recommendations as of 15 December 2026"
     },
     {
       "id": "ru",
@@ -1096,7 +1121,7 @@
           "url": "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/"
         }
       ],
-      "last_ok": "2026-12-14T22:29:29Z"
+      "last_ok": "2026-12-15T19:30:23Z"
     },
     {
       "id": "cn",
@@ -1139,7 +1164,7 @@
           "url": "http://sa.china-embassy.gov.cn"
         }
       ],
-      "last_ok": "2026-12-14T22:29:36Z"
+      "last_ok": "2026-12-15T19:30:29Z"
     },
     {
       "id": "in",
@@ -1200,7 +1225,7 @@
           "url": "https://www.eoiriyadh.gov.in/page/travel-advisory-for-yemen-dated-11-july-2026/"
         }
       ],
-      "last_ok": "2026-12-14T22:29:48Z"
+      "last_ok": "2026-12-15T19:30:45Z"
     },
     {
       "id": "ca",
@@ -1245,7 +1270,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-14T22:29:49Z",
+      "last_ok": "2026-12-15T19:30:46Z",
       "headline_seed": "Avoid non-essential travel, with no-go areas",
       "page_date": "06 December 2026",
       "headline_original": "Safety and security section – updated information on the security situation"
@@ -1283,7 +1308,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-14T22:29:53Z"
+      "last_ok": "2026-12-15T19:30:49Z"
     },
     {
       "id": "id",
@@ -1318,7 +1343,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-14T22:30:15Z"
+      "last_ok": "2026-12-15T19:31:11Z"
     },
     {
       "id": "tr",
@@ -1330,9 +1355,18 @@
       "url": "https://www.mfa.gov.tr/sub.en.mfa?ad9093da-8e71-4678-a1b6-05f297baadc4",
       "link_label": "MFA Türkiye press releases (mfa.gov.tr)",
       "headline": "No travel warning; stay alert to embassy updates",
-      "detail": "Latest notice, 13 Dec 2026: Joint Statement by the Foreign Ministers of Türkiye, Egypt, Indonesia, Jordan, Pakistan, Qatar, Saudi Arabia and the United Arab Emirates, 13 December 2026",
-      "public_updated_at": "2026-12-13T00:00:00+00:00",
+      "detail": "Latest notice, 15 Dec 2026: Joint Statement by Türkiye, Saudi Arabia, Egypt, Kuwait, Oman, Pakistan, Somalia and Qatar, 15 December 2026",
+      "public_updated_at": "2026-12-15T00:00:00+00:00",
       "history": [
+        {
+          "stamp": "tr-https://www.mfa.gov.tr/joint-statement-15-december-2026.en.mfa",
+          "date": "2026-12-15",
+          "kind": "warn",
+          "tag": "Official statement",
+          "title": "Joint Statement by Türkiye, Saudi Arabia, Egypt, Kuwait, Oman, Pakistan, Somalia and Qatar, 15 December 2026",
+          "text": "Recognizing the serious implications that any further military escalation could have for regional peace and security, the countries call for the utmost restraint, avoid any actions that could lead to further escalation, and emphasize the importance of upholding international law and the principles of the Charter of the United Nations.",
+          "url": "https://www.mfa.gov.tr/joint-statement-15-december-2026.en.mfa"
+        },
         {
           "stamp": "tr-https://www.mfa.gov.tr/joint-statement-by-the-foreign-ministers-13-december-2026.en.mfa",
           "date": "2026-12-13",
@@ -1362,7 +1396,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-14T22:30:16Z"
+      "last_ok": "2026-12-15T19:31:13Z"
     },
     {
       "id": "kz",
@@ -1388,7 +1422,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-14T22:30:25Z"
+      "last_ok": "2026-12-15T19:31:24Z"
     },
     {
       "id": "bd",
@@ -1414,7 +1448,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-14T22:31:33Z"
+      "last_ok": "2026-12-15T19:32:32Z"
     },
     {
       "id": "uz",
@@ -1440,7 +1474,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-14T22:31:46Z"
+      "last_ok": "2026-12-15T19:32:53Z"
     }
   ],
   "map": {
