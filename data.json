@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T19:32:53Z",
+  "checked_at": "2026-12-16T09:14:28Z",
   "errors": [],
   "countries": [
     {
@@ -84,7 +84,7 @@
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
         }
       ],
-      "last_ok": "2026-12-15T19:30:12Z"
+      "last_ok": "2026-12-16T09:11:58Z"
     },
     {
       "id": "us",
@@ -255,7 +255,7 @@
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
         }
       ],
-      "last_ok": "2026-12-15T19:30:27Z"
+      "last_ok": "2026-12-16T09:12:11Z"
     },
     {
       "id": "fr",
@@ -324,7 +324,7 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
         }
       ],
-      "last_ok": "2026-12-15T19:30:13Z",
+      "last_ok": "2026-12-16T09:11:59Z",
       "page_date": "10 novembre 2026",
       "headline_original": "Date de mise à jour le : 10 novembre 2026"
     },
@@ -412,7 +412,7 @@
           "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
         }
       ],
-      "last_ok": "2026-12-15T19:30:18Z",
+      "last_ok": "2026-12-16T09:12:04Z",
       "page_date": "09.12.2026",
       "headline_it": "Arabia Saudita: Sicurezza - Aggiornamento.",
       "public_updated_at": "2026-12-09T00:00:00+00:00",
@@ -627,7 +627,7 @@
         }
       ],
       "public_updated_at": "2026-12-09T15:49:09+00:00",
-      "last_ok": "2026-12-15T19:30:26Z",
+      "last_ok": "2026-12-16T09:12:10Z",
       "headline_original": "Travel warning (Reisewarnung) for the whole country"
     },
     {
@@ -641,9 +641,27 @@
       "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi",
       "link_label": "exteriores.gob.es, Recomendaciones de viaje",
       "headline": "Postpone travel to Saudi Arabia unless necessary",
-      "detail": "Notice dated 15 de diciembre de 2026: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open. Automatic summary of the official text.",
+      "detail": "Notice dated 16 de diciembre de 2026: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open. Automatic summary of the official text.",
       "public_updated_at": null,
       "history": [
+        {
+          "stamp": "5708fb185d7d",
+          "date": "2026-12-16",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
+          "text": "Advice now: Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open.",
+          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
+        },
+        {
+          "stamp": "64527e2c673b",
+          "date": "2026-12-16",
+          "kind": "info",
+          "tag": "Page changed",
+          "title": "Official page wording changed",
+          "text": "New wording (original language): Recomendaciones vigentes a 16 de diciembre de 2026.",
+          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
+        },
         {
           "stamp": "dbbae46b6e21",
           "date": "2026-12-15",
@@ -1093,10 +1111,10 @@
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         }
       ],
-      "last_ok": "2026-12-15T19:30:21Z",
-      "page_date": "15 de diciembre de 2026",
-      "headline_es": "Recomendaciones vigentes a 15 de diciembre de 2026",
-      "headline_original": "Current recommendations as of 15 December 2026"
+      "last_ok": "2026-12-16T09:12:06Z",
+      "page_date": "16 de diciembre de 2026",
+      "headline_es": "Recomendaciones vigentes a 16 de diciembre de 2026",
+      "headline_original": "Current recommendations as of 16 December 2026"
     },
     {
       "id": "ru",
@@ -1121,7 +1139,7 @@
           "url": "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/"
         }
       ],
-      "last_ok": "2026-12-15T19:30:23Z"
+      "last_ok": "2026-12-16T09:12:07Z"
     },
     {
       "id": "cn",
@@ -1164,7 +1182,7 @@
           "url": "http://sa.china-embassy.gov.cn"
         }
       ],
-      "last_ok": "2026-12-15T19:30:29Z"
+      "last_ok": "2026-12-16T09:12:14Z"
     },
     {
       "id": "in",
@@ -1225,7 +1243,7 @@
           "url": "https://www.eoiriyadh.gov.in/page/travel-advisory-for-yemen-dated-11-july-2026/"
         }
       ],
-      "last_ok": "2026-12-15T19:30:45Z"
+      "last_ok": "2026-12-16T09:12:25Z"
     },
     {
       "id": "ca",
@@ -1270,7 +1288,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-15T19:30:46Z",
+      "last_ok": "2026-12-16T09:12:26Z",
       "headline_seed": "Avoid non-essential travel, with no-go areas",
       "page_date": "06 December 2026",
       "headline_original": "Safety and security section – updated information on the security situation"
@@ -1308,7 +1326,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-15T19:30:49Z"
+      "last_ok": "2026-12-16T09:12:31Z"
     },
     {
       "id": "id",
@@ -1343,7 +1361,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-15T19:31:11Z"
+      "last_ok": "2026-12-16T09:12:55Z"
     },
     {
       "id": "tr",
@@ -1396,7 +1414,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-15T19:31:13Z"
+      "last_ok": "2026-12-16T09:12:56Z"
     },
     {
       "id": "kz",
@@ -1422,7 +1440,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-15T19:31:24Z"
+      "last_ok": "2026-12-16T09:13:04Z"
     },
     {
       "id": "bd",
@@ -1448,7 +1466,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-15T19:32:32Z"
+      "last_ok": "2026-12-16T09:14:13Z"
     },
     {
       "id": "uz",
@@ -1474,7 +1492,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-15T19:32:53Z"
+      "last_ok": "2026-12-16T09:14:28Z"
     }
   ],
   "map": {
