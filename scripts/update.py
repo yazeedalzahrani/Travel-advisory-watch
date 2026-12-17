@@ -567,7 +567,8 @@ LIST_SOURCES = {
            r"saudi|middle east|travel advisory|umrah", "MS"),
     "id": (["https://kemlu.go.id/riyadh/berita", "https://kemlu.go.id/berita"],
            r"imbau|waspada|keamanan|peringatan|perjalanan|umrah|evakuasi", "ID"),
-    "tr": (["https://www.mfa.gov.tr/sub.en.mfa?ad9093da-8e71-4678-a1b6-05f297baadc4"], r"saudi", None),
+    # Only statements about Saudi Arabia itself; joint statements merely co-signed by Saudi Arabia are skipped.
+    "tr": (["https://www.mfa.gov.tr/sub.en.mfa?ad9093da-8e71-4678-a1b6-05f297baadc4"], r"(?<!, )(?<!and )\bsaudi arabia\b(?!,)|travel warning|seyahat uyar", None),
     "kz": (["https://www.gov.kz/memleket/entities/mfa/press/news?lang=ru",
             "https://www.gov.kz/memleket/entities/mfa-riyadh/press/news?lang=ru"], r"саудов|эр-рияд|саудиялық", "RU"),
     "bd": (["https://riyadh.mofa.gov.bd/en/site/notices", "https://www.bssnews.net/national"],
@@ -639,6 +640,8 @@ def watch_list(d, cid):
         for href, text in links:
             path = urllib.parse.unquote(urllib.parse.urlparse(href).path)  # not the host: "mfa-riyadh.gov" is not news
             if len(text) < 12 or "#" in href or not re.search(kw, f"{text} {path}", re.I):
+                continue
+            if re.match(r"joint (statement|communiqu)", text, re.I):
                 continue
             found.setdefault(href, (any_date(f"{text} {href}"), text))
     if not ok_pages:
