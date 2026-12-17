@@ -1330,9 +1330,18 @@
       "url": "https://www.kln.gov.my/web/guest/press-releases",
       "link_label": "Wisma Putra press releases (kln.gov.my)",
       "headline": "Avoid high-risk areas and follow Saudi safety directives",
-      "detail": "The Malaysian Embassy in Riyadh asks Malaysians in Saudi Arabia to stay calm, avoid high-risk areas and register their whereabouts. Latest statement: 9 Oct 2026.",
-      "public_updated_at": "2026-10-09T00:00:00+00:00",
+      "detail": "Latest embassy notice, 30 Oct 2026: stay calm and vigilant, follow Saudi authorities' instructions, avoid high-risk areas and register with the embassy.",
+      "public_updated_at": "2026-10-30T00:00:00+00:00",
       "history": [
+        {
+          "stamp": "my-https://www.kln.gov.my/web/sau_jeddah/post/consular-announcement-1",
+          "date": "2026-10-30",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Stay calm and vigilant; follow Saudi authorities' instructions",
+          "text": "The Malaysian Embassy in Riyadh advises Malaysians in Saudi Arabia to remain calm, stay vigilant, keep up with developments and follow instructions from the Saudi authorities. Malaysians living in or visiting Saudi Arabia should register and update their whereabouts with the embassy.",
+          "url": "https://www.kln.gov.my/web/sau_jeddah/post/consular-announcement-1"
+        },
         {
           "stamp": "seed-2026-10-09-Malaysians in Saudi ",
           "date": "2026-10-09",
