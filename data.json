@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T05:06:05Z",
+  "checked_at": "2026-12-19T10:46:51Z",
   "errors": [],
   "countries": [
     {
@@ -84,7 +84,7 @@
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
         }
       ],
-      "last_ok": "2026-12-19T05:03:39Z"
+      "last_ok": "2026-12-19T10:44:10Z"
     },
     {
       "id": "us",
@@ -264,7 +264,7 @@
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
         }
       ],
-      "last_ok": "2026-12-19T05:03:54Z"
+      "last_ok": "2026-12-19T10:44:38Z"
     },
     {
       "id": "fr",
@@ -342,7 +342,7 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
         }
       ],
-      "last_ok": "2026-12-19T05:03:42Z",
+      "last_ok": "2026-12-19T10:44:11Z",
       "page_date": "10 novembre 2026",
       "headline_original": "Date de mise à jour le : 10 novembre 2026"
     },
@@ -430,7 +430,7 @@
           "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
         }
       ],
-      "last_ok": "2026-12-19T05:03:46Z",
+      "last_ok": "2026-12-19T10:44:16Z",
       "page_date": "09.12.2026",
       "headline_it": "Arabia Saudita: Sicurezza - Aggiornamento.",
       "public_updated_at": "2026-12-09T00:00:00+00:00",
@@ -449,6 +449,15 @@
       "headline": "Travel warning: do not travel to Saudi Arabia (whole country)",
       "detail": "In force for the whole country since 11 Oct 2026, with Riyadh airport singled out. New travel and safety notices on 3, 7 and 9 Dec 2026.",
       "history": [
+        {
+          "stamp": "e0ceb269cc1b",
+          "date": "2026-12-19",
+          "kind": "info",
+          "tag": "Page changed",
+          "title": "Official page wording changed",
+          "text": "New wording (original language): Außenminister Wadephul berät mit den Außenministern Frankreichs, Großbritanniens, Italiens, Ägyptens, Pakistans, Saudi-Arabiens und der Türkei in Berlin im sog… / Außenminister Wadephul reist heute zum EU-Außenrat nach Brüssel. Im Mittelpunkt der Gespräche stehen die Unterstützung der Ukraine, die Lage im Nahen Osten und….",
+          "url": "https://www.auswaertiges-amt.de/de/202298"
+        },
         {
           "stamp": "9f12d1b5677b",
           "date": "2026-12-18",
@@ -654,7 +663,7 @@
         }
       ],
       "public_updated_at": "2026-12-09T15:49:09+00:00",
-      "last_ok": "2026-12-19T05:03:54Z",
+      "last_ok": "2026-12-19T10:44:38Z",
       "headline_original": "Travel warning (Reisewarnung) for the whole country"
     },
     {
@@ -1192,7 +1201,7 @@
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         }
       ],
-      "last_ok": "2026-12-19T05:03:49Z",
+      "last_ok": "2026-12-19T10:44:19Z",
       "page_date": "19 de diciembre de 2026",
       "headline_es": "Recomendaciones vigentes a 19 de diciembre de 2026",
       "headline_original": "Current recommendations as of 19 December 2026"
@@ -1220,7 +1229,7 @@
           "url": "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/"
         }
       ],
-      "last_ok": "2026-12-19T05:03:51Z"
+      "last_ok": "2026-12-19T10:44:21Z"
     },
     {
       "id": "cn",
@@ -1263,7 +1272,7 @@
           "url": "http://sa.china-embassy.gov.cn"
         }
       ],
-      "last_ok": "2026-12-19T05:03:57Z"
+      "last_ok": "2026-12-19T10:44:41Z"
     },
     {
       "id": "in",
@@ -1324,7 +1333,7 @@
           "url": "https://www.eoiriyadh.gov.in/page/travel-advisory-for-yemen-dated-11-july-2026/"
         }
       ],
-      "last_ok": "2026-12-19T05:04:08Z"
+      "last_ok": "2026-12-19T10:44:53Z"
     },
     {
       "id": "ca",
@@ -1369,7 +1378,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-19T05:04:09Z",
+      "last_ok": "2026-12-19T10:44:54Z",
       "headline_seed": "Avoid non-essential travel, with no-go areas",
       "page_date": "06 December 2026",
       "headline_original": "Safety and security section – updated information on the security situation"
@@ -1416,7 +1425,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-19T05:04:13Z"
+      "last_ok": "2026-12-19T10:44:57Z"
     },
     {
       "id": "id",
@@ -1451,7 +1460,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-19T05:04:37Z"
+      "last_ok": "2026-12-19T10:45:18Z"
     },
     {
       "id": "tr",
@@ -1486,7 +1495,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-19T05:04:38Z"
+      "last_ok": "2026-12-19T10:45:19Z"
     },
     {
       "id": "kz",
@@ -1512,7 +1521,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-19T05:04:45Z"
+      "last_ok": "2026-12-19T10:45:28Z"
     },
     {
       "id": "bd",
@@ -1538,7 +1547,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-19T05:05:54Z"
+      "last_ok": "2026-12-19T10:46:37Z"
     },
     {
       "id": "uz",
@@ -1564,7 +1573,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-19T05:06:05Z"
+      "last_ok": "2026-12-19T10:46:51Z"
     }
   ],
   "map": {
