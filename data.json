@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T10:46:51Z",
+  "checked_at": "2026-12-19T19:08:45Z",
   "errors": [],
   "countries": [
     {
@@ -84,7 +84,7 @@
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
         }
       ],
-      "last_ok": "2026-12-19T10:44:10Z"
+      "last_ok": "2026-12-19T19:06:11Z"
     },
     {
       "id": "us",
@@ -264,7 +264,7 @@
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
         }
       ],
-      "last_ok": "2026-12-19T10:44:38Z"
+      "last_ok": "2026-12-19T19:06:28Z"
     },
     {
       "id": "fr",
@@ -342,7 +342,7 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
         }
       ],
-      "last_ok": "2026-12-19T10:44:11Z",
+      "last_ok": "2026-12-19T19:06:12Z",
       "page_date": "10 novembre 2026",
       "headline_original": "Date de mise à jour le : 10 novembre 2026"
     },
@@ -430,7 +430,7 @@
           "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
         }
       ],
-      "last_ok": "2026-12-19T10:44:16Z",
+      "last_ok": "2026-12-19T19:06:16Z",
       "page_date": "09.12.2026",
       "headline_it": "Arabia Saudita: Sicurezza - Aggiornamento.",
       "public_updated_at": "2026-12-09T00:00:00+00:00",
@@ -663,7 +663,7 @@
         }
       ],
       "public_updated_at": "2026-12-09T15:49:09+00:00",
-      "last_ok": "2026-12-19T10:44:38Z",
+      "last_ok": "2026-12-19T19:06:28Z",
       "headline_original": "Travel warning (Reisewarnung) for the whole country"
     },
     {
@@ -1201,7 +1201,7 @@
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         }
       ],
-      "last_ok": "2026-12-19T10:44:19Z",
+      "last_ok": "2026-12-19T19:06:19Z",
       "page_date": "19 de diciembre de 2026",
       "headline_es": "Recomendaciones vigentes a 19 de diciembre de 2026",
       "headline_original": "Current recommendations as of 19 December 2026"
@@ -1229,7 +1229,7 @@
           "url": "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/"
         }
       ],
-      "last_ok": "2026-12-19T10:44:21Z"
+      "last_ok": "2026-12-19T19:06:20Z"
     },
     {
       "id": "cn",
@@ -1272,7 +1272,7 @@
           "url": "http://sa.china-embassy.gov.cn"
         }
       ],
-      "last_ok": "2026-12-19T10:44:41Z"
+      "last_ok": "2026-12-19T19:06:30Z"
     },
     {
       "id": "in",
@@ -1333,7 +1333,7 @@
           "url": "https://www.eoiriyadh.gov.in/page/travel-advisory-for-yemen-dated-11-july-2026/"
         }
       ],
-      "last_ok": "2026-12-19T10:44:53Z"
+      "last_ok": "2026-12-19T19:06:41Z"
     },
     {
       "id": "ca",
@@ -1378,7 +1378,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-19T10:44:54Z",
+      "last_ok": "2026-12-19T19:06:42Z",
       "headline_seed": "Avoid non-essential travel, with no-go areas",
       "page_date": "06 December 2026",
       "headline_original": "Safety and security section – updated information on the security situation"
@@ -1425,7 +1425,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-19T10:44:57Z"
+      "last_ok": "2026-12-19T19:06:46Z"
     },
     {
       "id": "id",
@@ -1460,7 +1460,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-19T10:45:18Z"
+      "last_ok": "2026-12-19T19:07:10Z"
     },
     {
       "id": "tr",
@@ -1495,7 +1495,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-19T10:45:19Z"
+      "last_ok": "2026-12-19T19:07:12Z"
     },
     {
       "id": "kz",
@@ -1521,7 +1521,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-19T10:45:28Z"
+      "last_ok": "2026-12-19T19:07:18Z"
     },
     {
       "id": "bd",
@@ -1547,7 +1547,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-19T10:46:37Z"
+      "last_ok": "2026-12-19T19:08:28Z"
     },
     {
       "id": "uz",
@@ -1573,7 +1573,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-19T10:46:51Z"
+      "last_ok": "2026-12-19T19:08:45Z"
     }
   ],
   "map": {
