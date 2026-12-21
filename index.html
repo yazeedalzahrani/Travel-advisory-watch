@@ -534,6 +534,20 @@ li.latest { animation-name: slidein, glow; animation-duration: .55s, 2.6s; anima
         fl.textContent = "Live arrivals on " + a.traffic.source + " ↗"; fb.appendChild(fl);
         (document.getElementById("d-terms") || title).insertAdjacentElement("afterend", fb);
       }
+      var oldL = document.getElementById("d-latest"); if (oldL) oldL.remove();
+      if (a.latest && a.latest.items && a.latest.items.length) {
+        var lb = document.createElement("div"); lb.id = "d-latest"; lb.className = "traffic"; lb.style.display = "block";
+        var lh = document.createElement("h3"); lh.textContent = "Latest airline news, " + a.latest.as_of; lb.appendChild(lh);
+        var lu = document.createElement("ul"); lu.style.cssText = "display:block;margin:6px 0 0;padding-left:18px;width:100%";
+        a.latest.items.forEach(function (it) {
+          var li = document.createElement("li"); li.style.cssText = "display:list-item;margin:4px 0;font-size:14px;line-height:1.45";
+          if (it.url) { var la = document.createElement("a"); la.href = it.url; la.target = "_blank"; la.rel = "noopener"; la.className = "newslink"; la.style.display = "inline"; la.style.whiteSpace = "normal"; la.textContent = it.text + " ↗"; li.appendChild(la); }
+          else li.textContent = it.text;
+          lu.appendChild(li);
+        });
+        lb.appendChild(lu);
+        (document.getElementById("d-traffic") || document.getElementById("d-terms") || title).insertAdjacentElement("beforebegin", lb);
+      }
       ul.textContent = "";
       Object.keys(names).forEach(function (k) {
         if (!a.notes[k]) return;

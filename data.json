@@ -1606,6 +1606,35 @@
           "cancelled": 5,
           "summary": "High disruption (3.8 of 5, rising), average delay 46 min. Cancelled: 2 flydubai, 1 Akasa, 1 Turkish, 1 Qatar Airways. 27 foreign airlines, including Qatar, Turkish, Gulf Air and Royal Jordanian. No Emirates or Etihad.",
           "url": "https://www.flightradar24.com/data/airports/ruh/arrivals"
+        },
+        "latest": {
+          "as_of": "14–22 Dec 2026",
+          "items": [
+            {
+              "text": "Partially reopened; Qatar Airways is back with daily flights (14 Dec)",
+              "url": "https://www.timeoutriyadh.com/news/riyadh-airport-flight-cancellations-latest"
+            },
+            {
+              "text": "Germany (22 Dec): flights at Riyadh are still severely restricted",
+              "url": "https://www.auswaertiges-amt.de/de/service/laender/saudiarabien-node/saudiarabiensicherheit-202298"
+            },
+            {
+              "text": "Air India and Air India Express suspended until 31 Dec",
+              "url": "https://www.timeoutriyadh.com/news/riyadh-airport-flight-cancellations-latest"
+            },
+            {
+              "text": "Etihad's Abu Dhabi–Riyadh flights cancelled until 31 Dec",
+              "url": "https://www.timeoutjeddah.com/news/jeddah-airport-flight-cancellations"
+            },
+            {
+              "text": "KLM suspended until 10 Jan 2027",
+              "url": "https://avi-go.com/news/articles/499989a5039b3512b5afcef187de9799"
+            },
+            {
+              "text": "Some Riyadh flights are being diverted to Qassim and Medina",
+              "url": "https://www.timeoutjeddah.com/news/jeddah-airport-flight-cancellations"
+            }
+          ]
         }
       },
       {
@@ -1627,6 +1656,19 @@
           "cancelled": 4,
           "summary": "Busiest airport. 37 foreign airlines, including Emirates, Etihad, flydubai, EgyptAir, Turkish, Qatar and Aegean (the only European airline seen).",
           "url": "https://www.flightradar24.com/data/airports/jed/arrivals"
+        },
+        "latest": {
+          "as_of": "14–22 Dec 2026",
+          "items": [
+            {
+              "text": "Open, with some delays and cancellations; check with your airline before travelling (14 Dec)",
+              "url": "https://www.timeoutjeddah.com/news/jeddah-airport-flight-cancellations"
+            },
+            {
+              "text": "Air India suspended until 31 Dec; Air India Express restarting in phases",
+              "url": "https://www.timeoutjeddah.com/news/jeddah-airport-air-india-express"
+            }
+          ]
         }
       },
       {
@@ -1648,6 +1690,23 @@
           "cancelled": 4,
           "summary": "Cancelled: 3 EgyptAir flights from Cairo and 1 PIA flight. 23 foreign airlines, including Qatar, Gulf Air, Turkish and flydubai.",
           "url": "https://www.flightradar24.com/data/airports/dmm/arrivals"
+        },
+        "latest": {
+          "as_of": "14–22 Dec 2026",
+          "items": [
+            {
+              "text": "Qatar Airways is back with daily flights (14 Dec)",
+              "url": "https://www.timeoutriyadh.com/news/riyadh-airport-flight-cancellations-latest"
+            },
+            {
+              "text": "Air India and Etihad suspended until 31 Dec",
+              "url": "https://www.timeoutriyadh.com/news/riyadh-airport-flight-cancellations-latest"
+            },
+            {
+              "text": "KLM suspended until 10 Jan 2027",
+              "url": "https://avi-go.com/news/articles/499989a5039b3512b5afcef187de9799"
+            }
+          ]
         }
       },
       {
@@ -1666,6 +1725,15 @@
           "cancelled": 7,
           "summary": "Cancelled: 5 Iraqi Airways, 1 Royal Jordanian, 1 Saudia. 36 foreign airlines, including Emirates, Etihad, Turkish, Qatar and IndiGo.",
           "url": "https://www.flightradar24.com/data/airports/med/arrivals"
+        },
+        "latest": {
+          "as_of": "14–22 Dec 2026",
+          "items": [
+            {
+              "text": "Taking some flights diverted from Riyadh (14 Dec)",
+              "url": "https://www.timeoutjeddah.com/news/jeddah-airport-flight-cancellations"
+            }
+          ]
         }
       },
       {
