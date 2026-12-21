@@ -121,7 +121,7 @@ def update_us(d):
 SNAP = Path(__file__).resolve().parent.parent / "snapshots"
 FR_URL = "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
 IT_URL = "https://www.viaggiaresicuri.it/find-country/country/SAU"
-DE_URL = "https://www.auswaertiges-amt.de/de/202298"
+DE_URL = "https://www.auswaertiges-amt.de/de/service/laender/saudiarabien-node/saudiarabiensicherheit-202298"
 RU_URL = "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/"
 ES_URL = "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
 
@@ -169,10 +169,22 @@ def render(url):
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page()
-        page.goto(url, wait_until="networkidle", timeout=60000)
+        page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        try:  # pages that redirect (e.g. the German short link) keep navigating for a moment
+            page.wait_for_load_state("networkidle", timeout=30000)
+        except Exception:
+            pass
         page.wait_for_timeout(2000)
-        content = page.content()
+        content = ""
+        for _ in range(4):
+            try:
+                content = page.content()
+                break
+            except Exception:
+                page.wait_for_timeout(1500)
         browser.close()
+    if not content:
+        raise ValueError("page kept navigating; no content")
     return content
 
 
