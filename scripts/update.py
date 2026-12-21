@@ -201,10 +201,25 @@ def fetch_lines(url):
     return lines
 
 
+# Only read the advice itself: drop news teasers and menus that change without the advice changing.
+PAGE_SCOPE = {
+    "de": (r"^Aktuelles$", r"^(Weitere Hinweise|Länderinformationen|Newsletter|Kontakt)"),
+}
+
+
 def watch(d, cid, url, date_re=None, notice_re=None):
     """Fetch an official page, record success, and log new wording since the last run."""
     c = country(d, cid)
     lines = fetch_lines(url)
+    if cid in PAGE_SCOPE:
+        start, stop = PAGE_SCOPE[cid]
+        idx = [i for i, ln in enumerate(lines) if re.match(start, ln)]
+        if idx:
+            lines = lines[idx[-1]:]  # the last "Aktuelles" heading starts the advice text
+        cut = next((i for i, ln in enumerate(lines[1:], 1) if re.match(stop, ln)), None)
+        if cut:
+            lines = lines[:cut]
+        lines = [ln for ln in lines if not re.search(r"Außenminister|Außenministerin|Wadephul|EU-Außenrat", ln)]
     c["last_ok"] = now_iso()
     joined = "\n".join(lines)
     if date_re:
