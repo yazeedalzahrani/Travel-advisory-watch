@@ -72,6 +72,10 @@ def update_uk(d):
     alerts = [UK_LABELS.get(a, a.replace("_", " ")) for a in det.get("alert_status", [])]
     if alerts:
         uk["headline"] = alerts[0] if len(alerts) == 1 else "; ".join(alerts)
+    body = json.dumps(det).lower()
+    if "all but essential travel to the rest of saudi arabia" in body:  # "parts" really means nearly everywhere
+        near = " near the Yemen border" if "border with yemen" in body else " to some areas"
+        uk["headline"] = "Against all but essential travel; against all travel" + near
     stamp = j.get("public_updated_at")
     if stamp:
         uk["public_updated_at"] = stamp
@@ -244,7 +248,7 @@ def watch(d, cid, url, date_re=None, notice_re=None):
                 except ValueError:
                     pass
             add_entry(c, {
-                "stamp": hashlib.sha1((notice_text + "|" + notice_date).encode()).hexdigest()[:12],
+                "stamp": hashlib.sha1((notice_text + ("" if cid == "es" else "|" + notice_date)).encode()).hexdigest()[:12],
                 "date": iso or datetime.now(timezone.utc).date().isoformat(),
                 "kind": "warn", "tag": "Official notice",
                 "title": title_text,
@@ -254,7 +258,8 @@ def watch(d, cid, url, date_re=None, notice_re=None):
     snap = SNAP / f"{cid}.txt"
     if snap.exists():
         old = set(snap.read_text(encoding="utf-8").split("\n"))
-        added = [ln for ln in lines if ln not in old and len(ln) >= 25]
+        added = [ln for ln in lines if ln not in old and len(ln) >= 25
+                 and not re.search(r"^Recomendaciones vigentes a|isn't available at the moment|web server|cloudflare", ln, re.I)]
         if 0 < len(added) <= 40:
             stamp = hashlib.sha1("\n".join(added).encode()).hexdigest()[:12]
             text = "New wording (original language): " + " / ".join(a[:200] for a in added[:3])
@@ -593,7 +598,7 @@ LIST_SOURCES = {
     "my": (["https://www.kln.gov.my/web/guest/press-releases", "https://www.kln.gov.my/web/guest/mfa-news"],
            r"saudi|middle east|travel advisory|umrah", "MS"),
     "id": (["https://kemlu.go.id/riyadh/berita", "https://kemlu.go.id/berita"],
-           r"imbau|waspada|keamanan|peringatan|perjalanan|umrah|evakuasi", "ID"),
+           r"imbau|waspada|keamanan|perjalanan ke arab|umrah|evakuasi", "ID"),
     # Only statements about Saudi Arabia itself; joint statements merely co-signed by Saudi Arabia are skipped.
     "tr": (["https://www.mfa.gov.tr/sub.en.mfa?ad9093da-8e71-4678-a1b6-05f297baadc4"], r"(?<!, )(?<!and )\bsaudi arabia\b(?!,)|travel warning|seyahat uyar", None),
     "kz": (["https://www.gov.kz/memleket/entities/mfa/press/news?lang=ru",
