@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T07:01:46Z",
+  "checked_at": "2026-12-29T17:59:14Z",
   "errors": [],
   "countries": [
     {
@@ -84,7 +84,7 @@
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
         }
       ],
-      "last_ok": "2026-12-29T06:59:39Z"
+      "last_ok": "2026-12-29T17:57:02Z"
     },
     {
       "id": "us",
@@ -97,14 +97,23 @@
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html",
       "link_label": "travel.state.gov advisory",
       "headline": "Level 3: Reconsider Travel",
-      "detail": "Latest embassy alert, 22 Dec 2026: The US Mission asks Americans in the Middle East to stay highly vigilant because of the increased threat of attacks by the Houthis and Iran. Expect flight cancellations, airspace closures and travel disruption; check with airlines and airports, and confirm train and bus schedules (Saudi Arabia Railways, SAPTCO) directly. US staff still need special permission to use any Saudi airport and may not go within 20 miles of the Yemen border.",
+      "detail": "Latest embassy alert, 29 Dec 2026: The post Security Alert: U.S. Mission to Saudi Arabia – December 29, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
       "scale": {
         "value": 3,
         "max": 4,
         "label": "Level"
       },
-      "public_updated_at": "2026-12-22T00:00:00+00:00",
+      "public_updated_at": "2026-12-29T00:00:00+00:00",
       "history": [
+        {
+          "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-29-2026/",
+          "date": "2026-12-29",
+          "kind": "warn",
+          "tag": "Embassy alert",
+          "title": "Security Alert: U.S. Mission to Saudi Arabia – December 29, 2026",
+          "text": "The post Security Alert: U.S. Mission to Saudi Arabia – December 29, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
+          "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-29-2026/"
+        },
         {
           "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-december-22-2026/",
           "date": "2026-12-22",
@@ -273,7 +282,7 @@
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
         }
       ],
-      "last_ok": "2026-12-29T06:59:53Z"
+      "last_ok": "2026-12-29T17:57:18Z"
     },
     {
       "id": "fr",
@@ -351,7 +360,7 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
         }
       ],
-      "last_ok": "2026-12-29T06:59:40Z",
+      "last_ok": "2026-12-29T17:57:03Z",
       "page_date": "10 novembre 2026",
       "headline_original": "Date de mise à jour le : 10 novembre 2026"
     },
@@ -439,7 +448,7 @@
           "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
         }
       ],
-      "last_ok": "2026-12-29T06:59:45Z",
+      "last_ok": "2026-12-29T17:57:08Z",
       "page_date": "09.12.2026",
       "headline_it": "Arabia Saudita: Sicurezza - Aggiornamento.",
       "public_updated_at": "2026-12-09T00:00:00+00:00",
@@ -600,7 +609,7 @@
         }
       ],
       "public_updated_at": "2026-12-09T15:49:09+00:00",
-      "last_ok": "2026-12-29T06:59:53Z",
+      "last_ok": "2026-12-29T17:57:18Z",
       "headline_original": "Travel warning (Reisewarnung) for the whole country"
     },
     {
@@ -841,7 +850,7 @@
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         }
       ],
-      "last_ok": "2026-12-29T06:59:48Z",
+      "last_ok": "2026-12-29T17:57:11Z",
       "page_date": "29 de diciembre de 2026",
       "headline_es": "Recomendaciones vigentes a 29 de diciembre de 2026",
       "headline_original": "Current recommendations as of 29 December 2026"
@@ -869,7 +878,7 @@
           "url": "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/"
         }
       ],
-      "last_ok": "2026-12-29T06:59:50Z"
+      "last_ok": "2026-12-29T17:57:16Z"
     },
     {
       "id": "cn",
@@ -912,7 +921,7 @@
           "url": "http://sa.china-embassy.gov.cn"
         }
       ],
-      "last_ok": "2026-12-29T06:59:57Z"
+      "last_ok": "2026-12-29T17:57:21Z"
     },
     {
       "id": "in",
@@ -973,7 +982,7 @@
           "url": "https://www.eoiriyadh.gov.in/page/travel-advisory-for-yemen-dated-11-july-2026/"
         }
       ],
-      "last_ok": "2026-12-29T07:00:09Z"
+      "last_ok": "2026-12-29T17:57:33Z"
     },
     {
       "id": "ca",
@@ -1018,7 +1027,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-29T07:00:10Z",
+      "last_ok": "2026-12-29T17:57:34Z",
       "headline_seed": "Avoid non-essential travel, with no-go areas",
       "page_date": "06 December 2026",
       "headline_original": "Safety and security section – updated information on the security situation"
@@ -1065,7 +1074,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-29T07:00:14Z"
+      "last_ok": "2026-12-29T17:57:37Z"
     },
     {
       "id": "id",
@@ -1100,7 +1109,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-29T07:00:37Z"
+      "last_ok": "2026-12-29T17:58:00Z"
     },
     {
       "id": "tr",
@@ -1153,7 +1162,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-29T07:00:38Z"
+      "last_ok": "2026-12-29T17:58:02Z"
     },
     {
       "id": "kz",
@@ -1165,9 +1174,27 @@
       "url": "https://www.gov.kz/memleket/entities/mfa/press/news?lang=ru",
       "link_label": "MFA Kazakhstan news (gov.kz)",
       "headline": "Postpone non-urgent trips",
-      "detail": "The MFA advises Kazakh citizens to postpone non-urgent trips, avoid crowds and visit airports only when necessary. Latest statement: 12 Oct 2026.",
-      "public_updated_at": "2026-10-12T00:00:00+00:00",
+      "detail": "Latest notice, 29 Dec 2026: Казахстан и Саудовская Аравия укрепляют сотрудничество в сфере здравоохранения",
+      "public_updated_at": "2026-12-29T00:00:00+00:00",
       "history": [
+        {
+          "stamp": "kz-https://www.gov.kz/org/mfa/press/news/details/1358708?lang=ru",
+          "date": "2026-12-29",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Казахстан и Саудовская Аравия укрепляют сотрудничество в сфере здравоохранения",
+          "text": "",
+          "url": "https://www.gov.kz/org/mfa/press/news/details/1358708?lang=ru"
+        },
+        {
+          "stamp": "kz-https://www.gov.kz/org/mfa-riyadh/press/news/details/1358636?lang=ru",
+          "date": "2026-12-29",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Казахстан и Саудовская Аравия укрепляют сотрудничество в сфере здравоохранения",
+          "text": "",
+          "url": "https://www.gov.kz/org/mfa-riyadh/press/news/details/1358636?lang=ru"
+        },
         {
           "stamp": "seed-2026-10-12-Postpone non-urgent ",
           "date": "2026-10-12",
@@ -1179,7 +1206,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-29T07:00:53Z"
+      "last_ok": "2026-12-29T17:58:09Z"
     },
     {
       "id": "bd",
@@ -1205,7 +1232,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-29T07:01:30Z"
+      "last_ok": "2026-12-29T17:58:54Z"
     },
     {
       "id": "uz",
@@ -1231,7 +1258,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-29T07:01:46Z"
+      "last_ok": "2026-12-29T17:59:14Z"
     }
   ],
   "map": {
