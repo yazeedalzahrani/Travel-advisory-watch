@@ -1,8 +1,6 @@
 {
-  "checked_at": "2026-12-30T01:21:24Z",
-  "errors": [
-    "Turkey Embassy Riyadh: ValueError: no page could be read"
-  ],
+  "checked_at": "2026-12-30T12:50:34Z",
+  "errors": [],
   "countries": [
     {
       "id": "uk",
@@ -86,7 +84,7 @@
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
         }
       ],
-      "last_ok": "2026-12-30T01:19:17Z"
+      "last_ok": "2026-12-30T12:47:48Z"
     },
     {
       "id": "us",
@@ -284,7 +282,7 @@
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
         }
       ],
-      "last_ok": "2026-12-30T01:19:28Z"
+      "last_ok": "2026-12-30T12:48:07Z"
     },
     {
       "id": "fr",
@@ -362,7 +360,7 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
         }
       ],
-      "last_ok": "2026-12-30T01:19:18Z",
+      "last_ok": "2026-12-30T12:47:49Z",
       "page_date": "10 novembre 2026",
       "headline_original": "Date de mise à jour le : 10 novembre 2026"
     },
@@ -450,7 +448,7 @@
           "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
         }
       ],
-      "last_ok": "2026-12-30T01:19:23Z",
+      "last_ok": "2026-12-30T12:47:54Z",
       "page_date": "09.12.2026",
       "headline_it": "Arabia Saudita: Sicurezza - Aggiornamento.",
       "public_updated_at": "2026-12-09T00:00:00+00:00",
@@ -611,7 +609,7 @@
         }
       ],
       "public_updated_at": "2026-12-09T15:49:09+00:00",
-      "last_ok": "2026-12-30T01:19:28Z",
+      "last_ok": "2026-12-30T12:48:07Z",
       "headline_original": "Travel warning (Reisewarnung) for the whole country"
     },
     {
@@ -861,7 +859,7 @@
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         }
       ],
-      "last_ok": "2026-12-30T01:19:25Z",
+      "last_ok": "2026-12-30T12:47:58Z",
       "page_date": "30 de diciembre de 2026",
       "headline_es": "Recomendaciones vigentes a 30 de diciembre de 2026",
       "headline_original": "Current recommendations as of 30 December 2026"
@@ -889,7 +887,7 @@
           "url": "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/"
         }
       ],
-      "last_ok": "2026-12-30T01:19:27Z"
+      "last_ok": "2026-12-30T12:48:04Z"
     },
     {
       "id": "cn",
@@ -902,9 +900,27 @@
       "url": "http://sa.china-embassy.gov.cn",
       "link_label": "Chinese Embassy in Saudi Arabia (sa.china-embassy.gov.cn)",
       "headline": "Avoid airports, tall buildings and energy sites",
-      "detail": "Latest embassy reminder, 6 Dec 2026: Do not go out unless necessary, and avoid flying where possible.",
-      "public_updated_at": "2026-12-06T00:00:00+00:00",
+      "detail": "Latest embassy reminder, 30 Dec 2026: Embassy safety reminder for Chinese citizens.",
+      "public_updated_at": "2026-12-30T00:00:00+00:00",
       "history": [
+        {
+          "stamp": "cn-2026-12-30· 驻沙特使馆2027年元旦春节安全提醒",
+          "date": "2026-12-30",
+          "kind": "warn",
+          "tag": "Embassy reminder",
+          "title": "Embassy safety reminder for Chinese citizens",
+          "text": "· 驻沙特使馆2027年元旦春节安全提醒",
+          "url": "http://sa.china-embassy.gov.cn/gdxw/202612/t20261230_12088693.htm"
+        },
+        {
+          "stamp": "cn-2026-12-30驻沙特使馆2027年元旦春节安全提醒",
+          "date": "2026-12-30",
+          "kind": "warn",
+          "tag": "Embassy reminder",
+          "title": "Embassy safety reminder for Chinese citizens",
+          "text": "驻沙特使馆2027年元旦春节安全提醒",
+          "url": "http://sa.china-embassy.gov.cn/xwdt/202612/t20261230_12088693.htm"
+        },
         {
           "stamp": "cn-2026-12-06-reminder",
           "date": "2026-12-06",
@@ -932,7 +948,7 @@
           "url": "http://sa.china-embassy.gov.cn"
         }
       ],
-      "last_ok": "2026-12-30T01:19:30Z"
+      "last_ok": "2026-12-30T12:48:11Z"
     },
     {
       "id": "in",
@@ -993,7 +1009,7 @@
           "url": "https://www.eoiriyadh.gov.in/page/travel-advisory-for-yemen-dated-11-july-2026/"
         }
       ],
-      "last_ok": "2026-12-30T01:19:41Z"
+      "last_ok": "2026-12-30T12:48:23Z"
     },
     {
       "id": "ca",
@@ -1038,7 +1054,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-30T01:19:43Z",
+      "last_ok": "2026-12-30T12:48:24Z",
       "headline_seed": "Avoid non-essential travel, with no-go areas",
       "page_date": "06 December 2026",
       "headline_original": "Safety and security section – updated information on the security situation"
@@ -1085,7 +1101,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-30T01:19:46Z"
+      "last_ok": "2026-12-30T12:48:28Z"
     },
     {
       "id": "id",
@@ -1097,9 +1113,18 @@
       "url": "https://kemlu.go.id/riyadh/berita",
       "link_label": "KBRI Riyadh news (kemlu.go.id)",
       "headline": "Limit non-urgent travel and stay alert",
-      "detail": "Latest notice, 22 Dec 2026: Peluncuran Buku Karya Pemelajar BIPA Warnai Peringatan 75 Tahun Hubungan Diplomatik Indonesia–Swis21 Desember 2026",
-      "public_updated_at": "2026-12-22T00:00:00+00:00",
+      "detail": "Latest notice, 30 Dec 2026: KBRI Buenos Aires Gelar Pelatihan Pencak Silat bersama Lembaga Pendidikan Militer dan Aparat Keamana ...21 Desember 2026",
+      "public_updated_at": "2026-12-30T00:00:00+00:00",
       "history": [
+        {
+          "stamp": "id-https://kemlu.go.id/berita/kbri-buenos-aires-gelar-pelatihan-pencak-silat-bersama-lembaga-pendidikan-militer-dan-aparat-keamanan-argentina-?type=publication",
+          "date": "2026-12-30",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "KBRI Buenos Aires Gelar Pelatihan Pencak Silat bersama Lembaga Pendidikan Militer dan Aparat Keamana ...21 Desember 2026",
+          "text": "",
+          "url": "https://kemlu.go.id/berita/kbri-buenos-aires-gelar-pelatihan-pencak-silat-bersama-lembaga-pendidikan-militer-dan-aparat-keamanan-argentina-?type=publication"
+        },
         {
           "stamp": "seed-2026-10-13-Limit non-urgent tra",
           "date": "2026-10-13",
@@ -1120,7 +1145,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-30T01:20:10Z"
+      "last_ok": "2026-12-30T12:48:51Z"
     },
     {
       "id": "tr",
@@ -1173,7 +1198,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-29T17:58:02Z"
+      "last_ok": "2026-12-30T12:49:28Z"
     },
     {
       "id": "kz",
@@ -1217,7 +1242,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-30T01:20:22Z"
+      "last_ok": "2026-12-30T12:49:36Z"
     },
     {
       "id": "bd",
@@ -1243,7 +1268,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-30T01:21:03Z"
+      "last_ok": "2026-12-30T12:50:17Z"
     },
     {
       "id": "uz",
@@ -1269,7 +1294,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2026-12-30T01:21:24Z"
+      "last_ok": "2026-12-30T12:50:34Z"
     }
   ],
   "map": {
