@@ -1,10 +1,14 @@
 name: Update advisories
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: update-advisories
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
