@@ -215,6 +215,8 @@ def watch(d, cid, url, date_re=None, notice_re=None):
     """Fetch an official page, record success, and log new wording since the last run."""
     c = country(d, cid)
     lines = fetch_lines(url)
+    if any(re.search(r"origin server|web server .* isn't available|checking your browser|cloudflare ray id", ln, re.I) for ln in lines[:60]):
+        raise ValueError("error page served instead of the advice")
     if cid in PAGE_SCOPE:
         start, stop = PAGE_SCOPE[cid]
         idx = [i for i, ln in enumerate(lines) if re.match(start, ln)]
@@ -248,7 +250,7 @@ def watch(d, cid, url, date_re=None, notice_re=None):
                 except ValueError:
                     pass
             add_entry(c, {
-                "stamp": hashlib.sha1((notice_text + ("" if cid == "es" else "|" + notice_date)).encode()).hexdigest()[:12],
+                "stamp": hashlib.sha1(((re.sub(r"\d{1,2} de \w+ de 20\d\d", "", notice_text) if cid == "es" else notice_text + "|" + notice_date)).encode()).hexdigest()[:12],
                 "date": iso or datetime.now(timezone.utc).date().isoformat(),
                 "kind": "warn", "tag": "Official notice",
                 "title": title_text,
@@ -675,6 +677,8 @@ def watch_list(d, cid):
                 continue
             if re.match(r"joint (statement|communiqu)", text, re.I):
                 continue
+            if not re.search(r"advis|warn|alert|caution|safety|security|travel|notice|urgent|imbau|waspada|hindari|tunda|рекоменд|воздерж|предупрежд|безопасн|избега|отлож|uyar|dikkat|güvenlik", text, re.I):
+                continue  # general news (visits, cooperation, culture) is not travel advice
             found.setdefault(href, (any_date(f"{text} {href}"), text))
     if not ok_pages:
         raise ValueError("no page could be read")

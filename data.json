@@ -13,7 +13,7 @@
       "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
       "link_label": "GOV.UK travel advice",
       "headline": "Against all but essential travel; against all travel near the Yemen border",
-      "detail": "Against all travel within 10km of the Yemen border. Insurance may be invalid if you travel against advice. Some versions list only certain provinces, so confirm the current wording on GOV.UK.",
+      "detail": "Updated 2 Jan 2027: British nationals asked to register their presence with the UK government. Against all but essential travel; against all travel within 10km of the Yemen border.",
       "public_updated_at": "2027-01-02T01:29:00+00:00",
       "history": [
         {
@@ -22,7 +22,7 @@
           "kind": "info",
           "tag": "New update",
           "title": "Information added on how British nationals can register their presence with the UK government to receive updates.",
-          "text": "",
+          "text": "British nationals in Saudi Arabia are asked to register their presence with the UK government to receive updates. Advice unchanged: against all travel within 10km of the Yemen border and all but essential travel to the rest of Saudi Arabia. Anyone wishing to leave should consider going by land to a neighbouring country and flying from there.",
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
         },
         {
@@ -106,21 +106,30 @@
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html",
       "link_label": "travel.state.gov advisory",
       "headline": "Level 4: Do Not Travel",
-      "detail": "Latest embassy alert, 29 Dec 2026: The post Security Alert: U.S. Mission to Saudi Arabia – December 29, 2026 appeared first on U.S. Embassy & Consulates in Saudi Arabia.",
+      "detail": "Raised to Level 4 on 1 Jan 2027. Embassy alert 2 Jan: hostilities have resumed; US staff told to shelter in place; flight cancellations and airspace closures likely.",
       "scale": {
         "value": 4,
         "max": 4,
         "label": "Level"
       },
-      "public_updated_at": "2027-01-01T00:00:00+00:00",
+      "public_updated_at": "2027-01-02T00:00:00+00:00",
       "history": [
+        {
+          "stamp": "emb-https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-january-2-2027/",
+          "date": "2027-01-02",
+          "kind": "crit",
+          "tag": "Embassy alert",
+          "title": "Embassy staff told to shelter in place; flight cancellations and airspace closures likely",
+          "text": "Hostilities have resumed. Civilian infrastructure and transport hubs have been targeted. All US embassy and consulate staff in Saudi Arabia have been told to shelter in place. Flight cancellations, airspace closures and travel disruption are likely.",
+          "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-january-2-2027/"
+        },
         {
           "stamp": "2027-01-01T00:00:00+00:00",
           "date": "2027-01-01",
           "kind": "crit",
           "tag": "New update",
-          "title": "Saudi Arabia - Level 4: Do Not Travel",
-          "text": "",
+          "title": "Raised to Level 4: Do Not Travel",
+          "text": "The State Department raised Saudi Arabia from Level 3 to Level 4, its highest level, after renewed US-Israeli strikes on Iran. It cites drone and missile attacks on American interests by Iran and the Houthis, armed conflict and terrorism. Jordan, Kuwait, Oman, Qatar, Bahrain and the UAE were raised to Level 4 the same day.",
           "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html"
         },
         {
@@ -654,165 +663,12 @@
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
         {
-          "stamp": "e53b427b7da2",
-          "date": "2027-01-01",
-          "kind": "warn",
-          "tag": "Official notice",
-          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
-          "text": "Advice now: Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "aac47c0a68d6",
-          "date": "2026-12-31",
-          "kind": "warn",
-          "tag": "Official notice",
-          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
-          "text": "Advice now: Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "bf2eabc5253f",
-          "date": "2026-12-30",
-          "kind": "warn",
-          "tag": "Official notice",
-          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
-          "text": "Advice now: Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "d74d623f2527",
-          "date": "2026-12-29",
-          "kind": "warn",
-          "tag": "Official notice",
-          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
-          "text": "Advice now: Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "b62159164db4",
-          "date": "2026-12-28",
-          "kind": "warn",
-          "tag": "Official notice",
-          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
-          "text": "Advice now: Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "0e6fc4fc7bea",
-          "date": "2026-12-27",
-          "kind": "warn",
-          "tag": "Official notice",
-          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
-          "text": "Advice now: Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "175f3b240f9d",
-          "date": "2026-12-27",
-          "kind": "info",
-          "tag": "Page changed",
-          "title": "Official page wording changed",
-          "text": "New wording (original language): If you're visiting this site: / wait a few minutes and reload the page. / check your origin server's load and any slow requests. If you think this might be a mistake, copy these details for our support team.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "64527e2c673b",
-          "date": "2026-12-16",
-          "kind": "info",
-          "tag": "Page changed",
-          "title": "Official page wording changed",
-          "text": "New wording (original language): Recomendaciones vigentes a 16 de diciembre de 2026.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "bd830a99e358",
-          "date": "2026-12-15",
-          "kind": "info",
-          "tag": "Page changed",
-          "title": "Official page wording changed",
-          "text": "New wording (original language): Recomendaciones vigentes a 15 de diciembre de 2026.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "888799a6a598",
-          "date": "2026-12-14",
-          "kind": "info",
-          "tag": "Page changed",
-          "title": "Official page wording changed",
-          "text": "New wording (original language): Recomendaciones vigentes a 14 de diciembre de 2026.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "eafd20d742a3",
-          "date": "2026-12-11",
-          "kind": "info",
-          "tag": "Page changed",
-          "title": "Official page wording changed",
-          "text": "New wording (original language): Recomendaciones vigentes a 11 de diciembre de 2026.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "3b6c01653fad",
-          "date": "2026-12-04",
-          "kind": "info",
-          "tag": "Page changed",
-          "title": "Official page wording changed",
-          "text": "New wording (original language): Recomendaciones vigentes a 4 de diciembre de 2026 / Comunicado de condena de los ataques rusos contra objetivos civiles en Ucrania.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
           "stamp": "def1c47f1b04",
           "date": "2026-12-04",
           "kind": "info",
           "tag": "Page changed",
           "title": "Official page wording changed",
           "text": "New wording (original language): Última actualización el 4 de diciembre de 2026 / El espacio aéreo de Arabia Saudí se encuentra abierto, si bien la mayoría de aeropuertos del país presentan numerosos retrasos y cancelaciones. El aeropuerto de Riad mantiene una actividad muy limitad / Para los ciudadanos españoles que se encuentren en Arabia Saudí que deseen abandonar el país, existen opciones de vuelos comerciales activos, principalmente desde el aeropuerto de Jeddah. Habida cuent (+1 more lines).",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "816a52c0f00a",
-          "date": "2026-12-03",
-          "kind": "info",
-          "tag": "Page changed",
-          "title": "Official page wording changed",
-          "text": "New wording (original language): Recomendaciones vigentes a 3 de diciembre de 2026 / Día Internacional de las Personas con Discapacidad.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "a2350e491b50",
-          "date": "2026-12-02",
-          "kind": "info",
-          "tag": "Page changed",
-          "title": "Official page wording changed",
-          "text": "New wording (original language): Recomendaciones vigentes a 2 de diciembre de 2026 / Comunicado sobre Ana Peyró como jueza del CPI.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "c37a1b66244f",
-          "date": "2026-11-28",
-          "kind": "info",
-          "tag": "Page changed",
-          "title": "Official page wording changed",
-          "text": "New wording (original language): The web server behind this site isn't available at the moment: it may be overloaded or under maintenance. The problem is on the origin, not on your device or your connection. / check that your origin server is up and has capacity to spare. If you think this might be a mistake, copy these details for our support team.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "745985f3c946",
-          "date": "2026-11-26",
-          "kind": "info",
-          "tag": "Page changed",
-          "title": "Official page wording changed",
-          "text": "New wording (original language): Recomendaciones vigentes a 26 de noviembre de 2026 / Albares reúne en Barcelona a 43 países del Mediterráneo para hablar de Gaza, Líbano, Siria y el Sahel.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "26e8d3fb4828",
-          "date": "2026-11-25",
-          "kind": "info",
-          "tag": "Page changed",
-          "title": "Official page wording changed",
-          "text": "New wording (original language): Recomendaciones vigentes a 25 de noviembre de 2026 / Albares recibe en Barcelona a los ministros de la Unión por el Mediterráneo un año después del lanzamiento de su reforma.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
         {
@@ -825,39 +681,12 @@
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
         {
-          "stamp": "bf769f6d3f91",
-          "date": "2026-11-24",
-          "kind": "info",
-          "tag": "Page changed",
-          "title": "Official page wording changed",
-          "text": "New wording (original language): Recomendaciones vigentes a 24 de noviembre de 2026 / Albares defiende los derechos de las afganas como los derechos universales de todas las mujeres / Declaración conjunta sobre la resolución de la Corte Internacional de Justicia relativa a Myanmar.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
           "stamp": "fe5ca65415cd",
           "date": "2026-11-24",
           "kind": "info",
           "tag": "Page changed",
           "title": "Official page wording changed",
           "text": "New wording (original language): Albares presenta en el Consejo de ministros la nueva Estrategia de Derecho a la Alimentación y Hambre Cero de la Cooperación Española.",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "a191d7db8e0e",
-          "date": "2026-11-20",
-          "kind": "info",
-          "tag": "Page changed",
-          "title": "Official page wording changed",
-          "text": "New wording (original language): The web server behind this site didn't finish answering our edge in time. The problem is on the origin, not on your device or your connection. / If you're visiting this site: / wait a few minutes and reload the page. (+1 more lines).",
-          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
-        },
-        {
-          "stamp": "f3d3eb58b6aa",
-          "date": "2026-11-19",
-          "kind": "info",
-          "tag": "Page changed",
-          "title": "Official page wording changed",
-          "text": "New wording (original language): Recomendaciones vigentes a 19 de noviembre de 2026 / Declaración conjunta sobre el próximo Marco Financiero Plurianual de los ministros de Asuntos Generales de los Estados miembros Amigos de la Cohesión.",
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         },
         {
@@ -953,18 +782,9 @@
           "date": "2026-12-30",
           "kind": "warn",
           "tag": "Embassy reminder",
-          "title": "Embassy safety reminder for Chinese citizens",
+          "title": "New Year and Spring Festival safety reminder for Chinese citizens in Saudi Arabia",
           "text": "· 驻沙特使馆2027年元旦春节安全提醒",
           "url": "http://sa.china-embassy.gov.cn/gdxw/202612/t20261230_12088693.htm"
-        },
-        {
-          "stamp": "cn-2026-12-30驻沙特使馆2027年元旦春节安全提醒",
-          "date": "2026-12-30",
-          "kind": "warn",
-          "tag": "Embassy reminder",
-          "title": "Embassy safety reminder for Chinese citizens",
-          "text": "驻沙特使馆2027年元旦春节安全提醒",
-          "url": "http://sa.china-embassy.gov.cn/xwdt/202612/t20261230_12088693.htm"
         },
         {
           "stamp": "cn-2026-12-06-reminder",
@@ -1159,17 +979,8 @@
       "link_label": "KBRI Riyadh news (kemlu.go.id)",
       "headline": "Limit non-urgent travel and stay alert",
       "detail": "Latest notice, 30 Dec 2026: KBRI Buenos Aires Gelar Pelatihan Pencak Silat bersama Lembaga Pendidikan Militer dan Aparat Keamana ...21 Desember 2026",
-      "public_updated_at": "2026-12-30T00:00:00+00:00",
+      "public_updated_at": "2026-10-13T00:00:00+00:00",
       "history": [
-        {
-          "stamp": "id-https://kemlu.go.id/berita/kbri-buenos-aires-gelar-pelatihan-pencak-silat-bersama-lembaga-pendidikan-militer-dan-aparat-keamanan-argentina-?type=publication",
-          "date": "2026-12-30",
-          "kind": "warn",
-          "tag": "Official notice",
-          "title": "KBRI Buenos Aires Gelar Pelatihan Pencak Silat bersama Lembaga Pendidikan Militer dan Aparat Keamana ...21 Desember 2026",
-          "text": "",
-          "url": "https://kemlu.go.id/berita/kbri-buenos-aires-gelar-pelatihan-pencak-silat-bersama-lembaga-pendidikan-militer-dan-aparat-keamanan-argentina-?type=publication"
-        },
         {
           "stamp": "seed-2026-10-13-Limit non-urgent tra",
           "date": "2026-10-13",
@@ -1256,26 +1067,8 @@
       "link_label": "MFA Kazakhstan news (gov.kz)",
       "headline": "Postpone non-urgent trips",
       "detail": "Latest notice, 29 Dec 2026: Казахстан и Саудовская Аравия укрепляют сотрудничество в сфере здравоохранения",
-      "public_updated_at": "2026-12-29T00:00:00+00:00",
+      "public_updated_at": "2026-10-12T00:00:00+00:00",
       "history": [
-        {
-          "stamp": "kz-https://www.gov.kz/org/mfa/press/news/details/1358708?lang=ru",
-          "date": "2026-12-29",
-          "kind": "warn",
-          "tag": "Official notice",
-          "title": "Казахстан и Саудовская Аравия укрепляют сотрудничество в сфере здравоохранения",
-          "text": "",
-          "url": "https://www.gov.kz/org/mfa/press/news/details/1358708?lang=ru"
-        },
-        {
-          "stamp": "kz-https://www.gov.kz/org/mfa-riyadh/press/news/details/1358636?lang=ru",
-          "date": "2026-12-29",
-          "kind": "warn",
-          "tag": "Official notice",
-          "title": "Казахстан и Саудовская Аравия укрепляют сотрудничество в сфере здравоохранения",
-          "text": "",
-          "url": "https://www.gov.kz/org/mfa-riyadh/press/news/details/1358636?lang=ru"
-        },
         {
           "stamp": "seed-2026-10-12-Postpone non-urgent ",
           "date": "2026-10-12",
