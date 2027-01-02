@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T03:28:41Z",
+  "checked_at": "2027-01-02T08:53:15Z",
   "errors": [],
   "countries": [
     {
@@ -93,7 +93,7 @@
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
         }
       ],
-      "last_ok": "2027-01-02T03:26:39Z"
+      "last_ok": "2027-01-02T08:50:59Z"
     },
     {
       "id": "us",
@@ -106,7 +106,7 @@
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html",
       "link_label": "travel.state.gov advisory",
       "headline": "Level 4: Do Not Travel",
-      "detail": "Raised to Level 4 on 1 Jan 2027. Embassy alert 2 Jan: hostilities have resumed; US staff told to shelter in place; flight cancellations and airspace closures likely.",
+      "detail": "Latest embassy alert, 2 Jan 2027: Hostilities have resumed. Civilian infrastructure and transport hubs have been targeted. All US embassy and consulate staff in Saudi Arabia have been told to shelter in place. Flight cancellations, airspace closures and travel disruption are likely.",
       "scale": {
         "value": 4,
         "max": 4,
@@ -309,7 +309,7 @@
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
         }
       ],
-      "last_ok": "2027-01-02T03:26:54Z"
+      "last_ok": "2027-01-02T08:51:16Z"
     },
     {
       "id": "fr",
@@ -387,7 +387,7 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
         }
       ],
-      "last_ok": "2027-01-02T03:26:40Z",
+      "last_ok": "2027-01-02T08:51:04Z",
       "page_date": "10 novembre 2026",
       "headline_original": "Date de mise à jour le : 10 novembre 2026"
     },
@@ -475,7 +475,7 @@
           "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
         }
       ],
-      "last_ok": "2027-01-02T03:26:46Z",
+      "last_ok": "2027-01-02T08:51:10Z",
       "page_date": "09.12.2026",
       "headline_it": "Arabia Saudita: Sicurezza - Aggiornamento.",
       "public_updated_at": "2026-12-09T00:00:00+00:00",
@@ -636,7 +636,7 @@
         }
       ],
       "public_updated_at": "2026-12-09T15:49:09+00:00",
-      "last_ok": "2027-01-02T03:26:54Z",
+      "last_ok": "2027-01-02T08:51:15Z",
       "headline_original": "Travel warning (Reisewarnung) for the whole country"
     },
     {
@@ -655,6 +655,15 @@
       "history": [
         {
           "stamp": "276959b5eb33",
+          "date": "2027-01-02",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah",
+          "text": "Advice now: Postpone travel to Saudi Arabia unless necessary: Riyadh airport is barely operating; most airports have delays and cancellations; commercial flights leave mainly from Jeddah; land borders remain open.",
+          "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
+        },
+        {
+          "stamp": "b470aa162a64",
           "date": "2027-01-02",
           "kind": "warn",
           "tag": "Official notice",
@@ -733,7 +742,7 @@
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         }
       ],
-      "last_ok": "2027-01-02T03:26:50Z",
+      "last_ok": "2027-01-02T08:51:12Z",
       "page_date": "2 de enero de 2027",
       "headline_es": "Recomendaciones vigentes a 2 de enero de 2027",
       "headline_original": "Current recommendations as of 2 January 2027"
@@ -761,7 +770,7 @@
           "url": "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/"
         }
       ],
-      "last_ok": "2027-01-02T03:26:51Z"
+      "last_ok": "2027-01-02T08:51:14Z"
     },
     {
       "id": "cn",
@@ -774,7 +783,7 @@
       "url": "http://sa.china-embassy.gov.cn",
       "link_label": "Chinese Embassy in Saudi Arabia (sa.china-embassy.gov.cn)",
       "headline": "Avoid airports, tall buildings and energy sites",
-      "detail": "Latest embassy reminder, 30 Dec 2026: Embassy safety reminder for Chinese citizens.",
+      "detail": "Latest embassy reminder, 30 Dec 2026: New Year and Spring Festival safety reminder for Chinese citizens in Saudi Arabia.",
       "public_updated_at": "2026-12-30T00:00:00+00:00",
       "history": [
         {
@@ -785,6 +794,15 @@
           "title": "New Year and Spring Festival safety reminder for Chinese citizens in Saudi Arabia",
           "text": "· 驻沙特使馆2027年元旦春节安全提醒",
           "url": "http://sa.china-embassy.gov.cn/gdxw/202612/t20261230_12088693.htm"
+        },
+        {
+          "stamp": "cn-2026-12-30驻沙特使馆2027年元旦春节安全提醒",
+          "date": "2026-12-30",
+          "kind": "warn",
+          "tag": "Embassy reminder",
+          "title": "Embassy safety reminder for Chinese citizens",
+          "text": "驻沙特使馆2027年元旦春节安全提醒",
+          "url": "http://sa.china-embassy.gov.cn/xwdt/202612/t20261230_12088693.htm"
         },
         {
           "stamp": "cn-2026-12-06-reminder",
@@ -813,7 +831,7 @@
           "url": "http://sa.china-embassy.gov.cn"
         }
       ],
-      "last_ok": "2027-01-02T03:26:57Z"
+      "last_ok": "2027-01-02T08:51:18Z"
     },
     {
       "id": "in",
@@ -874,7 +892,7 @@
           "url": "https://www.eoiriyadh.gov.in/page/travel-advisory-for-yemen-dated-11-july-2026/"
         }
       ],
-      "last_ok": "2027-01-02T03:27:08Z"
+      "last_ok": "2027-01-02T08:51:29Z"
     },
     {
       "id": "ca",
@@ -886,7 +904,7 @@
       "url": "https://travel.gc.ca/destinations/saudi-arabia",
       "link_label": "travel.gc.ca: Saudi Arabia",
       "headline": "Avoid non-essential travel, with no-go areas",
-      "detail": "Notice dated 06 December 2026: avoid all travel to Riyadh's King Abdullah Financial District; avoid all travel to Asir, Jazan and Najran provinces; avoid all travel to the Yemen border. Automatic summary of the official text.",
+      "detail": "Notice dated 02 January 2027: avoid all travel to Riyadh's King Abdullah Financial District; avoid all travel to Asir, Jazan and Najran provinces; avoid all travel to the Yemen border. Automatic summary of the official text.",
       "public_updated_at": "2026-11-23T00:00:00+00:00",
       "scale": {
         "value": 3,
@@ -899,6 +917,24 @@
         ]
       },
       "history": [
+        {
+          "stamp": "14731bdc5b64",
+          "date": "2027-01-02",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Safety and security section – added information on military activity in the Middle East",
+          "text": "Advice now: Avoid non-essential travel, with no-go areas: avoid all travel to Riyadh's King Abdullah Financial District; avoid all travel to Asir, Jazan and Najran provinces; avoid all travel to the Yemen border.",
+          "url": "https://travel.gc.ca/destinations/saudi-arabia"
+        },
+        {
+          "stamp": "acc890f9a7b7",
+          "date": "2027-01-02",
+          "kind": "info",
+          "tag": "Page changed",
+          "title": "Official page wording changed",
+          "text": "New wording (original language): Latest updates: Safety and security section – added information on military activity in the Middle East / Last updated: 02 January 2027 02:06 ET / Avoid non-essential travel to Saudi Arabia due to ongoing military activity in the region. (+7 more lines).",
+          "url": "https://travel.gc.ca/destinations/saudi-arabia"
+        },
         {
           "stamp": "1201e942b825",
           "date": "2026-12-06",
@@ -919,10 +955,10 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2027-01-02T03:27:10Z",
+      "last_ok": "2027-01-02T08:51:31Z",
       "headline_seed": "Avoid non-essential travel, with no-go areas",
-      "page_date": "06 December 2026",
-      "headline_original": "Safety and security section – updated information on the security situation"
+      "page_date": "02 January 2027",
+      "headline_original": "Safety and security section – added information on military activity in the Middle East"
     },
     {
       "id": "my",
@@ -966,7 +1002,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2027-01-02T03:27:13Z"
+      "last_ok": "2027-01-02T08:51:34Z"
     },
     {
       "id": "id",
@@ -1001,7 +1037,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2027-01-02T03:27:37Z"
+      "last_ok": "2027-01-02T08:51:58Z"
     },
     {
       "id": "tr",
@@ -1054,7 +1090,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2027-01-02T03:27:38Z"
+      "last_ok": "2027-01-02T08:51:59Z"
     },
     {
       "id": "kz",
@@ -1080,7 +1116,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2027-01-02T03:27:45Z"
+      "last_ok": "2027-01-02T08:52:17Z"
     },
     {
       "id": "bd",
@@ -1106,7 +1142,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2027-01-02T03:28:27Z"
+      "last_ok": "2027-01-02T08:52:59Z"
     },
     {
       "id": "uz",
@@ -1132,7 +1168,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2027-01-02T03:28:41Z"
+      "last_ok": "2027-01-02T08:53:15Z"
     }
   ],
   "map": {
